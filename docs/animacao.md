@@ -1,26 +1,25 @@
-Mushoku Tensei · Acesso · Estilo A
+# Mushoku Tensei · Acesso · Estilo A
 
-Abra frente_site.html em um navegador atualizado. Mantenha front.js e a
-ilustração original em web/ com os nomes atuais. A página funciona offline,
-sem instalação, servidor, serviços de terceiros ou fontes externas.
+Abra [src/APP/index.html](../src/APP/index.html) em um navegador atualizado.
+Mantenha `front.js` e `style.css` ao lado do HTML e a ilustração original
+em `images/mushoku-tensei.jpeg`. A página funciona offline.
 
 Com JavaScript habilitado, a animação começa automaticamente ao abrir
 ou recarregar a página, inclusive com movimento reduzido no sistema.
 A cena não tem controle de pausa. As configurações do navegador e do
 sistema permanecem intactas.
 
-Escopo
+## Escopo
 
 Esta é a interface visual. Use apenas dados de teste. Entrar e Criar conta
 exibem um aviso local de indisponibilidade. Não há envio, validação de
 credenciais, cadastro, persistência ou sessão implementados nesta tela.
-A estrutura do projeto e a integração de autenticação dependem de aprovação.
-O HTML não executa nem altera o servidor Python.
+O exemplo de integração entre Python e Rust é independente da tela de acesso.
 
-Como funciona e por que
+## Como funciona
 
 - HTML mantém a ordem da leitura e os controles acessíveis por teclado.
-  O CSS fica no próprio HTML para preservar o conjunto atual de arquivos.
+  O arquivo [style.css](../src/APP/style.css) reúne os estilos da tela.
   Os degradês e as máscaras misturam o papel com as margens da ilustração.
   O tamanho reservado aos controles mantém os campos abaixo da arte.
   Em janelas muito baixas a página rola verticalmente para preservar a leitura.
@@ -45,7 +44,7 @@ Como funciona e por que
   O JPEG não oferece camadas separadas de cabelo ou dragão.
   Animar esses elementos individualmente requer quadros ou camadas próprias.
 
-Círculo do pergaminho e órbita das estrelas
+## Círculo do pergaminho e órbita das estrelas
 
 O SVG .anel-celeste reúne os círculos finos, o pontilhado e seis estrelas
 com aro. Ele gira como uma peça atrás da ilustração. A máscara externa
@@ -53,7 +52,7 @@ suaviza os extremos sem girar a moldura ou as constelações laterais.
 A elipse inclinada usa o mesmo desenho de estrela e a mesma tinta das
 constelações, com traços finos e sem o halo amarelo.
 
-O objeto ORBITA no início de front.js controla o efeito.
+O objeto `ORBITA` no início de [front.js](../src/APP/front.js) controla o efeito.
 
 - STAR_COUNT distribui 8 estrelas na elipse a intervalos de 2π/8, ou 45 graus.
 - RADIUS_X e RADIUS_Y são os semieixos da elipse, em frações da altura da
@@ -76,7 +75,7 @@ no cruzamento do plano da ilustração, passando entre 5 e 13 com a imagem
 fixa em 10. Isso permite ocultar o trecho traseiro com o próprio JPEG,
 sem recortar personagens ou carregar um motor 3D.
 
-Verificação manual
+## Verificação manual
 
 1. Confira a imagem inteira, os dois campos e as ações em retrato e paisagem.
 2. Acompanhe uma estrela com aro por 30 segundos. Ela deve seguir o círculo
