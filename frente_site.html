@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ede5d6">
+  <title>Mushoku Tensei · Entrar</title>
+  <script src="front.js" defer></script>
+  <style>
+    :root {
+      --ouro: #98754b;
+      --azul: #414f76;
+      --margem: clamp(12px, 2.4vmin, 30px);
+      --respiro: calc(var(--margem) + 20px);
+      --controle: clamp(44px, 5.6vh, 54px);
+      --espaco: clamp(10px, 1.5vh, 15px);
+      --divisor: 38px;
+      --acesso: calc(4 * var(--controle) + 3 * var(--espaco) + var(--divisor));
+      font-family: Georgia, "Times New Roman", serif;
+      color: #473422;
+      background: #ede5d6;
+    }
+    * { box-sizing: border-box }
+    body {
+      margin: 0;
+      position: relative;
+      isolation: isolate;
+      background:
+        radial-gradient(ellipse at 50% 41%, #fff9ef 0%, #faf3e7aa 34%, transparent 72%),
+        radial-gradient(ellipse at center, transparent 52%, #b4824619 85%, #8754254d),
+        linear-gradient(105deg, #dcc8a7, #f2e8d7 28%, #faefe0 49%, #f0e4d1 77%, #dbc5a2);
+      box-shadow: inset 0 0 4vmin #80512330;
+    }
+    .papel {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      /* Textura fixa em uma camada independente da órbita. */
+      transform: translateZ(0);
+      opacity: .115;
+      z-index: -1;
+    }
+    svg { display: block }
+    .simbolos, .oculto {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      clip-path: inset(50%);
+      overflow: hidden;
+    }
+    .moldura {
+      position: absolute;
+      inset: var(--margem);
+      border: 1px solid #98754b94;
+      pointer-events: none;
+      color: #916a36;
+    }
+    .moldura::before {
+      content: "";
+      position: absolute;
+      inset: 5px;
+      border: 1px solid #98754b55;
+    }
+    .canto {
+      position: absolute;
+      width: clamp(54px, 12vmin, 136px);
+      aspect-ratio: 1;
+    }
+    .canto:nth-child(2) { right: 0; transform: scaleX(-1) }
+    .canto:nth-child(3) { bottom: 0; transform: scaleY(-1) }
+    .canto:nth-child(4) { right: 0; bottom: 0; transform: scale(-1) }
+    .lateral {
+      position: absolute;
+      top: 50%;
+      width: 22px;
+      transform: translateY(-50%);
+    }
+    .lateral:not(:last-child) { left: -9px }
+    .lateral:last-child { right: -9px }
+    main {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      min-height: 100svh;
+      padding: var(--respiro);
+      overflow: clip;
+    }
+    /* A altura reserva os quatro controles. Em paisagem a página pode rolar. */
+    .arte {
+      --altura: calc(100vh - 2 * var(--respiro) - var(--acesso));
+      margin: 0;
+      width: min(100%, clamp(170px, var(--altura) * 735 / 1094, 735px));
+      max-width: calc(100vw - 92px);
+      position: relative;
+      isolation: isolate;
+      overflow: visible;
+      aspect-ratio: 735 / 1094;
+    }
+    @supports (height: 1svh) {
+      .arte { --altura: calc(100svh - 2 * var(--respiro) - var(--acesso)) }
+    }
+    .arte img {
+      position: relative;
+      z-index: 10;
+      display: block;
+      width: 100%;
+      height: auto;
+      /* Dissolve somente a margem de papel. O desenho mantém sua proporção. */
+      mask-image: linear-gradient(90deg, transparent, black 7%, black 93%, transparent),
+                  linear-gradient(transparent, black 1%, black 99%, transparent),
+                  radial-gradient(ellipse 70% 65%, black 79%, transparent 100%);
+      mask-composite: intersect;
+    }
+    .astros, .anel, .luz {
+      position: absolute;
+      pointer-events: none;
+      top: 0;
+      height: 100%;
+    }
+    .astros, .anel, .trilha, .estrela-orbital { color: #ac8142 }
+    .astros, .anel {
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: -1;
+    }
+    .astros { width: auto }
+    /* Só o desenho gira. O desvanecimento junto à moldura e ao formulário fica fixo. */
+    .anel {
+      display: flex;
+      align-items: center;
+      width: min(168%, 100vw - 40px);
+      mask-image: linear-gradient(transparent, black 12%, black 88%, transparent);
+    }
+    .anel-celeste { width: 100%; flex: none; will-change: transform }
+    /* A escala comum mantém as luzes nas coordenadas originais do JPEG.
+       Transformar caixas independentes evita recalcular o SVG inteiro. */
+    .luz {
+      left: 0;
+      width: 735px;
+      height: 1094px;
+      z-index: 11;
+      transform-origin: top left;
+      transform: scale(var(--escala-arte));
+    }
+    .faisca { position: absolute; aspect-ratio: 1; border-radius: 50% }
+    .trilha, .estrela-orbital {
+      position: absolute;
+      pointer-events: none;
+      left: 50%;
+      top: 50%;
+      overflow: visible;
+    }
+    .trilha {
+      width: var(--eixo-x, 0px);
+      height: var(--eixo-y, 0px);
+      transform: translate(-50%, -50%) rotate(var(--rotacao, 0rad));
+      fill: none;
+      stroke: currentColor;
+      stroke-width: .8;
+      opacity: .32;
+    }
+    .trilha path { vector-effect: non-scaling-stroke }
+    .trilha.frente { z-index: 12 }
+    .estrela-orbital {
+      width: min(9%, clamp(16px, 2.3vmin, 26px));
+      aspect-ratio: 1;
+      will-change: transform, opacity;
+    }
+    #selo { position: absolute; left: 397px; top: 275px; transform-origin: center }
+    .acesso { width: min(100%, 23rem) }
+    .divisor { width: 100%; height: var(--divisor); color: var(--ouro) }
+    .controles { display: grid; gap: var(--espaco) }
+    .campo, .acao {
+      height: var(--controle);
+      border-radius: 5px;
+      border: 1px solid;
+    }
+    .campo {
+      display: flex;
+      align-items: center;
+      position: relative;
+      color: #84643a;
+      background: #fffaf0c9;
+      border-color: #a78b62;
+      box-shadow: inset 0 2px 5px #6f4c2412, 0 1px 0 #fff9;
+    }
+    .campo:focus-within { border-color: var(--azul); box-shadow: 0 0 0 2px #414f763b }
+    .campo > svg { margin: 0 14px 0 16px; flex: none }
+    .campo svg, .icone svg {
+      width: 20px;
+      height: 20px;
+      fill: none;
+      stroke: currentColor;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-width: 1.6;
+    }
+    input {
+      font: 1rem/1.3 Georgia, serif;
+      color: #33271d;
+      width: 100%;
+      min-width: 0;
+      padding: 0 8px 0 0;
+      height: 100%;
+      background: none;
+      border: 0;
+      outline: 0;
+    }
+    input::placeholder { color: #68543e; opacity: 1 }
+    button {
+      font: inherit;
+      color: inherit;
+      padding: 0;
+      background: none;
+      border: none;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+    button:focus-visible { outline: 2px solid #263e70; outline-offset: 3px }
+    .icone {
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      flex: none;
+    }
+    [hidden] { display: none }
+    .icone:hover { color: #302417 }
+    .icone[aria-pressed="false"] .ativo { display: none }
+    .acao {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      font-size: 1.16rem;
+      font-weight: bold;
+      letter-spacing: .055em;
+      box-shadow: inset 0 0 0 3px #fff4, 0 2px 4px #5f3d171c;
+    }
+    #entrar {
+      color: #fffaef;
+      border-color: #705027;
+      background: linear-gradient(100deg, #684520, transparent 42% 58%, #684520),
+                  linear-gradient(#987541, #815a2c 57%, #705027);
+      text-shadow: 0 1px 2px #493015;
+      box-shadow: inset 0 0 0 3px #f3cb7d57, 0 3px 7px #805b3033;
+    }
+    #entrar svg { width: 50px; color: #f5d799 }
+    #entrar svg:last-child { transform: scaleX(-1) }
+    #criar { color: var(--azul); background: #fffaf066; font-size: 1.06rem }
+    #entrar:hover { filter: brightness(1.1) }
+    #criar:hover { background: #414f7614 }
+    .acao:active { transform: translateY(1px) }
+    #aviso {
+      margin: 0;
+      display: grid;
+      place-items: center;
+      font: .9rem/1.2 system-ui, sans-serif;
+    }
+    #aviso:not(:empty) { min-height: var(--divisor) }
+    #aviso:not(:empty) + .divisor { display: none }
+    @media (max-width: 600px), (max-aspect-ratio: 4/5) {
+      :root { --respiro: 32px }
+      .canto { width: 42px }
+      .lateral { display: none }
+      .astros { opacity: .55 }
+      .acao { gap: 12px }
+      #entrar svg { width: 32px }
+      #aviso { font-size: .8rem }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .acao { transition: box-shadow .2s, filter .2s, background-color .2s }
+      #entrar:hover { box-shadow: inset 0 0 0 3px #f3cb7d8c, 0 1px 13px #b87f395c }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .acao:active { transform: none }
+    }
+    @media (forced-colors: active) {
+      input { outline: revert }
+      .moldura, .astros, .anel, .trilha, .estrela-orbital { display: none }
+    }
+  </style>
+</head>
+<body>
+  <svg class="simbolos" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <path id="estrela" d="M0-12Q1-1 7 0Q1 1 0 12Q-1 1-7 0Q-1-1 0-12" fill="currentColor"/>
+      <g id="estrela-com-aro">
+        <circle r="32" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".55"/>
+        <use href="#estrela" transform="scale(1.8)" opacity=".84"/>
+      </g>
+      <symbol id="filigrana" viewBox="0 0 110 110">
+        <g fill="none" stroke="currentColor">
+          <path d="M0 56Q13 9 56 0M5 100V38L38 5H100M5 65C16 32 53 46 39 29C33 23 24 32 32 36M65 5C32 16 46 53 29 39C23 33 32 24 36 32"/>
+          <path d="M0 20L20 0M0 32L32 0M5 80Q9 49 25 48Q49 48 48 25Q49 9 80 5" stroke-width=".65"/>
+          <path d="M5 73L1 85L5 104L9 85ZM73 5L85 1L104 5L85 9Z" fill="currentColor" stroke="none"/>
+        </g>
+        <use href="#estrela" transform="translate(12 12) rotate(-45) scale(.75)"/>
+        <circle cx="44" cy="44" r="2" fill="currentColor"/>
+      </symbol>
+      <symbol id="marca" viewBox="0 0 22 160">
+        <path d="M11 0L14 49L21 80L14 111L11 160L8 111L1 80L8 49Z" fill="#ebdcc0" stroke="currentColor"/>
+        <use href="#estrela" transform="translate(11 80) scale(1 2)"/>
+      </symbol>
+      <symbol id="raio" viewBox="0 0 50 16">
+        <path d="M0 8L37 7L42 2L48 8L42 14L37 9Z" fill="currentColor"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- A textura repete um pequeno ladrilho de duas frequências de ruído. -->
+  <svg class="papel" aria-hidden="true">
+    <defs>
+      <filter id="fibras" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency=".01333" numOctaves="5" stitchTiles="stitch" result="nuvem"/>
+        <feTurbulence type="fractalNoise" baseFrequency=".56" numOctaves="3" stitchTiles="stitch"/>
+        <feBlend in2="nuvem" mode="multiply"/>
+        <feColorMatrix type="saturate" values="0"/>
+      </filter>
+      <pattern id="textura" width="300" height="300" patternUnits="userSpaceOnUse">
+        <rect width="300" height="300" filter="url(#fibras)"/>
+      </pattern>
+    </defs>
+    <rect width="100%" height="100%" fill="url(#textura)"/>
+  </svg>
+
+  <div class="moldura" aria-hidden="true">
+    <svg class="canto"><use href="#filigrana"/></svg>
+    <svg class="canto"><use href="#filigrana"/></svg>
+    <svg class="canto"><use href="#filigrana"/></svg>
+    <svg class="canto"><use href="#filigrana"/></svg>
+    <svg class="lateral" viewBox="0 0 22 160"><use href="#marca"/></svg>
+    <svg class="lateral" viewBox="0 0 22 160"><use href="#marca"/></svg>
+  </div>
+
+  <template id="modelo-estrela">
+    <svg class="estrela-orbital" viewBox="-16 -16 32 32" aria-hidden="true">
+      <use href="#estrela"/>
+    </svg>
+  </template>
+
+  <main>
+    <h1 class="oculto">Mushoku Tensei · Acesso</h1>
+    <figure class="arte">
+      <div class="anel" aria-hidden="true">
+        <svg class="anel-celeste" viewBox="-620 -620 1240 1240">
+          <g fill="none" stroke="currentColor" opacity=".39" stroke-width="1.6">
+            <circle r="586"/><circle r="597"/>
+            <circle r="552" stroke-dasharray="2 12" stroke-width="6"/>
+            <circle r="484"/><circle r="476" stroke-dasharray="6 12"/>
+          </g>
+          <use href="#estrela-com-aro" x="586"/>
+          <use href="#estrela-com-aro" x="-586"/>
+          <use href="#estrela-com-aro" transform="rotate(60) translate(586) scale(.68)"/>
+          <use href="#estrela-com-aro" transform="rotate(120) translate(586) scale(.68)"/>
+          <use href="#estrela-com-aro" transform="rotate(240) translate(586) scale(.68)"/>
+          <use href="#estrela-com-aro" transform="rotate(300) translate(586) scale(.68)"/>
+        </svg>
+      </div>
+      <svg class="astros" viewBox="-1200 -550 2400 1100" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="1.4" opacity=".55">
+          <path d="M-1090 -217L-933 -170L-815 -263L-723 -109L-889 22L-933 -170M758 111L846 -58L954 87L1070 54L1029 182L954 87" stroke-dasharray="5 6"/>
+          <circle cx="-933" cy="-170" r="22"/><circle cx="954" cy="87" r="18"/>
+        </g>
+        <g opacity=".84">
+          <use href="#estrela" transform="translate(-933 -170) scale(2.6)"/>
+          <use href="#estrela" transform="translate(954 87) scale(2.6)"/>
+          <use href="#estrela" x="-1090" y="-217"/><use href="#estrela" x="-815" y="-263"/>
+          <use href="#estrela" x="-723" y="-109"/><use href="#estrela" x="-889" y="22"/>
+          <use href="#estrela" x="758" y="111"/><use href="#estrela" x="846" y="-58"/>
+          <use href="#estrela" x="1070" y="54"/><use href="#estrela" x="1029" y="182"/>
+        </g>
+      </svg>
+      <!-- Os dois arcos se encontram nas laterais, onde Z muda de sinal. -->
+      <svg class="trilha" viewBox="-100 -100 200 200" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M-100 0A100 100 0 0 1 100 0"/>
+        <path d="M-100 0A100 94 0 0 1 100 0" stroke-dasharray="2 6"/>
+      </svg>
+      <svg class="trilha frente" viewBox="-100 -100 200 200" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M-100 0A100 100 0 0 0 100 0"/>
+        <path d="M-100 0A100 94 0 0 0 100 0" stroke-dasharray="2 6"/>
+      </svg>
+      <img src="web/✧ Mushoku Tensei_ Reencarnação Sem Emprego (Mushoku Tensei) ✧.jpeg"
+           width="735" height="1094" alt="Quatro perfis entre florestas, castelos e luzes mágicas de Mushoku Tensei">
+      <div class="luz" aria-hidden="true" hidden>
+        <svg id="brilhos" width="735" height="1094">
+          <defs>
+            <radialGradient id="aura">
+              <stop stop-color="white"/>
+              <stop offset=".18" stop-color="#ffda83" stop-opacity=".85"/>
+              <stop offset="1" stop-color="#ffbb47" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="gelo">
+              <stop stop-color="white"/>
+              <stop offset="1" stop-color="#78bfff" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <circle cx="430" cy="182" r="76" fill="url(#aura)"/>
+          <circle cx="358" cy="257" r="22" fill="url(#aura)"/>
+          <circle cx="227" cy="532" r="42" fill="url(#aura)"/>
+          <circle cx="354" cy="603" r="52" fill="url(#gelo)"/>
+          <circle cx="470" cy="639" r="54" fill="url(#gelo)"/>
+          <circle cx="445" cy="878" r="42" fill="url(#aura)"/>
+        </svg>
+        <svg id="selo" width="120" height="120" viewBox="397 275 120 120" stroke="#ffdc85" fill="none" stroke-width="2">
+          <circle cx="457" cy="335" r="53" stroke-dasharray="23 7 2 7 3 41.25"/>
+          <circle cx="457" cy="335" r="45" stroke-dasharray="1.8 6.05" stroke-width="4"/>
+          <path d="M457 299L488 353H426ZM457 371L426 317H488Z"/>
+          <circle cx="457" cy="282" r="5" fill="#fff7ce"/>
+        </svg>
+      </div>
+    </figure>
+
+    <section class="acesso" aria-label="Acesso à conta">
+      <p id="aviso" role="status"></p>
+      <svg class="divisor" viewBox="0 0 368 38" aria-hidden="true">
+        <path d="M0 19H142L158 15L174 19L158 23L142 19M368 19H226L210 15L194 19L210 23L226 19" fill="none" stroke="currentColor"/>
+        <use href="#estrela" x="184" y="19"/>
+      </svg>
+      <div class="controles">
+        <div class="campo">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M3 6L12 13L21 6"/></svg>
+          <label for="email" class="oculto">E-mail</label>
+          <input id="email" type="email" autocomplete="username" placeholder="E-mail">
+        </div>
+        <div class="campo">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="12" rx="2"/><path d="M7 10V7A5 5 0 0 1 17 7V10M12 15V17"/></svg>
+          <label for="senha" class="oculto">Senha</label>
+          <input id="senha" type="password" autocomplete="current-password" placeholder="Senha">
+          <button class="icone" id="revelar" type="button" aria-label="Mostrar senha" aria-pressed="false" aria-controls="senha" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M2 12Q12 -2 22 12Q12 26 2 12Z"/><circle cx="12" cy="12" r="3"/>
+              <path class="ativo" d="M3 3L21 21"/>
+            </svg>
+          </button>
+        </div>
+        <button class="acao" type="button" id="entrar" disabled>
+          <svg viewBox="0 0 50 16" aria-hidden="true"><use href="#raio"/></svg>
+          Entrar
+          <svg viewBox="0 0 50 16" aria-hidden="true"><use href="#raio"/></svg>
+        </button>
+        <button class="acao" type="button" id="criar" disabled>Criar conta</button>
+      </div>
+      <noscript>Login e cadastro ainda indisponíveis.</noscript>
+    </section>
+  </main>
+</body>
+</html>
