@@ -1,11 +1,14 @@
 """Database module for MySQL connection and user table management.
 
 Reads configuration from environment variables (DB_HOST, DB_PORT, DB_NAME,
-DB_USER, DB_PASSWORD). All credentials should be set via .env file or Docker
-Compose environment/env_file directives.
+DB_USER, DB_PASSWORD). These should be set via .env file or Docker Compose
+env_file directive.
 
-The mysql CLI user 'root' is expected to have its password as
-MYSQL_ROOT_PASSWORD from the docker-compose mysql service .env file.
+The mysql service uses the init.sql startup script to initialize the database.
+The application connects using the configured credentials.
+
+Argon2id PasswordHasher is configured with unique salt per password,
+ensuring two accounts with the same password have different hashes.
 """
 
 import os
@@ -25,18 +28,15 @@ password_hasher = PasswordHasher()
 
 
 def get_db_connection() -> mysql.connector.connection.MySQLConnection:
-    """Get a connection to the MySQL database using environment variables.
+    """Get a connection to the MySQL database.
 
     Reads from required environment variables with no defaults - will raise
-    ImproperlyConfigured if any are missing, forcing explicit configuration.
+    ValueError if any are missing, forcing explicit configuration.
+
+    The mysql service is expected to have its database already configured
+    via the init.sql startup script.
     """
-    required_vars = [
-        "DB_HOST",
-        "DB_PORT",
-        "DB_NAME",
-        "DB_USER",
-        "DB_PASSWORD",
-    ]
+    required_vars = ["DB_HOST", "DB_PORT", "DB_NAME", "DB_USER", "DB_PASSWORD"]
     missing = [var for var in required_vars if not os.getenv(var)]
     if missing:
         raise ValueError(
@@ -64,6 +64,8 @@ def init_db(connection: mysql.connector.connection.MySQLConnection) -> None:
     """Initialize the database with the users table if it doesn't exist.
 
     Creates the table idempotently - safe to call on every application start.
+    This connects as the application user, so the table must already exist
+    or be created by another mechanism (e.g., init.sql).
     """
     try:
         cursor = connection.cursor()

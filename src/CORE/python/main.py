@@ -25,7 +25,7 @@ app = FastAPI(
     description="API for MUSHOKO site with authentication",
 )
 
-
+#estudar o qual ação esta sendo afetada pelo @
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     """Initialize database on startup."""
