@@ -1,20 +1,8 @@
 # Mushoku Tensei · Acesso · Estilo A
 
-Abra [src/APP/index.html](../src/APP/index.html) em um navegador atualizado.
-Mantenha `front.js` e `style.css` ao lado do HTML e a ilustração original
-em `images/mushoku-tensei.jpeg`. A página funciona offline.
-
-Com JavaScript habilitado, a animação começa automaticamente ao abrir
-ou recarregar a página, inclusive com movimento reduzido no sistema.
-A cena não tem controle de pausa. As configurações do navegador e do
-sistema permanecem intactas.
-
-## Escopo
-
-Esta é a interface visual. Use apenas dados de teste. Entrar e Criar conta
-exibem um aviso local de indisponibilidade. Não há envio, validação de
-credenciais, cadastro, persistência ou sessão implementados nesta tela.
-O exemplo de integração entre Python e Rust é independente da tela de acesso.
+Inicie o site conforme o [README](../README.md). A arte da tela de acesso
+mantém a animação do pergaminho. Após autenticar, o site abre o clipe da Eris
+e depois a mesa. Com movimento reduzido, a passagem usa um indicador estático.
 
 ## Como funciona
 
@@ -28,10 +16,8 @@ O exemplo de integração entre Python e Rust é independente da tela de acesso.
   ponto do desenho continua alinhado ao mesmo castelo quando a janela muda.
   Um canvas exigiria dimensionar a superfície e redesenhá-la a cada quadro.
   Não há modelos 3D que justifiquem Three.js ou WebGL.
-- JavaScript nativo usa eventos do DOM para alternar a visibilidade da senha,
-  informar a indisponibilidade das ações e acompanhar a aba. A página tem
-  poucos estados locais. React ou Vue trariam dependências e outra camada
-  de manutenção para esses controles. O JS não lê os valores digitados.
+- JavaScript nativo aplica o catálogo de textos, controla a visibilidade da
+  senha, envia o formulário ao FastAPI e acompanha a visibilidade da aba.
 - Dentro da arte, a Web Animations API cria a rotação do selo, seis brilhos
   e 23 partículas. O ciclo dura 10 segundos. Atrasos negativos distribuem as
   partículas ao longo do ciclo e cada uma some antes de voltar ao início.
@@ -84,5 +70,5 @@ sem recortar personagens ou carregar um motor 3D.
    reduzido e confirme o início sem clicar. Troque de aba e volte para
    conferir a retomada automática.
 3. Percorra os controles com Tab. Teste o ícone da senha com texto fictício.
-4. Use Enter no campo de senha e acione Criar conta. Confira o aviso de cada
-   ação, a permanência na página e a ausência de envio de credenciais.
+4. Use Enter no campo de senha com uma conta de teste. Confira a passagem
+   para a mesa e a opção **Sair**. Use uma senha incorreta para testar o aviso.

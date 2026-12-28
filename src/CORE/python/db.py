@@ -92,7 +92,8 @@ def init_db(connection: mysql.connector.connection.MySQLConnection) -> None:
         raise
 
 
-def register_user(connection: mysql.connector.connection.MySQLConnection, email: str, password: str) -> dict:
+def register_user(connection: mysql.connector.connection.MySQLConnection,
+                  email: str, password: str, nome_personagem: str | None = None) -> dict:
     """Register a new user with email and password.
 
     Uses Argon2id for password hashing (automatically generates unique salt).
@@ -105,15 +106,16 @@ def register_user(connection: mysql.connector.connection.MySQLConnection, email:
 
         cursor = connection.cursor()
         cursor.execute(
-            "INSERT INTO users (email, argon2_hash) VALUES (%s, %s)",
-            (email, argon2_hash),
+            "INSERT INTO users (email, argon2_hash, nome_personagem) VALUES (%s, %s, %s)",
+            (email, argon2_hash, nome_personagem),
         )
+        user_id = cursor.lastrowid
         connection.commit()
         cursor.close()
 
         return {
             "status": "success",
-            "user_id": cursor.lastrowid if cursor.lastrowid else None,
+            "user_id": user_id,
             "email": email,
             "argon2_hash": argon2_hash,
         }
@@ -134,7 +136,7 @@ def verify_user(connection: mysql.connector.connection.MySQLConnection, email: s
     try:
         cursor = connection.cursor(dictionary=True)
         cursor.execute(
-            "SELECT id, email, argon2_hash FROM users WHERE email = %s",
+            "SELECT id, email, argon2_hash, nome_personagem FROM users WHERE email = %s FOR UPDATE",
             (email,),
         )
         user = cursor.fetchone()
@@ -149,6 +151,7 @@ def verify_user(connection: mysql.connector.connection.MySQLConnection, email: s
                 "id": user["id"],
                 "email": user["email"],
                 "verified": True,
+                "nome_personagem": user["nome_personagem"],
             }
         except Exception:
             # Argon2 verification failed (wrong password)

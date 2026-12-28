@@ -1,0 +1,238 @@
+body > main[hidden] { display: none }
+
+.hub-ativo { background: #0e1520; }
+.hub-ativo > :is(.moldura, .papel) { visibility: hidden; }
+
+#painel-jogador {
+  --bg-deep: #0e1520;
+  --bg-card: rgba(20, 29, 43, .78);
+  --bg-card-hover: rgba(28, 41, 61, .9);
+  --gold: #c9a255;
+  --gold-soft: rgba(201, 162, 85, .35);
+  --text-main: #efe5cf;
+  --text-muted: #bcb29d;
+  --accent-ficha: #c9a255;
+  --accent-itens: #d98a3c;
+  --accent-mapa: #4e8cc9;
+  --accent-combate: #a63a3a;
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: stretch;
+  align-items: stretch;
+  min-height: 100svh;
+  padding: 0;
+  color: var(--text-main);
+  background: var(--bg-deep);
+}
+
+.hub-fundo {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  z-index: -1;
+  background: var(--bg-deep);
+}
+.hub-fundo::before,
+.hub-fundo::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+}
+.hub-fundo::before {
+  background: url("midia/panorama-hub.webp") center / cover no-repeat;
+  animation: panorama-hub 30s ease-in-out infinite alternate;
+}
+.hub-fundo::after {
+  background: linear-gradient(180deg, rgba(10, 14, 22, .72), rgba(10, 14, 22, .58) 50%, rgba(10, 14, 22, .86));
+}
+@keyframes panorama-hub {
+  to { transform: scale(1.05); }
+}
+
+.hub-hud {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: clamp(14px, 2.4vw, 40px);
+  align-items: center;
+  padding: 16px clamp(18px, 4vw, 72px);
+  border-bottom: 1px solid var(--gold-soft);
+  background: rgba(10, 16, 26, .94);
+  box-shadow: 0 8px 32px #050a1654;
+}
+
+.hub-jogador,
+.hub-acoes {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.hub-avatar {
+  display: grid;
+  place-items: center;
+  flex: 0 0 44px;
+  height: 44px;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 3px #c9a25524;
+  color: var(--gold);
+  background: radial-gradient(circle, #374050, #151d29 72%);
+  font-size: 1.25rem;
+}
+.hub-identidade { min-width: 0; }
+.hub-identidade h1 {
+  margin: 0 0 2px;
+  font-size: clamp(1.06rem, 1.65vw, 1.4rem);
+  font-weight: normal;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+.hub-nivel { color: var(--text-muted); font: .73rem/1.2 system-ui, sans-serif; }
+.hub-avatar { width: 44px; overflow: hidden; }
+.hub-avatar img { width: 100%; height: 100%; object-fit: cover; }
+.hub-acoes { gap: 8px; }
+.hub-controle {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 7px 11px;
+  border: 1px solid var(--gold-soft);
+  border-radius: 3px;
+  background: #172231;
+  color: var(--text-main);
+  font: .78rem/1 system-ui, sans-serif;
+}
+.hub-controle:hover, .hub-controle[aria-pressed="true"] { border-color: var(--gold); color: #f4d69b; }
+.hub-icone, .hub-marca {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.hub-controle .hub-icone { width: 19px; }
+
+.hub-mesa {
+  width: min(100%, 1050px);
+  margin: auto;
+  padding: clamp(32px, 6.5vh, 90px) clamp(18px, 6vw, 72px);
+}
+.hub-mesa h2 {
+  margin: 0;
+  text-align: center;
+  font-size: clamp(2.15rem, 5.2vw, 4rem);
+  font-weight: normal;
+  letter-spacing: -.035em;
+  line-height: 1.13;
+  text-shadow: 0 4px 25px #050a16;
+}
+.hub-divisor {
+  width: min(320px, 70%);
+  margin: 12px auto 28px;
+  min-height: 23px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  color: var(--gold);
+}
+.hub-divisor svg { width: 18px; flex-shrink: 0; }
+.hub-divisor::before, .hub-divisor::after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  background: linear-gradient(90deg, transparent, var(--gold-soft));
+}
+.hub-divisor::after { transform: scaleX(-1); }
+.hub-cartoes {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(12px, 2vw, 24px);
+  margin: 0;
+  padding: 0;
+}
+.hub-card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: 10px;
+  width: 100%;
+  height: 100%;
+  min-height: clamp(142px, 21vh, 184px);
+  padding: clamp(17px, 3vw, 33px);
+  border: 1px solid var(--gold-soft);
+  border-left: 3px solid var(--acento);
+  border-radius: 4px;
+  background: var(--bg-card);
+  text-align: left;
+  transition: transform .2s, border-color .2s, background-color .2s, box-shadow .2s;
+}
+.hub-card:hover, .hub-card:focus-visible {
+  border-color: var(--acento);
+  background: var(--bg-card-hover);
+  box-shadow: 0 10px 24px color-mix(in srgb, var(--acento), transparent 78%);
+  backdrop-filter: blur(8px);
+}
+@media (hover: hover) { .hub-card:hover { transform: translateY(-4px); } }
+#painel-jogador button:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.hub-card-combate { --acento: var(--accent-combate); }
+.hub-card-ficha { --acento: var(--accent-ficha); }
+.hub-card-itens { --acento: var(--accent-itens); }
+.hub-card-mapa { --acento: var(--accent-mapa); }
+.hub-card-titulo {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-size: clamp(1.16rem, 2.13vw, 1.65rem);
+}
+.hub-card-titulo svg {
+  flex: 0 0 28px;
+  height: 28px;
+  color: color-mix(in srgb, var(--acento), var(--text-main) 35%);
+}
+.hub-card-descricao { color: var(--text-muted); }
+.hub-marca {
+  position: absolute;
+  z-index: -1;
+  right: 5%;
+  bottom: -15%;
+  width: min(43%, 150px);
+  color: var(--text-main);
+  opacity: .075;
+}
+.hub-dialogo {
+  width: min(380px, calc(100% - 32px));
+  padding: 28px;
+  color: var(--text-main);
+  border: 1px solid var(--gold);
+  border-radius: 4px;
+  background: #151f2e;
+  box-shadow: 0 14px 70px #070c19;
+}
+.hub-dialogo::backdrop { background: #070c19ba; }
+.hub-dialogo h2 { margin: 0; font-weight: normal; }
+.hub-dialogo form { margin-top: 19px; }
+
+@media (max-width: 767px) {
+  .hub-hud {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px;
+  }
+  .hub-jogador { grid-column: 1; grid-row: 1; }
+  .hub-acoes { grid-column: 2; grid-row: 1; }
+  .hub-mesa { margin: 0 auto; }
+  .hub-cartoes { grid-template-columns: minmax(0, 1fr); }
+  .hub-divisor { margin-bottom: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hub-fundo::before { animation: none; }
+  .hub-card { transition: none; }
+  .hub-card:hover { transform: none; }
+}

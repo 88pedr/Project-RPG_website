@@ -1,0 +1,18 @@
+{
+  "identidade": {
+    "raca": "texto", "idade_origem": "texto", "alinhamento_continente": "texto", "titulo_ocupacao": "texto"
+  },
+  "maestrias": {
+    "espada": "rank", "agua": "rank", "norte": "rank", "magia": "rank"
+  },
+  "atributos": {
+    "forca": "texto", "destreza_precisao": "texto", "constituicao_vitalidade": "texto",
+    "inteligencia": "texto", "sabedoria": "texto", "carisma": "texto",
+    "capacidade_magica": "texto", "aura_combate": "texto"
+  },
+  "recursos": { "pv": "par", "pm": "par", "defesa_ca": "texto", "deslocamento": "texto" },
+  "tracos": { "olhos_maldicoes": "longo", "conjuracao": "texto", "idiomas": "texto" },
+  "magias": { "feiticos": "longo", "artes_marciais": "longo" },
+  "inventario": { "equipamentos": "longo", "cura_catalisadores": "longo", "moedas": "texto" },
+  "historia": { "aparencia_personalidade": "longo", "objetivo_gancho": "longo" }
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-texto="painel.ficha"></title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="ficha.css">
+  <script src="textos.js" defer></script>
+  <script src="foto.js" defer></script>
+  <script src="ficha.js" defer></script>
+</head>
+<body class="ficha-pagina">
+  <main class="ficha-conteudo">
+    <header class="ficha-topo">
+      <div>
+        <a href="/src/APP/?mesa=1" data-texto="ficha.voltar"></a>
+        <h1 data-texto="painel.ficha"></h1>
+      </div>
+      <form id="form-foto">
+        <div class="ficha-retrato"><img id="foto-personagem" hidden data-alt="foto.alt"></div>
+        <div>
+          <label for="arquivo-foto" data-texto="foto.enviar"></label>
+          <input id="arquivo-foto" type="file" accept="image/jpeg,image/png,image/webp" required>
+          <button class="ficha-botao" type="submit" data-texto="foto.salvar" disabled></button>
+          <p id="aviso-foto" role="status"></p>
+        </div>
+      </form>
+    </header>
+    <form id="form-ficha" hidden>
+      <div id="ficha-grupos"></div>
+      <div class="ficha-acoes">
+        <button class="ficha-botao" type="submit" data-texto="ficha.salvar"></button>
+        <p id="aviso-ficha" role="status"></p>
+      </div>
+    </form>
+    <p id="aviso-ficha-pagina" role="status"></p>
+  </main>
+</body>
+</html>

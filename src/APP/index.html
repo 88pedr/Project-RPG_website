@@ -4,10 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ede5d6">
-  <title>Mushoku Tensei · Entrar</title>
+  <title data-texto="login.titulo"></title>
   <link rel="icon" type="image/svg+xml" href="../../images/estrela.svg">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="painel.css">
+  <script src="textos.js" defer></script>
+  <script src="foto.js" defer></script>
+  <script src="painel.js" defer></script>
+  <script src="transicao.js" defer></script>
   <script src="front.js" defer></script>
+  <script src="contas.js" defer></script>
 </head>
 <body>
   <svg class="simbolos" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -68,7 +74,7 @@
   </template>
 
   <main>
-    <h1 class="oculto">Mushoku Tensei · Acesso</h1>
+    <h1 class="oculto" data-texto="login.cabecalho"></h1>
     <figure class="arte">
       <div class="anel" aria-hidden="true">
         <svg class="anel-celeste" viewBox="-620 -620 1240 1240">
@@ -109,7 +115,7 @@
         <path d="M-100 0A100 94 0 0 0 100 0" stroke-dasharray="2 6"/>
       </svg>
       <img src="../../images/mushoku-tensei.jpeg"
-           width="735" height="1094" alt="Quatro perfis entre florestas, castelos e luzes mágicas de Mushoku Tensei">
+           width="735" height="1094" data-alt="login.arte">
       <div class="luz" aria-hidden="true" hidden>
         <svg id="brilhos" width="735" height="1094">
           <defs>
@@ -139,38 +145,98 @@
       </div>
     </figure>
 
-    <section class="acesso" aria-label="Acesso à conta">
+    <section class="acesso" data-aria-label="login.acesso">
       <p id="aviso" role="status"></p>
       <svg class="divisor" viewBox="0 0 368 38" aria-hidden="true">
         <path d="M0 19H142L158 15L174 19L158 23L142 19M368 19H226L210 15L194 19L210 23L226 19" fill="none" stroke="currentColor"/>
         <use href="#estrela" x="184" y="19"/>
       </svg>
-      <div class="controles">
+      <form class="controles" id="login">
         <div class="campo">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M3 6L12 13L21 6"/></svg>
-          <label for="email" class="oculto">E-mail</label>
-          <input id="email" type="email" autocomplete="username" placeholder="E-mail">
+          <label for="email" class="oculto" data-texto="login.email"></label>
+          <input id="email" type="email" autocomplete="username" data-placeholder="login.email" required>
         </div>
         <div class="campo">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="12" rx="2"/><path d="M7 10V7A5 5 0 0 1 17 7V10M12 15V17"/></svg>
-          <label for="senha" class="oculto">Senha</label>
-          <input id="senha" type="password" autocomplete="current-password" placeholder="Senha">
-          <button class="icone" id="revelar" type="button" aria-label="Mostrar senha" aria-pressed="false" aria-controls="senha" hidden>
+          <label for="senha" class="oculto" data-texto="login.senha"></label>
+          <input id="senha" type="password" autocomplete="current-password" data-placeholder="login.senha" required>
+          <button class="icone" id="revelar" type="button" data-aria-label="login.mostrar" aria-pressed="false" aria-controls="senha" hidden>
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M2 12Q12 -2 22 12Q12 26 2 12Z"/><circle cx="12" cy="12" r="3"/>
               <path class="ativo" d="M3 3L21 21"/>
             </svg>
           </button>
         </div>
-        <button class="acao" type="button" id="entrar" disabled>
+        <button class="acao-texto" id="esqueceu-senha" type="button" data-texto="login.esqueceu"></button>
+        <button class="acao" type="submit" id="entrar" disabled>
           <svg viewBox="0 0 50 16" aria-hidden="true"><use href="#raio"/></svg>
-          Entrar
+          <span data-texto="login.entrar"></span>
           <svg viewBox="0 0 50 16" aria-hidden="true"><use href="#raio"/></svg>
         </button>
-        <button class="acao" type="button" id="criar" disabled>Criar conta</button>
-      </div>
-      <noscript>Login e cadastro ainda indisponíveis.</noscript>
+        <button class="acao" type="button" id="criar" disabled data-texto="cadastro.titulo"></button>
+      </form>
+      <button id="audio-login" class="acao-texto" type="button" aria-pressed="false" data-texto="audio.ativar"></button>
+      <noscript>Ative o JavaScript para entrar.</noscript>
     </section>
+    <dialog class="contas" id="cadastro" aria-labelledby="titulo-cadastro">
+      <h2 id="titulo-cadastro" data-texto="cadastro.titulo"></h2>
+      <form id="form-cadastro">
+        <label><span data-texto="cadastro.nome"></span><input name="personagem" maxlength="80" pattern=".*\S.*" required autofocus></label>
+        <label><span data-texto="login.email"></span><input name="email" type="email" autocomplete="email" maxlength="255" required></label>
+        <label><span data-texto="login.senha"></span><input name="senha" type="password" autocomplete="new-password" minlength="8" maxlength="128" required></label>
+        <label><span data-texto="cadastro.confirmar"></span><input name="confirmacao" type="password" autocomplete="new-password" minlength="8" maxlength="128" required></label>
+        <p role="status"></p>
+        <button class="acao" type="submit" data-texto="cadastro.titulo"></button>
+      </form>
+      <button class="acao-texto fechar-contas" type="button" data-texto="comum.cancelar"></button>
+    </dialog>
+
+    <dialog class="contas" id="recuperacao" aria-labelledby="titulo-recuperacao">
+      <h2 id="titulo-recuperacao" data-texto="recuperacao.titulo"></h2>
+      <form id="form-recuperacao">
+        <label><span data-texto="login.email"></span><input name="email" type="email" autocomplete="email" maxlength="255" required autofocus></label>
+        <label><span data-texto="cadastro.nome"></span><input name="personagem" maxlength="80" aria-describedby="ajuda-nome"></label>
+        <small id="ajuda-nome" data-texto="recuperacao.ajuda"></small>
+        <button class="acao" type="submit" data-texto="recuperacao.enviar"></button>
+      </form>
+      <form id="form-codigo" hidden>
+        <label><span data-texto="recuperacao.codigo"></span><input name="codigo" autocomplete="one-time-code" autocapitalize="none" spellcheck="false" required></label>
+        <button class="acao" type="submit" data-texto="recuperacao.confirmar"></button>
+      </form>
+      <form id="form-nova-senha" hidden>
+        <label><span data-texto="recuperacao.nova"></span><input name="senha" type="password" autocomplete="new-password" minlength="8" maxlength="128" required></label>
+        <label><span data-texto="recuperacao.repetir"></span><input name="confirmacao" type="password" autocomplete="new-password" minlength="8" maxlength="128" required></label>
+        <button class="acao" type="submit" data-texto="recuperacao.salvar"></button>
+      </form>
+      <p role="status"></p>
+      <button class="acao-texto fechar-contas" type="button" data-texto="comum.cancelar"></button>
+    </dialog>
+
+    <dialog id="transicao" data-aria-label="transicao.titulo">
+      <video id="cena-eris" data-src="midia/eris-transicao.mp4" preload="none" playsinline></video>
+      <div class="status-transicao" role="status">
+        <svg class="sylphie" viewBox="0 0 42 40" aria-hidden="true">
+          <g class="sylphie-corpo">
+            <path class="sylphie-capa" d="M21 20 8 26l3-8-7 1 5-6 13 3z" fill="#617f72"/>
+            <path d="M24 18q-5 4-7 11l11 2 1-11z" fill="#d8dfbd"/>
+            <path d="M18 12 11 9l6 8m13-5 8-5-4 9" fill="#ddb790" stroke="#243830" stroke-linejoin="round"/>
+            <path d="M17 10q0-9 11-8 9 1 8 11l-3 7-13-2z" fill="#a4c880" stroke="#243830"/>
+            <path d="M22 10q2 2 9 0l2 4-4 6-6-1q-4-3-1-9" fill="#efd2a6"/>
+            <path d="M21 7l-1 8 7-4 3-4z" fill="#a4c880"/>
+            <circle cx="30" cy="13.5" r="1" fill="#434a32"/>
+            <path d="m26 22 5 3 4-3" fill="none" stroke="#819a6c" stroke-width="3" stroke-linecap="round"/>
+            <path class="sylphie-passo sylphie-passo-tras" d="m24 29 1 5 6 2" fill="none" stroke="#4b5245" stroke-width="3" stroke-linecap="round"/>
+            <path class="sylphie-passo" d="m22 29-5 5-4 1" fill="none" stroke="#839470" stroke-width="3" stroke-linecap="round"/>
+          </g>
+        </svg>
+        <span data-texto="transicao.carregando"></span>
+        <span class="pontos-transicao" aria-hidden="true"><i></i><i></i><i></i></span>
+      </div>
+    </dialog>
   </main>
+  <div id="rasgo-transicao" aria-hidden="true" hidden></div>
+  <audio id="trilha-ambiente" src="midia/trilha-ambiente.webm" loop preload="none"></audio>
+  <audio id="som-corte" src="midia/corte.wav" preload="none"></audio>
 </body>
 </html>

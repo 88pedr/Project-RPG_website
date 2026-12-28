@@ -13,11 +13,13 @@ const ORBITA = {
 };
 
 function configurarAcesso() {
+  const acesso = document.querySelector('.acesso');
+  const formulario = document.querySelector('#login');
+  const email = document.querySelector('#email');
   const senha = document.querySelector('#senha');
   const revelar = document.querySelector('#revelar');
   const aviso = document.querySelector('#aviso');
   const entrar = document.querySelector('#entrar');
-  const criar = document.querySelector('#criar');
 
   revelar.hidden = false;
   revelar.addEventListener('click', () => {
@@ -26,18 +28,35 @@ function configurarAcesso() {
     revelar.setAttribute('aria-pressed', String(exibir));
   });
 
-  // Sem contrato de autenticação. Nenhuma ação consulta os valores dos campos.
+  const abrirMesa = configurarTransicao();
+
   entrar.disabled = false;
-  criar.disabled = false;
-  entrar.addEventListener('click', () => {
-    aviso.textContent = 'Login ainda indisponível.';
-  });
-  criar.addEventListener('click', () => {
-    aviso.textContent = 'Cadastro ainda indisponível.';
-  });
-  document.querySelector('.controles').addEventListener('keydown', (event) => {
-    if (event.key === 'Enter' && !event.isComposing && event.target.matches('input')) {
-      entrar.click();
+  formulario.addEventListener('submit', async (evento) => {
+    evento.preventDefault();
+    if (entrar.disabled) return;
+    entrar.disabled = true;
+    aviso.textContent = '';
+    try {
+      const resposta = await fetch('/app/login', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: email.value.trim(), password: senha.value }),
+      });
+      if (resposta.status === 401) {
+        aviso.textContent = texto('login.invalido');
+        return;
+      }
+      const dados = resposta.ok ? await resposta.json() : null;
+      if (dados?.status !== 'success') {
+        aviso.textContent = texto('login.erro');
+        return;
+      }
+      formulario.reset();
+      await abrirMesa(dados.nome_personagem);
+    } catch {
+      aviso.textContent = texto('login.erro');
+    } finally {
+      entrar.disabled = false;
     }
   });
 }
@@ -195,9 +214,10 @@ function configurarLuzes() {
   }
 
   function atualizarVisibilidade() {
-    pausarOrbita(document.hidden);
+    const pausado = document.hidden || camada.closest('main').hidden;
+    pausarOrbita(pausado);
     for (const efeito of animacoes) {
-      if (document.hidden) efeito.pause();
+      if (pausado) efeito.pause();
       else efeito.play();
     }
   }
@@ -205,8 +225,9 @@ function configurarLuzes() {
   camada.hidden = false;
   iniciar();
   document.addEventListener('visibilitychange', atualizarVisibilidade);
+  window.addEventListener('mushoko:hub', atualizarVisibilidade);
   atualizarVisibilidade();
 }
 
-configurarAcesso();
+catalogoPronto.then(configurarAcesso);
 configurarLuzes();
