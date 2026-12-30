@@ -213,8 +213,9 @@ function configurarLuzes() {
     });
   }
 
+  const reduzirMovimento = matchMedia('(prefers-reduced-motion: reduce)');
   function atualizarVisibilidade() {
-    const pausado = document.hidden || camada.closest('main').hidden;
+    const pausado = reduzirMovimento.matches || document.hidden || camada.closest('main').hidden;
     pausarOrbita(pausado);
     for (const efeito of animacoes) {
       if (pausado) efeito.pause();
@@ -224,6 +225,7 @@ function configurarLuzes() {
 
   camada.hidden = false;
   iniciar();
+  reduzirMovimento.addEventListener('change', atualizarVisibilidade);
   document.addEventListener('visibilitychange', atualizarVisibilidade);
   window.addEventListener('mushoko:hub', atualizarVisibilidade);
   atualizarVisibilidade();

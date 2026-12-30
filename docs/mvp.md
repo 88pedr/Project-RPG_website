@@ -51,3 +51,16 @@ Os quatro recursos de execução estão em `src/APP/midia/`: clipe curto,
 trilha fornecida, efeito de lâmina e panorama. O Compose foi preparado para
 teste local. O padrão da aplicação exige cookie seguro fora da configuração
 HTTP de demonstração. [Guia de sessões OWASP](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html)
+
+## Regressão HTTP
+
+Em `src/CORE/python`, com as dependências de desenvolvimento, execute
+`python -B -m unittest discover -s tests -v`. Sem banco, dois casos rodam
+e o caso de integração aparece como ignorado.
+
+Para executar os três, use exclusivamente um MySQL 8.4 descartável em rede
+isolada, com `DB_HOST=127.0.0.1`, `DB_PORT=3306`, `DB_NAME=mushoko_test`,
+`MUSHOKO_TEST_MYSQL=1` e credenciais temporárias em `DB_USER` e `DB_PASSWORD`.
+Deixe `MONGO_URI` ausente. A inicialização aplica migrações e o teste grava
+duas contas e uma foto. Verifique que a suíte termina sem casos ignorados.
+A prova de logout reapresenta o cookie anterior e exige 401 para ficha e foto.

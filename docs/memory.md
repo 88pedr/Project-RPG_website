@@ -1,0 +1,40 @@
+# Memória do SITE_MUSHOKO
+
+**Última atualização — 29/12/2026** · datas no horário da Bahia.
+
+[Regras](rule.md) · [Arquitetura](arquiteture.md) · [PRD](PRD.md) · [Design](design.md) · [Tarefas](task.md)
+
+## Como registrar
+
+Toda mudança importante exige uma entrada nova neste arquivo. Acrescente-a
+ao fim do histórico, preserve os registros anteriores e atualize a data do
+cabeçalho. Registre data, contexto, decisão e motivo, arquivos e dados
+afetados, verificações, pendências e commit quando disponível. Identifique
+se o fato vem do Git, de uma validação ou de uma decisão do Pedro. Preserve
+a distinção entre protótipo, alteração aplicada e publicação. Se uma
+decisão mudar, registre a revisão em uma entrada nova.
+
+## Histórico
+
+| Data | Decisão, mudança ou evidência | Git |
+|---|---|---|
+| 12–26/10/2026 | O repositório foi iniciado e recebeu experimentos de HTML e arquivos de estudo do site de RPG. Ainda era uma base inicial de interface. | `0328d25`, `78040d0`, `d1a4264` |
+| 22/12/2026 | A primeira etapa do frontend em HTML/JavaScript foi registrada. O histórico do GitHub e o trabalho local foram reunidos. | `82259f3`, `d6207bf` |
+| 23/12/2026 | A reorganização criou `src/APP`, a base FastAPI em `src/CORE/python`, a área Rust, Docker e a documentação da animação do pergaminho. A compilação Rust ficou como estudo independente do fluxo web. | `b7a3ffe`, `d181e1d` |
+| 25/12/2026 | O MySQL passou a ser a persistência de contas, com e-mail único e senha em hash Argon2id. Entraram cadastro, verificação de credenciais e configuração por ambiente. | `a2c89e6` |
+| 26/12/2026 | A configuração do MySQL e os materiais da transição foram revisados. A gravação inicial era silenciosa. A primeira prévia recortou o contra-ataque da Eris e chegou a oferecer **Pular**. O painel provisório tinha dois GIFs e abria após a transição. | `442af29` para configuração e referências. Os protótipos ficaram nas cópias de teste. |
+| 26/12/2026 | O cadastro passou a coletar o nome do personagem. A recuperação passou a usar Mailpit no ambiente local, resposta inicial genérica, código e autorização temporária de uso único. Cinco erros bloqueiam o código, e o nome pode ficar ausente nas contas anteriores. Testes da prévia confirmaram a senha nova e a rejeição da antiga. | Consolidado em `ca1c3fa` |
+| 27/12/2026 | O catálogo `pt-BR` foi separado dos dados de conta. MongoDB guarda os textos editáveis, FastAPI oferece `GET /app/textos`, e o navegador recorre ao cache ou JSON inicial. A carga incorpora chaves ausentes preservando os valores existentes. Um texto editado foi observado no navegador e após reinício da API. | `ca1c3fa` |
+| 27/12/2026 | A gravação com áudio substituiu o primeiro recorte. O clipe ativo usa 00:28,60–00:36,60 de `com_audio.mp4`. **Pular** saiu por decisão do Pedro. A mini Sylphie e os três pontos ficam sobre o vídeo. A trilha do usuário pausa antes do clipe e retorna depois da revelação diagonal. A falha do vídeo abre a mesa, e movimento reduzido usa indicador estático. | `ca1c3fa` |
+| 27/12/2026 | A mesa ganhou panorama noturno e retirou os GIFs. Na revisão final, foram removidos o título de canto, os valores fictícios, HP e mana da mesa. A HUD ficou com miniatura, nome e nível inicial zero, além de controles de áudio e saída separados. Os três cards sem módulo exibem descrições. | `ca1c3fa` |
+| 27/12/2026 | A ficha ganhou página própria, oito grupos, **Sem rank** nas maestrias e PV/PM em `0/0`. A foto ficou em tabela MySQL própria, vinculada à mesma conta, para carregar separadamente da ficha. O servidor limita o arquivo, decodifica e recodifica em JPEG. Sessão em cookie e autorização pelo servidor isolam fichas e fotos por conta. | `ca1c3fa` |
+| 27/12/2026 | A integração final substituiu o provisionamento que dependia de interpolação em SQL pelo entrypoint do MySQL e variáveis explícitas do Compose. O MVP foi aplicado ao original e testado no Docker isolado, com validação de cadastro, recuperação, MongoDB, foto e ficha em desktop/celular. O commit local contém 34 arquivos. Oito referências preparadas e um PDF não rastreado ficaram fora. | `ca1c3faa9d610797cc4588f7bbb4456a06e2eb54` |
+| 28/12/2026 | Pedro definiu os seis arquivos de `docs/` como referência permanente dos agentes. Foram preenchidos e ligados pelo `AGENTS.md`. A revisão conferiu as cinco tabelas MySQL e o catálogo ativo de 128 chaves na prévia. Registrou lacunas de prontidão e testes no backlog. | Documentação sem commit nesta entrega. |
+| 29/12/2026 | MVP-03, 04 e 07. Logs sem e-mail e com código MySQL, cobertura HTTP, pausa dinâmica no login e exclusões no Git. Cópia isolada com três testes Python e dois tamanhos de tela no Chromium. | Revisão independente pendente |
+
+## Pendências e decisões em aberto
+
+- Pedro revisará público, proposta de valor, ordem dos módulos e condições de publicação no [PRD inicial](PRD.md).
+- A exposição pública depende de decisões de mídia, ambiente e proteção dos dados. O MVP foi validado localmente.
+- A suíte HTTP versionada e a validação de acessibilidade ainda precisam avançar. O [backlog](task.md) guarda os critérios.
+- O estado de publicação deve ser consultado pelo Git. Na revisão de 28/12, `main` e a referência local `origin/main` apareciam alinhadas. Essa observação não determina quando ocorreu a atualização do remoto.

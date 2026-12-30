@@ -26,7 +26,7 @@ e depois a mesa. Com movimento reduzido, a passagem usa um indicador estático.
   sem repetir regras para cada partícula. GSAP e Anime.js
   seriam úteis para sequências complexas. Aqui o navegador controla o ciclo.
 - visibilitychange suspende a órbita e os efeitos enquanto a aba estiver
-  oculta e retoma tudo automaticamente quando ela volta a ficar visível.
+  oculta. A retomada exige acesso visível e movimento permitido pelo sistema.
   O JPEG não oferece camadas separadas de cabelo ou dragão.
   Animar esses elementos individualmente requer quadros ou camadas próprias.
 
@@ -67,8 +67,8 @@ sem recortar personagens ou carregar um motor 3D.
 2. Acompanhe uma estrela com aro por 30 segundos. Ela deve seguir o círculo
    e voltar ao ponto de partida. No mesmo intervalo, uma estrela da elipse
    deve passar atrás e à frente da arte. Recarregue a página com movimento
-   reduzido e confirme o início sem clicar. Troque de aba e volte para
-   conferir a retomada automática.
+   reduzido e confirme a órbita e luzes estáticas. Desative e reative a
+   preferência sem recarregar. Confira a retomada e a pausa também ao trocar de aba.
 3. Percorra os controles com Tab. Teste o ícone da senha com texto fictício.
 4. Use Enter no campo de senha com uma conta de teste. Confira a passagem
    para a mesa e a opção **Sair**. Use uma senha incorreta para testar o aviso.

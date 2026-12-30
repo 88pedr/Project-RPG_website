@@ -83,3 +83,12 @@ target/
 *.sqlite3-*
 .DS_Store
 Thumbs.db
+
+# Chaves privadas e cópias locais de bancos
+*.key
+*.pem
+*.p12
+*.pfx
+*.sql.gz
+*.sql.bak
+*.dump

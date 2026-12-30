@@ -27,6 +27,12 @@ logger = logging.getLogger(__name__)
 password_hasher = PasswordHasher()
 
 
+def _erro_seguro(operacao, erro):
+    # O traceback do servidor também precisa omitir a mensagem original.
+    logger.error("%s (MySQL %s)", operacao, erro.errno)
+    return mysql.connector.Error("Database operation failed", errno=erro.errno)
+
+
 def get_db_connection() -> mysql.connector.connection.MySQLConnection:
     """Get a connection to the MySQL database.
 
@@ -56,8 +62,7 @@ def get_db_connection() -> mysql.connector.connection.MySQLConnection:
         )
         return connection
     except mysql.connector.Error as err:
-        logger.error(f"Database connection error: {err}")
-        raise
+        raise _erro_seguro("Database connection error", err) from None
 
 
 def init_db(connection: mysql.connector.connection.MySQLConnection) -> None:
@@ -88,8 +93,7 @@ def init_db(connection: mysql.connector.connection.MySQLConnection) -> None:
         cursor.close()
         logger.info("Database initialized: users table verified/created.")
     except mysql.connector.Error as err:
-        logger.error(f"Database initialization error: {err}")
-        raise
+        raise _erro_seguro("Database initialization error", err) from None
 
 
 def register_user(connection: mysql.connector.connection.MySQLConnection,
@@ -121,10 +125,9 @@ def register_user(connection: mysql.connector.connection.MySQLConnection,
         }
     except mysql.connector.Error as err:
         if err.errno == errorcode.ER_DUP_ENTRY:
-            logger.warning(f"Duplicate email attempt: {email}")
+            logger.warning("Registration rejected: duplicate account")
             return {"status": "error", "message": "E-mail already registered."}
-        logger.error(f"Registration error: {err}")
-        raise
+        raise _erro_seguro("Registration error", err) from None
 
 
 def verify_user(connection: mysql.connector.connection.MySQLConnection, email: str, password: str) -> Optional[dict]:
@@ -155,8 +158,7 @@ def verify_user(connection: mysql.connector.connection.MySQLConnection, email: s
             }
         except Exception:
             # Argon2 verification failed (wrong password)
-            logger.warning(f"Password verification failed for: {email}")
+            logger.warning("Password verification failed")
             return None
     except mysql.connector.Error as err:
-        logger.error(f"Verification query error: {err}")
-        raise
+        raise _erro_seguro("Verification query error", err) from None
