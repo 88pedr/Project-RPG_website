@@ -1,0 +1,80 @@
+name: mushoko-atlas-test
+x-db: &db
+  DB_NAME: atlas_test
+  DB_USER: atlas_test
+  DB_PASSWORD: local_test_only
+  DB_PORT: "3306"
+services:
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: atlas_test
+      MYSQL_USER: atlas_test
+      MYSQL_PASSWORD: local_test_only
+      MYSQL_RANDOM_ROOT_PASSWORD: "yes"
+    volumes:
+      - db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "--silent"]
+      interval: 3s
+      timeout: 3s
+      retries: 40
+  mongo:
+    image: mongo:8.0
+    volumes:
+      - texts:/data/db
+  atlas6api:
+    build:
+      context: .
+      target: site
+    environment:
+      <<: *db
+      DB_HOST: mysql
+      COOKIE_SEGURO: "0"
+      MONGO_URI: mongodb://mongo:27017
+    depends_on:
+      mysql:
+        condition: service_healthy
+      mongo:
+        condition: service_started
+    ports:
+      - "127.0.0.1:18446:8000"
+    volumes:
+      - campaigns:/site/storage/atlas/campaigns
+    healthcheck:
+      test: ["CMD","python","-c","from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/app/atlas', timeout=3).close()"]
+      interval: 10s
+      timeout: 5s
+      retries: 15
+      start_period: 20s
+      start_interval: 2s
+  tests:
+    profiles: [qa]
+    build:
+      context: .
+      target: testes
+    network_mode: service:mysql
+    depends_on:
+      mysql:
+        condition: service_healthy
+    environment:
+      <<: *db
+      DB_HOST: 127.0.0.1
+      MUSHOKO_TEST_MYSQL: "1"
+      PYTHONPATH: /site/src/CORE/python
+    working_dir: /site/src/CORE/python/tests
+    entrypoint: ["python", "-m", "unittest", "-v"]
+    command: [test_atlas, test_atlas_catalog, test_atlas_campaign, test_atlas_security]
+  k6:
+    profiles: [qa]
+    image: grafana/k6:0.57.0
+    depends_on:
+      atlas6api:
+        condition: service_healthy
+    volumes:
+      - ./src/ATLAS/tests/backend-load.js:/load.js:ro
+    command: ["run", "-q", "/load.js"]
+volumes:
+  db:
+  texts:
+  campaigns:
