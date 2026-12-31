@@ -29,7 +29,7 @@ assert.match(origin || '', /^http:\/\/127\.0\.0\.1:\d+$/)
     const url = m.url()
     const id = new URL(url).searchParams.get('campaign_id')
     await m.click(panel)
-    await m.addScriptTag({content:require('axe-core').source})
+    await m.evaluate(require('axe-core').source)
     async function auditPanel(selector) {
       const issues = await m.evaluate(async selector => (await axe.run(document.querySelector(selector),{
         runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}

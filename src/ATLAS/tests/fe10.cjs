@@ -16,7 +16,7 @@ console.log({sizes,jsGzip:Object.values(sizes).reduce((a,b)=>a+b),cssGzip:gzip(c
     const page = await browser.newPage()
     await page.goto(process.env.ATLAS_TEST_URL+'/app/atlas/')
     await page.waitForSelector('#cities circle')
-    await page.addScriptTag({content:axe.source})
+    await page.evaluate(axe.source)
     const issues = []
     async function audit(name) {
       const result = await page.evaluate(async()=>{
