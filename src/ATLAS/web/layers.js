@@ -66,7 +66,7 @@ fetch('./territories.json').then(r => r.json()).then(territories => {
 
 function marker(layer, point, title, fill, r) {
   const [cx,cy] = xy(point)
-  add(layer,'circle',{cx,cy,r,fill,stroke:'#0e1520','stroke-width':1.5},title)
+  return add(layer,'circle',{cx,cy,r,fill,stroke:'#0e1520','stroke-width':1.5},title)
 }
 
 const publicCities = add(groups.cities,'g')
@@ -89,20 +89,5 @@ export function drawCampaign(state) {
   }
   if (path.length > 1) add(groups.routes,'polyline',{points:path.map(xy).join(' '),
     fill:'none',stroke:'#66ffde','stroke-width':3,'stroke-dasharray':'7 5'})
-  for (const pin of state.pins ?? []) marker(groups.events,pin.point,pin.title,'#ff9066',6)
+  for (const pin of state.pins ?? []) marker(groups.events,pin.point,pin.title,'#ff9066',8).dataset.pin = pin.id
 }
-
-const campaign = new URLSearchParams(location.search).get('campaign_id')
-async function loadCampaign() {
-  const url = '/app/atlas/campaigns/' + encodeURIComponent(campaign)
-  const response = await fetch(url,{cache:'no-store'}).catch(() => null)
-  const state = response?.ok ? await response.json() : null
-  if (state?.campaign_id === campaign) {
-    drawCampaign(state)
-    const history = await fetch(url + '/party/history',{cache:'no-store'}).catch(() => null)
-    if (history?.ok) drawCampaign({...state, history:await history.json()})
-    else info.textContent += ' Histórico indisponível.'
-  } else info.textContent += ' Campanha indisponível.'
-}
-if (campaign) loadCampaign().catch(() => { info.textContent += ' Dados de campanha inválidos.' })
-else info.textContent = 'Abra uma campanha para ver grupo, rotas e eventos.'

@@ -50,3 +50,7 @@ Seletor, catálogo e cards públicos verificados no Chromium com FastAPI. Veja s
 ## 30/12/2026 — FE-06 e FE-07
 
 Seis camadas em layers.js e 14 polígonos de territories.json. Chromium mediu 0 px de desvio com campanha simulada.
+
+## 30/12/2026 — FE-08 e FE-09
+
+Campanha, grupo e pins em campaign.js. M5 passou com Chromium, FastAPI e MySQL isolado em src/ATLAS/tests/m5.cjs.

@@ -17,7 +17,7 @@ const fs = require('node:fs')
       if (file === 'history') return route.fulfill({json:[{point:{x:.2,y:.4}},{point:{x:.4,y:.3}}]})
       if (file === 'demo') return route.fulfill({json:{campaign_id:'demo',
         party:{point:{x:.4,y:.3}}, locations:{custom:{name:'Teste',point:{x:.2,y:.4}}},
-        pins:[{title:'Evento',point:{x:.6,y:.5}}]}})
+        pins:[{id:'event',title:'Evento',point:{x:.6,y:.5}}]}})
       if (file === 'cards.json') return route.fulfill({json:require('../web/cards.json')})
       if (file.startsWith('sharia?')) return route.fulfill({json:{
         role:'mestre', master_notes:'<b>Secreto</b>', lore:'Cidade de magia'
@@ -112,7 +112,7 @@ const fs = require('node:fs')
         page.locator('#results button').first().click()])
       await frame()
       assert.equal(await page.locator('dialog dd').first().textContent(),group)
-      assert.doesNotMatch(await page.locator('dialog').textContent(),/Secreto|Oculto/)
+      assert.doesNotMatch(await page.locator('dialog[aria-labelledby=title]').textContent(),/Secreto|Oculto/)
     }
     console.log('PASS cards')
     await page.keyboard.press('Escape')

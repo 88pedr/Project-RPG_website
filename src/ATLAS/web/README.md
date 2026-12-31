@@ -40,3 +40,21 @@ ao fundo sintético. Execute build_cards.py após alterar o catálogo para
 regenerar territories.json. A vista geográfica conserva a grade provisória.
 O histórico em /app/atlas/campaigns/{id}/party/history desenha a rota.
 O teste camera.cjs verifica os seis controles, ordem e desvio após pan e zoom.
+
+## Campanha, grupo e pins
+
+Com sessão ativa, abra Campanha e crie uma campanha. Adicione a conta
+de um jogador por e-mail e compartilhe o endereço da página. Atualizar
+consulta novamente o estado da mesa. O histórico exibe o identificador
+do mestre somente quando o servidor o fornece.
+
+Para mover o grupo, selecione uma localidade ou informe X e Y entre 0 e 1.
+Desvincular mantém a posição. Novo pin inicia a escolha do ponto no mapa.
+Arraste para reposicionar. Abra o marcador ou a lista da campanha para
+consultar, editar ou excluir. A prévia aceita **negrito**, *itálico* e
+`código` sem interpretar HTML. O modo Jogador exige o ID de uma conta
+participante. Os filtros da campanha afetam a lista e o mapa.
+
+Execute node src/ATLAS/tests/m5.cjs somente em instância descartável com
+ATLAS_TEST_URL apontando para uma origem local como http://127.0.0.1:18764.
+O teste cria duas contas e duas campanhas no servidor informado.

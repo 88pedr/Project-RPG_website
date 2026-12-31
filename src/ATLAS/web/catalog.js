@@ -15,6 +15,7 @@ const bounds = {
 const labels = ['Central','Demônio','Céu','Begaritt','Millis']
 const regions = new Map()
 let places = []
+export let destinations = []
 
 function setRegions(names) {
   continent.length = 1
@@ -82,7 +83,8 @@ try {
   const labelsPT = {city:'Cidade', port:'Porto', region:'Região', landmark:'Ponto de interesse'}
   const extra = await fetch('./cards.json').then(r => r.json()).catch(() => [])
   const entries = Object.entries(index.places).map(([id,p]) => ({...p,id}))
-  drawCities(entries.filter(p => !p.deprecated))
+  destinations = entries.filter(p => !p.deprecated && p.point)
+  drawCities(destinations)
   places = entries.concat(extra).filter(p => !p.deprecated).map(p => ({
     ...p, category: labelsPT[p.category] || p.category || 'Sem categoria', key: normalize([p.name,...(p.aliases ?? [])].join(' '))
   }))
