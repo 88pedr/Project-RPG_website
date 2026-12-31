@@ -127,3 +127,6 @@ A revisão atual não identificou P0 confirmado para o funcionamento local.
 
 
 - [x] BE-02/03 · Importar, validar e consultar o catálogo com paginação e filtros.
+
+
+- [x] BE-04/05 · Persistência, perfis por campanha e notas privadas.

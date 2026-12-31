@@ -1,3 +1,4 @@
+from . import campaigns
 from fastapi import APIRouter, Query
 
 from ..services.catalog import load, normalize
@@ -24,3 +25,4 @@ def catalog(q: str = "", categoria: str | None = None, continente: str | None = 
     page = matches[offset:offset + limit if limit else None]
     return {**index.model_dump(exclude={"places"}), "places": dict(page),
             "total": len(matches), "limit": limit, "offset": offset}
+router.include_router(campaigns.router)

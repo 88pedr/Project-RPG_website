@@ -277,3 +277,15 @@ Sem limite retorna todas as localidades ativas para FE-04. A paginação retorna
 A ilha ogre-island fica fora dos cinco polígonos e tem continente nulo.
 O carregador migra índices v0 em memória. A imagem de produção inclui apenas o índice gerado.
 Teste com `PYTHONPATH=src/CORE/python python3 -m unittest discover -s src/CORE/python/tests -p 'test_atlas*.py'`.
+
+
+## Atlas · Campanhas
+
+Em /app/atlas, POST /campaigns cria uma campanha para a sessão atual.
+GET /campaigns/{uuid} retorna role. O mestre adiciona uma conta existente com POST /campaigns/{uuid}/players (email).
+PUT /campaigns/{uuid}/notes/{id} recebe text e DELETE remove a nota.
+GET /catalog/{id}?campaign_id={uuid} inclui master_notes somente para o mestre.
+O volume atlas_campaigns guarda JSON e backup anterior em storage/atlas/campaigns.
+Use disco Linux local com flock. SHA-256 detecta corrupção acidental.
+Para testar, use MySQL descartável em 127.0.0.1, configure DB_* e execute
+`MUSHOKO_TEST_MYSQL=1 PYTHONPATH=src/CORE/python python3 -m unittest discover -s src/CORE/python/tests -p 'test_atlas*.py'`.
