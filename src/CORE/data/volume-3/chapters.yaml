@@ -1,0 +1,120 @@
+- id: "v3-01"
+  title:
+    en-US: Chapter 1 · An unfamiliar land
+    pt-BR: Capítulo 1 · Uma terra desconhecida
+  moment: "calamity-landings"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 1 · Rudeus lands and hears he is on the Demon Continent
+- id: "v3-02"
+  title:
+    en-US: Chapter 2 · Meeting a Superd
+    pt-BR: Capítulo 2 · O encontro com um Superd
+  moment: "ruijerd-camp"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 2 · Ruijerd tells Rudeus where they are
+- id: "v3-03"
+  title:
+    en-US: Chapter 3 · The Migurd village
+    pt-BR: Capítulo 3 · A vila dos Migurd
+  moment: "migurd-arrival"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 3 · Ruijerd leads Eris and Rudeus to the settlement
+- id: "v3-04"
+  title:
+    en-US: Chapter 4 · Working with Ruijerd
+    pt-BR: Capítulo 4 · Um acordo com Ruijerd
+  moment: "migurd-agreement"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 4 · At the village, Rudeus offers to help Ruijerd
+- id: "v3-05"
+  title:
+    en-US: Chapter 5 · The road to the nearest city
+    pt-BR: Capítulo 5 · O caminho até a cidade mais próxima
+  moment: "rikarisu-road"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 5 · The three spend three days travelling
+- id: "v3-06"
+  title:
+    en-US: Chapter 6 · Entering Rikarisu
+    pt-BR: Capítulo 6 · A chegada a Rikarisu
+  moment: "rikarisu-arrival"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 6 · The three enter Rikarisu
+- id: "v3-07"
+  title:
+    en-US: Chapter 7 · Registering at the guild
+    pt-BR: Capítulo 7 · Registro na guilda
+  moment: "rikarisu-guild"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 7 · The three register their party in Rikarisu
+- id: "v3-08"
+  title:
+    en-US: Chapter 8 · The first night in the city
+    pt-BR: Capítulo 8 · A primeira noite na cidade
+  moment: "rikarisu-inn"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 8 · The group stays at the Rikarisu inn on the night they register
+- id: "v3-09"
+  title:
+    en-US: Chapter 9 · The missing pets
+    pt-BR: Capítulo 9 · Os animais desaparecidos
+  moment: "pet-investigation"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 9 · The party finds the missing animals after registering in K417
+- id: "v3-10"
+  title:
+    en-US: Chapter 10 · Reporting the first job
+    pt-BR: Capítulo 10 · O relatório da primeira missão
+  moment: "pet-reward"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 10 · The party returns to the Rikarisu guild after the rescue
+- id: "v3-11"
+  title:
+    en-US: Chapter 11 · An arrangement with P Hunter
+    pt-BR: Capítulo 11 · Um acordo com P Hunter
+  moment: "p-hunter-arrangement"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 11 · Rudeus meets with the other team after completing the pet job
+- id: "v3-12"
+  title:
+    en-US: Chapter 12 · The Petrified Forest
+    pt-BR: Capítulo 12 · A Floresta Petrificada
+  moment: "petrified-forest-job"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 12 · The party takes a job in the Petrified Forest after several weeks in Rikarisu
+- id: "v3-13"
+  title:
+    en-US: Chapter 13 · Trouble at the guild
+    pt-BR: Capítulo 13 · Problemas na guilda
+  moment: "rikarisu-confrontation"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 13 · Nokopara confronts the party at the Rikarisu guild
+- id: "v3-14"
+  title:
+    en-US: Chapter 14 · The party moves on
+    pt-BR: Capítulo 14 · O grupo segue viagem
+  moment: "depart-rikarisu"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 14 · The group leaves Rikarisu and decides to head toward Wind Port
+- id: "v3-extra"
+  title:
+    en-US: Extra chapter · The palace garden
+    pt-BR: Capítulo extra · O jardim do palácio
+  moment: "calamity-landings"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Extra chapter · A beast appears in Princess Ariel’s garden during the K417 displacement

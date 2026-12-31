@@ -1,0 +1,124 @@
+- id: "sword-sanctuary-eris-audience"
+  order: 665
+  date:
+    kind: "range"
+    from:
+      year: 420
+    to:
+      year: 421
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB extra chapter «The Mad Dog Rages» · The audience is recalled as about two years before Nina’s visit to Ranoa. Eris and Ghislaine had already left Fittoa"
+- id: "ranoa-cliff-confidence"
+  order: 870
+  date:
+    kind: "year"
+    year: 422
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB ch. 1 · Cliff approaches Rudeus after Rudeus has befriended Linia and Pursena and before the autumn challenges in chapter 3"
+- id: "ranoa-cliff-elinalise"
+  order: 880
+  date:
+    kind: "year"
+    year: 422
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB ch. 2 · Cliff and Elinalise are already together on the school day after Rudeus introduces them"
+- id: "ranoa-sylphiette-sees-couple"
+  order: 890
+  date:
+    kind: "year"
+    year: 422
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB interlude «Sylphiette (Part 3)» · Word of the couple has spread by the time Sylphiette and Ariel see them at school"
+- id: "ranoa-bridal-challenges"
+  order: 900
+  date:
+    kind: "year"
+    year: 422
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB ch. 3 · Rudeus says it is harvest season, about half a year after he enrolled"
+- id: "ranoa-badigadi-duel"
+  order: 910
+  date:
+    kind: "year"
+    year: 422
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB ch. 4 · The fight follows Badigadi’s challenge outside the library on the same day"
+- id: "ranoa-nanahoshi-unmasked"
+  order: 920
+  date:
+    kind: "year"
+    year: 422
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB ch. 5 · Badigadi has already arrived and Rudeus begins looking for a specialist in summoning"
+- id: "ranoa-nanahoshi-partnership"
+  order: 930
+  date:
+    kind: "year"
+    year: 422
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB ch. 6 · This continues the conversation in the infirmary immediately after Nanahoshi introduces herself"
+- id: "ranoa-sylphiette-worries"
+  order: 940
+  date:
+    kind: "range"
+    from:
+      year: 422
+    to:
+      year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB interlude «Sylphiette (Part 4)» · Sylphiette says the experiments have started and describes the resulting change to their routine"
+- id: "ranoa-magic-research-routine"
+  order: 950
+  date:
+    kind: "range"
+    from:
+      year: 422
+    to:
+      year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB ch. 7 · The account takes place after the experiments have become routine and before the events of chapter 8"
+- id: "sharia-soldat-reunion"
+  order: 960
+  date:
+    kind: "range"
+    from:
+      year: 422
+    to:
+      year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB ch. 8 · Soldat arrives shortly after the onset of winter, before the trip to the forest"
+- id: "hail-forest-rain"
+  order: 970
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 9, EPUB ch. 9 · The forest visit occurs during winter and directly precedes the recognition scene placed in K423 by the chronology"
+- id: "hail-forest-reunion"
+  order: 980
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 9, EPUB ch. 10 · The recognition in the cave follows the rain on the same trip. The chronology places the reunion in K423"
+- id: "ranoa-return-from-hail-forest"
+  order: 990
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB ch. 11 · The travelers are back at the university and Sylphiette visits Rudeus that evening"

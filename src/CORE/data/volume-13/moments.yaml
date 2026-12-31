@@ -1,0 +1,118 @@
+- id: "ranoa-roxy-teaching-interview"
+  order: 1433
+  date:
+    kind: "range"
+    from:
+      year: 423
+    to:
+      year: 424
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
+    locator: "Vol. 13, EPUB ch. 1 · The chapter opens on Roxy’s first day as a teacher and then goes back several months. The interview is about a week after Rudeus returns from Begaritt and precedes Lucy’s birth."
+- id: "ranoa-roxy-special-class"
+  order: 1450
+  date:
+    kind: "year"
+    year: 424
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
+    locator: "Vol. 13, EPUB ch. 2 · The special class meets on the first day of Rudeus’s third year. Lucy is a few months old."
+- id: "ranoa-norn-sword-training"
+  order: 1460
+  date:
+    kind: "year"
+    year: 424
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
+    locator: "Vol. 13, EPUB ch. 3 · About a month has passed since the start of the school year and the snow is melting."
+- id: "sharia-aisha-adopts-treant"
+  order: 1470
+  date:
+    kind: "year"
+    year: 424
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
+    locator: "Vol. 13, EPUB ch. 4 · The discovery takes place while Aisha is working on the family’s garden, after the start of the school year."
+- id: "sharia-lucy-with-suzanne"
+  order: 1480
+  date:
+    kind: "year"
+    year: 424
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
+    locator: "Vol. 13, EPUB ch. 5 · Three months pass and Suzanne is still caring for Lucy."
+- id: "sharia-water-king-lesson"
+  order: 1490
+  date:
+    kind: "year"
+    year: 424
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 13, EPUB ch. 6 · Roxy teaches the spell before Cliff’s wedding. The chronology places Rudeus becoming a Water King in K424."
+- id: "sharia-cliff-elinalise-wedding"
+  order: 1500
+  date:
+    kind: "year"
+    year: 424
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 13, EPUB ch. 7 · The wedding happens about a month after the preparations mentioned earlier in the chapter. The chronology places it in K424."
+- id: "sharia-harvest-market"
+  order: 1510
+  date:
+    kind: "year"
+    year: 424
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
+    locator: "Vol. 13, EPUB ch. 8 · The outing is about two weeks after the wedding, during harvest season."
+- id: "sharia-sisters-birthday-party"
+  order: 1520
+  date:
+    kind: "year"
+    year: 424
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
+    locator: "Vol. 13, EPUB ch. 9 · The family celebrates after buying gifts during the harvest season. The speech recalls seven years since the K417 Displacement Incident."
+- id: "sharia-royal-pilgrimage-meeting"
+  order: 1530
+  date:
+    kind: "year"
+    year: 424
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
+    locator: "Vol. 13, EPUB ch. 10 · The escort job ends before the winter snowfall that opens chapter 11."
+- id: "ranoa-linia-pursena-graduation"
+  order: 1540
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 13, EPUB ch. 11 · The ceremony follows the winter described at the beginning of chapter 11. The chronology places the graduation in K425."
+- id: "sword-sanctuary-reida-visit"
+  order: 1545
+  date:
+    kind: "range"
+    from:
+      year: 424
+    to:
+      year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
+    locator: "Vol. 13, EPUB extra chapter «Sharpening the Mad Dog’s Sword» · The visit follows Eris’s earlier training at the Sword Sanctuary. The chapter describes the following month and year only in relation to the visit. Its timing relative to Sharia is uncertain."
+- id: "ranoa-seedless-watermelon"
+  order: 1550
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 13, EPUB ch. 12 · The experiment succeeds on campus a few days after graduation. The group celebrates later the same day."
+- id: "sharia-summoning-celebration"
+  order: 1560
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 13, EPUB ch. 12 · The group celebrates on the same evening as the successful experiment, a few days after graduation. The chronology places the experiment in K425."

@@ -1,0 +1,96 @@
+- id: "v14-01"
+  title:
+    en-US: "Chapter 1 · Floating Fortress"
+    pt-BR: "Capítulo 1 · Fortaleza Flutuante"
+  moment: "fort-scott-departure"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-14/"
+    locator: "Vol. 14, EPUB ch. 1 · The party meets Almanfi at the ruins north of Sharia, where Roxy says goodbye before the others teleport."
+- id: "v14-02"
+  title:
+    en-US: "Chapter 2 · An Audience with Perugius"
+    pt-BR: "Capítulo 2 · Uma Audiência com Perugius"
+  moment: "chaos-breaker-perugius-audience"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-14/"
+    locator: "Vol. 14, EPUB ch. 2 · Perugius receives Nanahoshi and her companions in the throne room of Chaos Breaker."
+- id: "v14-03"
+  title:
+    en-US: "Chapter 3 · The Past and a Curse, Summoning, and Jealousy"
+    pt-BR: "Capítulo 3 · O Passado e uma Maldição, Invocação e Ciúme"
+  moment: "chaos-breaker-summoning-lesson"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-14/"
+    locator: "Vol. 14, EPUB ch. 3 · Sylvaril teaches the basics of summoning while the group is staying aboard the fortress."
+- id: "v14-04"
+  title:
+    en-US: "Chapter 4 · Lament"
+    pt-BR: "Capítulo 4 · Lamento"
+  moment: "chaos-breaker-nanahoshi-diagnosis"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-14/"
+    locator: "Vol. 14, EPUB ch. 4 · The fortress infirmary receives Nanahoshi after her collapse, and Perugius meets with the visitors to discuss the diagnosis."
+- id: "v14-05"
+  title:
+    en-US: "Chapter 5 · Return to the Demon Continent"
+    pt-BR: "Capítulo 5 · Retorno ao Continente Demônio"
+  moment: "rikarisu-ruins-arrival"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-14/"
+    locator: "Vol. 14, EPUB ch. 5 · Rudeus, Zanoba, Cliff and Elinalise emerge from teleportation ruins near Rikarisu and see the city below."
+- id: "v14-06"
+  title:
+    en-US: "Chapter 6 · Search for Kishirika"
+    pt-BR: "Capítulo 6 · Procura por Kishirika"
+  moment: "rikarisu-search-for-kishirika"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-14/"
+    locator: "Vol. 14, EPUB ch. 6 · The visitors meet Nokopara at the guild and find Kishirika in Rikarisu, where a captain and his guards approach them."
+- id: "v14-07"
+  title:
+    en-US: "Chapter 7 · An Audience with the Immortal Demon King"
+    pt-BR: "Capítulo 7 · Uma Audiência com a Rei Demônio Imortal"
+  moment: "old-kishirika-castle-audience"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-14/"
+    locator: "Vol. 14, EPUB ch. 7 · Atofe receives Rudeus and Zanoba at the Old Kishirika Castle while Cliff and Elinalise collect the leaves downstairs."
+- id: "v14-08"
+  title:
+    en-US: "Chapter 8 · Showdown with the Immortal Demon King"
+    pt-BR: "Capítulo 8 · Confronto com a Rei Demônio Imortal"
+  moment: "rikarisu-ruins-perugius-arrival"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-14/"
+    locator: "Vol. 14, EPUB ch. 8 · Perugius and his familiars reach the ruins outside Rikarisu, where Atofe has cornered the group."
+- id: "v14-09"
+  title:
+    en-US: "Chapter 9 · A Day in the Floating Fortress"
+    pt-BR: "Capítulo 9 · Um Dia na Fortaleza Flutuante"
+  moment: "chaos-breaker-nanahoshi-recovery"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-14/"
+    locator: "Vol. 14, EPUB ch. 9 · Nanahoshi recovers in the infirmary while Perugius, Ariel and the other guests spend the day aboard the fortress."
+- id: "v14-10"
+  title:
+    en-US: "Chapter 10 · Turning Point (Part 4)"
+    pt-BR: "Capítulo 10 · Ponto de Virada - Parte 4"
+  moment: "sharia-study-stranger"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-14/"
+    locator: "Vol. 14, EPUB ch. 10 · After Rudeus and Sylphiette return home, an old man appears in Rudeus’s study that night."
+- id: "v14-11"
+  title:
+    en-US: "Chapter 11 · An End and a Beginning"
+    pt-BR: "Capítulo 11 · Um Começo e Um Fim"
+  moment: "sharia-study-warning"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-14/"
+    locator: "Vol. 14, EPUB ch. 11 · The visitor explains why he came to the Greyrat house. Roxy and Sylphiette later come downstairs to check on Rudeus."
+- id: "v14-extra"
+  title:
+    en-US: "Extra Chapter · The Birth of a New Sword King"
+    pt-BR: "Capítulo Extra · O Nascimento da Nova Rei da Espada"
+  moment: "sword-sanctuary-eris-sword-king"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-14/"
+    locator: "Vol. 14, EPUB extra chapter «The Birth of a New Sword King» · Gal Farion brings Eris, Nina and Gino together in the Ephemeral Hall and names Eris a Sword King."

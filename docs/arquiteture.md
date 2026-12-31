@@ -264,3 +264,16 @@ center.y normalizados e zoom entre 0.25 e 25. Regras entre registros,
 como isolamento por campaign_id, são verificadas no backend.
 Regenerar na raiz com `PYTHONPATH=src python3 -m ATLAS.backend.models`.
 Verificar com `PYTHONPATH=src/CORE/python python3 -B -m unittest discover -s src/CORE/python/tests -p test_atlas.py -v`.
+
+
+## Atlas · Catálogo
+
+Dados MIT de Gabriel Alves em https://github.com/ynixt/mushoku-tensei-world-atlas/tree/01528b5bb957630a11500d0f3089af559c9df64f/data
+com licença e manifesto de blobs em src/CORE/data. Na raiz, com PyYAML 6.0.4 disponível apenas para importação, execute
+`PYTHONPATH=src python3 -m ATLAS.backend.services.import_catalog`.
+O importador valida os 105 arquivos e gera records.json e index.json em storage/atlas/catalog.
+Reinicie a API após importar. GET /app/atlas/catalog aceita q, categoria, continente, limit e offset.
+Sem limite retorna todas as localidades ativas para FE-04. A paginação retorna total, limit e offset.
+A ilha ogre-island fica fora dos cinco polígonos e tem continente nulo.
+O carregador migra índices v0 em memória. A imagem de produção inclui apenas o índice gerado.
+Teste com `PYTHONPATH=src/CORE/python python3 -m unittest discover -s src/CORE/python/tests -p 'test_atlas*.py'`.

@@ -3,6 +3,32 @@
     "Place": {
       "additionalProperties": false,
       "properties": {
+        "category": {
+          "default": "Sem categoria",
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Category",
+          "type": "string"
+        },
+        "deprecated": {
+          "default": false,
+          "title": "Deprecated",
+          "type": "boolean"
+        },
+        "substituto_id": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Substituto Id"
+        },
         "name": {
           "minLength": 1,
           "pattern": "\\S",
@@ -10,10 +36,17 @@
           "type": "string"
         },
         "continent_id": {
-          "minLength": 1,
-          "pattern": "\\S",
-          "title": "Continent Id",
-          "type": "string"
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Continent Id"
         },
         "point": {
           "anyOf": [
@@ -90,6 +123,38 @@
       "default": "world-v1",
       "title": "Geometry Id",
       "type": "string"
+    },
+    "total": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Total"
+    },
+    "limit": {
+      "anyOf": [
+        {
+          "minimum": 1,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Limit"
+    },
+    "offset": {
+      "default": 0,
+      "minimum": 0,
+      "title": "Offset",
+      "type": "integer"
     },
     "source_commit": {
       "pattern": "^[0-9a-f]{40}$",

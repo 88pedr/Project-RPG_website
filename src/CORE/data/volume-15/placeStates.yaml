@@ -1,0 +1,79 @@
+- place: "sharia-greyrat-house"
+  description:
+    en-US: "Rudeus spends several days in his study reading the diary left by the visitor. Roxy returns to the house from her teaching work."
+    pt-BR: "Rudeus passa vários dias no escritório lendo o diário deixado pelo visitante. Roxy volta para casa depois de dar aulas."
+  from: "sharia-diary-first-reading"
+  through: "sharia-family-discusses-letter"
+  revealed: "v15-01"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 1 · Rudeus reads the diary over several days and talks with Roxy when she returns home."
+- place: "chaos-breaker"
+  description:
+    en-US: "Nanahoshi is still recovering in her room, while Ariel meets with Perugius in the courtyard. The marker shows the mobile fortress schematically."
+    pt-BR: "Nanahoshi ainda se recupera em seu quarto, enquanto Ariel se reúne com Perugius no pátio. O marcador representa a fortaleza móvel de forma esquemática."
+  from: "chaos-breaker-nanahoshi-hypothesis"
+  through: "sharia-cabin-armor-project"
+  revealed: "v15-04"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 4 · Rudeus visits Nanahoshi’s room and sees Ariel and her companions talking with Perugius in the courtyard."
+- place: "holy-land-of-swords"
+  description:
+    en-US: "Eris receives a letter from Sharia in the snowy field by the training hall just before leaving the Sword Sanctuary."
+    pt-BR: "Eris recebe uma carta de Sharia no campo nevado ao lado do salão de treino pouco antes de deixar o Santuário da Espada."
+  from: "sword-sanctuary-letter-for-eris"
+  revealed: "v15-05"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 5 · Ghislaine brings the horses, and a courier delivers the letter before Eris leaves."
+- place: "sharia-workshop-cabin"
+  description:
+    en-US: "Rudeus uses the cabin outside the city as a workshop for the Magic Armor project with his collaborators."
+    pt-BR: "Rudeus usa a cabana fora da cidade como oficina para o projeto da Armadura Mágica, com a ajuda de seus colaboradores."
+  from: "sharia-cabin-armor-project"
+  through: "sharia-eris-proposal"
+  revealed: "v15-06"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 6 · Rudeus buys a cabin in the outskirts and brings Cliff, Zanoba, Roxy and Sylphiette into the project."
+- place: "sharia-greyrat-house"
+  description:
+    en-US: "The family gathers for dinner after the field test. Aisha serves rice from her garden, and Roxy shares news with the household."
+    pt-BR: "A família se reúne para jantar depois do teste no campo. Aisha serve arroz de seu jardim, e Roxy dá uma notícia aos demais."
+  from: "sharia-armor-field-test"
+  through: "sharia-northeast-village-reunion"
+  revealed: "v15-07"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 7 · The family gathers at home the evening of the field test, and Aisha serves rice from her first harvest."
+- place: "sharia-greyrat-house"
+  description:
+    en-US: "Eris stays with the Greyrat family and practices swordplay with Norn in the yard."
+    pt-BR: "Eris fica com a família Greyrat e pratica esgrima com Norn no quintal."
+  from: "sharia-eris-trains-norn"
+  through: "sharia-cabin-orsted-explanations"
+  revealed: "v15-10"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 10 · Rudeus finds Eris and Norn practicing in the yard after Eris comes to stay."
+- place: "sharia-workshop-cabin"
+  description:
+    en-US: "Orsted asks Rudeus to meet at the former workshop and uses the cabin to discuss their next steps."
+    pt-BR: "Orsted pede que Rudeus vá até a antiga oficina e usa a cabana para conversar sobre seus próximos passos."
+  from: "sharia-cabin-orsted-summons"
+  through: "sharia-cabin-orsted-explanations"
+  revealed: "v15-12"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 12 · Orsted’s letter names the cabin outside the walls as the meeting place, and Rudeus finds him there."
+- place: "sharia-greyrat-house"
+  description:
+    en-US: "While staying with the Greyrats, Eris steps in when a young Ranoan noble tries to pressure Norn at the front door."
+    pt-BR: "Enquanto está hospedada com os Greyrat, Eris intervém quando um jovem nobre de Ranoa tenta pressionar Norn à porta da casa."
+  from: "sharia-eris-helps-norn"
+  through: "sharia-eris-helps-norn"
+  revealed: "v15-extra"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB extra chapter «A Wild Blade Finds Its Sheath» · Eris sees Richard at the front door with Norn, and Sylphiette and Roxy watch from inside."

@@ -1,0 +1,38 @@
+- place: "rosenburg"
+  description:
+    en-US: "A walled city known as the gateway to the Northern Territories. Caravans from Asura arrive before winter, and the adventurers’ guild draws groups looking for work."
+    pt-BR: "Uma cidade murada conhecida como porta de entrada dos Territórios do Norte. Caravanas de Asura chegam antes do inverno, e a guilda reúne aventureiros em busca de trabalho."
+  from: "rosenburg-arrival"
+  through: "galgau-expedition"
+  revealed: "v7-01"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-7/"
+    locator: "Vol. 7, EPUB ch. 1 · Rudeus describes the gate traffic and visits the local adventurers’ guild after arriving"
+- place: "rosenburg"
+  description:
+    en-US: "Heavy winter snow cuts off imports and limits longer expeditions. The guild posts work clearing the streets and roofs."
+    pt-BR: "A neve intensa do inverno interrompe as importações e dificulta expedições longas. A guilda oferece trabalhos para desobstruir ruas e telhados."
+  from: "trier-rescue"
+  revealed: "v7-04"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-7/"
+    locator: "Vol. 7, EPUB ch. 4 · Winter supply routes close, and Rudeus helps move snow in town"
+- place: "rosenburg"
+  description:
+    en-US: "Trade resumes after winter. Local shops sell bows and other equipment, and nearby villages have heard of Rudeus Quagmire."
+    pt-BR: "O comércio volta depois do inverno. As lojas vendem arcos e outros equipamentos, e as aldeias próximas já ouviram falar de Rudeus Atoleiro."
+  from: "rosenburg-sara-outing"
+  through: "rosenburg-soldat-departure"
+  revealed: "v7-05"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-7/"
+    locator: "Vol. 7, EPUB ch. 5 · Rudeus describes his reputation after a year in town and visits local merchants with Sara"
+- place: "ranoa-academy"
+  description:
+    en-US: "Ariel presides over the student council. Her circle uses the council’s relationships to look for promising students and adventurers."
+    pt-BR: "Ariel preside o conselho estudantil. Seu grupo usa os contatos do conselho para buscar alunos e aventureiros promissores."
+  from: "ranoa-ariel-recruitment"
+  revealed: "v7-extra"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-7/"
+    locator: "Vol. 7, EPUB extra chapter · In her third year, Ariel asks Cleane and Ellemoi for candidates inside and outside the university"

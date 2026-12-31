@@ -1,0 +1,40 @@
+- place: "millishion"
+  description:
+    en-US: "Rudeus looks for Zenith in the Adventurers’ District after her disappearance."
+    pt-BR: "Rudeus procura Zenith no Distrito dos Aventureiros após seu desaparecimento."
+  from: "millishion-geese-tavern"
+  through: "millishion-zenith-appeal"
+  revealed: "v21-01"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-21/"
+    locator: "Vol. 21, EPUB ch. 1 · He and Aisha search for Geese in the capital’s taverns."
+- place: "millishion"
+  description:
+    en-US: "Temple Knights confront Rudeus in the church garden and damage remains after the duel."
+    pt-BR: "Os Cavaleiros do Templo confrontam Rudeus no jardim da igreja, que fica danificado após o duelo."
+  from: "millishion-temple-knights-inquisition"
+  through: "millishion-temple-knights-inquisition"
+  revealed: "v21-03"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-21/"
+    locator: "Vol. 21, EPUB ch. 3 · The confrontation takes place outside the inner sanctuary."
+- place: "millishion"
+  description:
+    en-US: "The papal court and the Latria family meet to negotiate after the confrontation."
+    pt-BR: "A corte papal e a família Latria se reúnem para negociar após o confronto."
+  from: "millishion-latria-negotiation-entry"
+  through: "millishion-latria-reconciliation"
+  revealed: "v21-04"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-21/"
+    locator: "Vol. 21, EPUB ch. 4 · Carlisle takes Rudeus to a meeting in the church headquarters."
+- place: "millishion"
+  description:
+    en-US: "The church and the Latria family back the new mercenary branch after the settlement."
+    pt-BR: "A igreja e a família Latria apoiam a nova filial dos mercenários após o acordo."
+  from: "millishion-zenith-memory-examination"
+  through: "millishion-cliff-farewell"
+  revealed: "v21-07"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-21/"
+    locator: "Vol. 21, EPUB ch. 7 · The agreement is signed and Rudeus sets up the local branch."

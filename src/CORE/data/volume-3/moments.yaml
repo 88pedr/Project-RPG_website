@@ -1,0 +1,122 @@
+- id: "ruijerd-camp"
+  order: 170
+  date:
+    kind: year
+    year: 417
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 2 · The party wakes after the K417 displacement
+- id: "migurd-arrival"
+  order: 180
+  date:
+    kind: year
+    year: 417
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 3 · The party reaches the village the next day after the K417 displacement
+- id: "migurd-agreement"
+  order: 185
+  date:
+    kind: year
+    year: 417
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 4 · At the village, Rudeus offers to help Ruijerd
+- id: "rikarisu-road"
+  order: 190
+  date:
+    kind: year
+    year: 417
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 5 · Three days of travel after the K417 displacement
+- id: "rikarisu-arrival"
+  order: 200
+  date:
+    kind: year
+    year: 417
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 6 · Arrival after the three-day journey from the Migurd village
+- id: "rikarisu-guild"
+  order: 205
+  date:
+    kind: year
+    year: 417
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Timeline
+    locator: K417 · The adventuring party forms in Rikarisu
+- id: "rikarisu-inn"
+  order: 210
+  date:
+    kind: year
+    year: 417
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 8 · The group stays at the Rikarisu inn on the night they register
+- id: "pet-investigation"
+  order: 215
+  date:
+    kind: range
+    from:
+      year: 417
+    to:
+      year: 418
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 9 · The party finds the missing animals after registering in K417
+- id: "pet-reward"
+  order: 220
+  date:
+    kind: range
+    from:
+      year: 417
+    to:
+      year: 418
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 10 · The party returns to the Rikarisu guild after the rescue
+- id: "p-hunter-arrangement"
+  order: 225
+  date:
+    kind: range
+    from:
+      year: 417
+    to:
+      year: 418
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 11 · Rudeus meets with the other team after completing the pet job
+- id: "petrified-forest-job"
+  order: 230
+  date:
+    kind: range
+    from:
+      year: 417
+    to:
+      year: 418
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 12 · The party takes a job in the Petrified Forest after several weeks in Rikarisu
+- id: "rikarisu-confrontation"
+  order: 235
+  date:
+    kind: range
+    from:
+      year: 417
+    to:
+      year: 418
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 13 · Nokopara confronts the party at the Rikarisu guild
+- id: "depart-rikarisu"
+  order: 240
+  date:
+    kind: range
+    from:
+      year: 417
+    to:
+      year: 418
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 14 · The group leaves Rikarisu and decides to head toward Wind Port

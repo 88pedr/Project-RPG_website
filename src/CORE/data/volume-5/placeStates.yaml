@@ -1,0 +1,47 @@
+- place: "millishion"
+  description:
+    en-US: "Millis’s capital sits by a lake fed by the Nicolaus River. It has residential, commercial, adventurers’ and religious districts."
+    pt-BR: "A capital de Millis fica junto a um lago alimentado pelo rio Nicolaus. Ela tem quatro distritos: residencial, comercial, dos aventureiros e religioso."
+  from: "millishion-arrival"
+  through: "millishion-departure"
+  revealed: "v5-01"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-5/"
+    locator: "Vol. 5, EPUB ch. 1 · Geese explains the city’s four districts as the travelers approach its gates"
+- place: "west-port"
+  description:
+    en-US: "This port on the trade route between Millis and Asura handles passage to East Port. The customs office decides who can board for the Central Continent."
+    pt-BR: "Este porto na rota comercial entre Millis e Asura cuida do embarque para o Porto Leste. A alfândega decide quem pode seguir para o Continente Central."
+  from: "west-port-customs"
+  through: "east-port-dragon-meat"
+  revealed: "v5-07"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-5/"
+    locator: "Vol. 5, EPUB ch. 7 · Dead End applies for passage at the West Port customs office"
+- place: "migurd"
+  description:
+    en-US: "The Migurd usually communicate by telepathy. Roxy was born here and returns to see her parents during the search for survivors."
+    pt-BR: "Os Migurd costumam se comunicar por telepatia. Roxy nasceu aqui e volta para rever os pais durante a busca por sobreviventes."
+  from: "migurd-homecoming"
+  revealed: "v5-roxy-interlude"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-5/"
+    locator: "Vol. 5, EPUB interlude «Roxy’s Homecoming» · Roxy cannot hear the villagers’ telepathic greetings when she comes home"
+- place: "east-port"
+  description:
+    en-US: "The port links the King Dragon Realm to western Millis. Traders sell weapons on its streets, and local restaurants serve fish from the southern seas."
+    pt-BR: "O porto liga o Reino do Rei Dragão ao oeste de Millis. Comerciantes vendem armas nas ruas, e os restaurantes servem peixes dos mares do sul."
+  from: "east-port-dragon-meat"
+  revealed: "v5-extra-1"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-5/"
+    locator: "Vol. 5, EPUB extra I · Dead End explores the city and eats at a restaurant near the street vendors"
+- place: "red-dragon-upper-jaw"
+  description:
+    en-US: "A guarded pass on Asura’s northern border. The watchtower overlooks the forest on the road toward the Northern Territories."
+    pt-BR: "Uma passagem vigiada na fronteira norte de Asura. A torre de vigia tem vista para a floresta na estrada rumo aos Territórios do Norte."
+  from: "ariel-northern-checkpoint"
+  revealed: "v5-extra-2"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-5/"
+    locator: "Vol. 5, EPUB extra II · Gatlin inspects travelers at the checkpoint, and a watchtower officer describes looking across the forest"

@@ -1,0 +1,80 @@
+- id: "sharia-cabin-first-mission"
+  order: 1830
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 16, EPUB ch. 1 · Orsted calls this a continuation of the previous day’s discussion, at the end of volume 15. The reference chronology places the assignment in K425."
+- id: "sharia-leo-summoning"
+  order: 1840
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-16/"
+    locator: "Vol. 16, EPUB ch. 2 · The family gathers the morning Rudeus uses the summoning circle he received from Orsted in chapter 1."
+- id: "sharia-luke-asks-for-help"
+  order: 1850
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-16/"
+    locator: "Vol. 16, EPUB ch. 3 · Two days have passed since the guardian beast was summoned."
+- id: "sharia-cabin-luke-report"
+  order: 1860
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-16/"
+    locator: "Vol. 16, EPUB ch. 4 · Rudeus contacts Orsted after Luke leaves the Greyrat house at the end of chapter 3."
+- id: "chaos-breaker-ariel-tea"
+  order: 1870
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-16/"
+    locator: "Vol. 16, EPUB ch. 5 · Rudeus speaks with Ariel after his discussion with Orsted and Sylphiette."
+- id: "sharia-library-circle-departure"
+  order: 1880
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-16/"
+    locator: "Vol. 16, EPUB ch. 6 · The party meets at the circle three days after Rudeus brings the proposal to Ariel."
+- id: "hyleth-library-labyrinth-visit"
+  order: 1890
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-16/"
+    locator: "Vol. 16, EPUB ch. 7 · The visit begins immediately after they step through the circle prepared in chapter 6."
+- id: "chaos-breaker-ariel-audience"
+  order: 1900
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-16/"
+    locator: "Vol. 16, EPUB ch. 8 · Ariel requests the audience when she returns and is received about an hour later."
+- id: "sharia-ghislaine-elinalise-reunion"
+  order: 1905
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-16/"
+    locator: "Vol. 16, EPUB extra chapter «The Black Wolf Sword King» · Elinalise asks Ghislaine to look after Rudeus and Sylphiette when she goes to Asura, placing the meeting before the departure."
+- id: "sharia-asura-party-departure"
+  order: 1910
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 16, EPUB ch. 9 · The departure follows roughly two weeks of preparation in Sharia. The reference chronology places Ariel’s expedition in K425."

@@ -1,0 +1,156 @@
+- id: "rapan-reunion-at-the-inn"
+  order: 1290
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 12, EPUB ch. 1 · Rudeus and Elinalise meet Geese and Paul shortly after separating from Galban’s caravan. The chronology places the rescue mission in K423."
+- id: "rapan-labyrinth-planning"
+  order: 1300
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 2 · The group spends the night at the inn before the new expedition."
+- id: "teleportation-labyrinth-first-descent"
+  order: 1310
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 3 · The expedition sets out after the planning meeting and reaches the third floor about ten hours after entering."
+- id: "teleportation-labyrinth-roxy-rescue"
+  order: 1320
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 4 · Roxy’s account recalls about a month in the labyrinth and ends with Rudeus reaching her after the descent in chapter 3."
+- id: "rapan-roxy-recovers"
+  order: 1330
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 5 · The party returns to the inn after rescuing Roxy. They plan to wait a few more days before going back."
+- id: "teleportation-labyrinth-deeper-floors"
+  order: 1340
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 6 · The expedition resumes after Roxy recovers and maps the third and fourth floors on the way down."
+- id: "teleportation-labyrinth-sixth-floor"
+  order: 1350
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 7 · The expedition reaches the sixth floor after returning to town for supplies in chapter 6."
+- id: "teleportation-labyrinth-guardian"
+  order: 1360
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 8 · The group finds the guardian immediately after finding the route past the sixth-floor circles."
+- id: "teleportation-labyrinth-final-battle"
+  order: 1370
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 12, EPUB ch. 9 · The group returns to the guardian after withdrawing to make a plan. The chronology places the battle in K423."
+- id: "rapan-zenith-awakens"
+  order: 1380
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 10 · The group takes three days to leave the labyrinth and another day to reach Rapan. Zenith wakes in the city after returning."
+- id: "rapan-companions-gather"
+  order: 1390
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 11 · The discussion takes place in the days following the rescue, while the companions are still in Rapan."
+- id: "begaritt-return-to-the-ruins"
+  order: 1400
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 12 · The travelers take a little over a month to reach Bazaar before heading south to the ruins."
+- id: "sharia-return-through-forest"
+  order: 1405
+  date:
+    kind: "range"
+    from:
+      year: 423
+    to:
+      year: 424
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 12 · The desert ruins take the group to the forest southwest of Sharia, which they leave before arriving home in chapter 13."
+- id: "sharia-greyrat-homecoming"
+  order: 1410
+  date:
+    kind: "range"
+    from:
+      year: 423
+    to:
+      year: 424
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 13 · Rudeus says about four months have passed since departure and describes winter conditions in Sharia."
+- id: "sharia-begaritt-report"
+  order: 1420
+  date:
+    kind: "range"
+    from:
+      year: 423
+    to:
+      year: 424
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 14 · The report follows the reunion at the house and takes place while it is still snowing."
+- id: "sharia-family-conversation"
+  order: 1430
+  date:
+    kind: "range"
+    from:
+      year: 423
+    to:
+      year: 424
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 15 · The conversation begins immediately after the report and the guests’ departure."
+- id: "sharia-lucy-birth"
+  order: 1435
+  date:
+    kind: "year"
+    year: 424
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 12, EPUB ch. 16 · Lucy is born at the house during a heavy snowfall, on the day before the cemetery visit."
+- id: "sharia-visit-to-pauls-grave"
+  order: 1440
+  date:
+    kind: "year"
+    year: 424
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 12, EPUB ch. 16 · Rudeus visits the grave the day after Lucy’s birth, which the chronology places in K424."

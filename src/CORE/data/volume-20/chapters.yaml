@@ -1,0 +1,96 @@
+- id: "v20-01"
+  title:
+    en-US: "Plans for the Future and Cliff’s Concerns"
+    pt-BR: "Planos para o Futuro e as Preocupações de Cliff"
+  moment: "sharia-cliff-millis-plans"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-20/"
+    locator: "Vol. 20, EPUB ch. 1 · Contents and chapter heading."
+- id: "v20-02"
+  title:
+    en-US: "The Zanoba Store"
+    pt-BR: "A Loja Zanoba"
+  moment: "sharia-zanoba-store"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-20/"
+    locator: "Vol. 20, EPUB ch. 2 · Contents and chapter heading."
+- id: "v20-03"
+  title:
+    en-US: "Cliff and the Institute of Magic Student Council"
+    pt-BR: "Cliff e o Conselho Estudantil do Instituto de Magia"
+  moment: "ranoa-cliff-student-council"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-20/"
+    locator: "Vol. 20, EPUB ch. 3 · Contents and chapter heading."
+- id: "v20-04"
+  title:
+    en-US: "Cliff and Zanoba’s Graduation Ceremony"
+    pt-BR: "A Cerimônia de Graduação de Cliff e Zanoba"
+  moment: "ranoa-cliff-zanoba-graduation"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-20/"
+    locator: "Vol. 20, EPUB ch. 4 · Contents and chapter heading."
+- id: "v20-interlude-1"
+  title:
+    en-US: "A Country Bumpkin Visits the City"
+    pt-BR: "Uma Caipira Visita a Cidade"
+  moment: "ars-nina-isolde-visit"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-20/"
+    locator: "Vol. 20, EPUB interlude 1 · Contents and chapter heading."
+- id: "v20-interlude-2"
+  title:
+    en-US: "Coming-of-Age Ceremony"
+    pt-BR: "Cerimônia de Maioridade"
+  moment: "sharia-aisha-norn-coming-of-age"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-20/"
+    locator: "Vol. 20, EPUB interlude 2 · Contents and chapter heading."
+- id: "v20-05"
+  title:
+    en-US: "Growth and New Horizons"
+    pt-BR: "Amadurecimento e Novos Horizontes"
+  moment: "ranoa-rudeus-graduation"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-20/"
+    locator: "Vol. 20, EPUB ch. 5 · Contents and chapter heading."
+- id: "v20-06"
+  title:
+    en-US: "Onward, to Millishion…"
+    pt-BR: "A Caminho de Millishion…"
+  moment: "millishion-greyrat-party-arrival"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-20/"
+    locator: "Vol. 20, EPUB ch. 6 · Contents and chapter heading."
+- id: "v20-07"
+  title:
+    en-US: "Cliff’s Homecoming"
+    pt-BR: "O Retorno de Cliff para Casa"
+  moment: "millishion-cliff-homecoming"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-20/"
+    locator: "Vol. 20, EPUB ch. 7 · Contents and chapter heading."
+- id: "v20-08"
+  title:
+    en-US: "The House of Latria"
+    pt-BR: "A Casa Latria"
+  moment: "millishion-latria-visit"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-20/"
+    locator: "Vol. 20, EPUB ch. 8 · Contents and chapter heading."
+- id: "v20-09"
+  title:
+    en-US: "Headquarters of the Millis Church"
+    pt-BR: "A Sede da Igreja de Millis"
+  moment: "millishion-blessed-child-encounter"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-20/"
+    locator: "Vol. 20, EPUB ch. 9 · Contents and chapter heading."
+- id: "v20-10"
+  title:
+    en-US: "The Pope, and…"
+    pt-BR: "O Papa e…"
+  moment: "millishion-pope-audience"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-20/"
+    locator: "Vol. 20, EPUB ch. 10 · Contents and chapter heading."

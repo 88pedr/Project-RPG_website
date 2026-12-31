@@ -1,0 +1,96 @@
+- id: "fort-scott-departure"
+  order: 1570
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 14, EPUB ch. 1 · Rudeus estimates that eight years have passed since the K417 Displacement Incident during the same visit (ch. 4). The reference chronology places the visit in K425."
+- id: "chaos-breaker-perugius-audience"
+  order: 1580
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-14/"
+    locator: "Vol. 14, EPUB ch. 2 · The audience begins immediately after the group arrives at the fortress."
+- id: "chaos-breaker-summoning-lesson"
+  order: 1590
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-14/"
+    locator: "Vol. 14, EPUB ch. 3 · The lesson takes place the morning after the first audience."
+- id: "chaos-breaker-nanahoshi-diagnosis"
+  order: 1600
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-14/"
+    locator: "Vol. 14, EPUB ch. 4 · The illness is diagnosed during the same visit. Rudeus counts eight years since the K417 Displacement Incident."
+- id: "rikarisu-ruins-arrival"
+  order: 1610
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 14, EPUB ch. 5 · The travelers leave the fortress after Nanahoshi’s diagnosis. The reference chronology places the expedition in K425."
+- id: "rikarisu-search-for-kishirika"
+  order: 1620
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-14/"
+    locator: "Vol. 14, EPUB ch. 6 · The travelers go into the city after emerging from the ruins in chapter 5."
+- id: "old-kishirika-castle-audience"
+  order: 1630
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-14/"
+    locator: "Vol. 14, EPUB ch. 7 · The audience occurs after the guards escort the group from the city streets to the castle."
+- id: "rikarisu-ruins-perugius-arrival"
+  order: 1640
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-14/"
+    locator: "Vol. 14, EPUB ch. 8 · Perugius arrives after the group flees the castle to the ruins."
+- id: "chaos-breaker-nanahoshi-recovery"
+  order: 1650
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-14/"
+    locator: "Vol. 14, EPUB ch. 9 · Two days pass after the group returns from the Demon Continent."
+- id: "sharia-study-stranger"
+  order: 1660
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 14, EPUB ch. 10 · The encounter takes place after the visit to the fortress, in the K425 sequence of the reference chronology."
+- id: "sharia-study-warning"
+  order: 1670
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-14/"
+    locator: "Vol. 14, EPUB ch. 11 · The conversation continues the encounter from chapter 10, on the same night."
+- id: "sword-sanctuary-eris-sword-king"
+  order: 1680
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 14, EPUB extra chapter «The Birth of a New Sword King» · The trial follows Eris’s training with Nina and Isolde and precedes her reunion with Rudeus, which the reference chronology places in K425."

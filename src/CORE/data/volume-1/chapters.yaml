@@ -1,0 +1,96 @@
+- id: "v1-01"
+  title:
+    en-US: Chapter 1 · A new life
+    pt-BR: Capítulo 1 · Uma nova vida
+  moment: "rudeus-born"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Chapter 1 · Rudeus awakens in the Greyrat household
+- id: "v1-02"
+  title:
+    en-US: Chapter 2 · Lilia watches over Rudeus
+    pt-BR: Capítulo 2 · Lilia cuida de Rudeus
+  moment: "lilia-nursery"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Chapter 2 · Lilia looks after Rudeus before his magic practice begins
+- id: "v1-03"
+  title:
+    en-US: Chapter 3 · The magic textbook
+    pt-BR: Capítulo 3 · O manual de magia
+  moment: "first-spell"
+  source:
+    url: https://fliphtml5.com/mymwk/zwyx/Mushoku_Tensei:_Jobless_Reincarnation_Vol._1/43/
+    locator: Chapter 3 · Rudeus wakes up at home after practicing Waterball and speaks with Zenith
+- id: "v1-04"
+  title:
+    en-US: Chapter 4 · Roxy arrives
+    pt-BR: Capítulo 4 · A chegada de Roxy
+  moment: "roxy-lesson"
+  source:
+    url: https://fliphtml5.com/mymwk/zwyx/Mushoku_Tensei:_Jobless_Reincarnation_Vol._1/56/
+    locator: Chapter 4 · Rudeus, Paul and Zenith meet Roxy at the Greyrat home
+- id: "v1-05"
+  title:
+    en-US: Chapter 5 · The fifth birthday
+    pt-BR: Capítulo 5 · O quinto aniversário
+  moment: "fifth-birthday"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Chapter 5 · Rudeus turns five, given his K407 birth year
+- id: "v1-06"
+  title:
+    en-US: Chapter 6 · Roxy leaves Buena
+    pt-BR: Capítulo 6 · Roxy se despede de Buena
+  moment: "roxy-farewell"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 6 · The farewell at the Greyrat home the day after the exam
+- id: "v1-07"
+  title:
+    en-US: Chapter 7 · A friend in Buena
+    pt-BR: Capítulo 7 · Um amigo em Buena
+  moment: "sylphiette-meeting"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Chapter 7 · Rudeus meets Sylphiette near the village
+- id: "v1-08"
+  title:
+    en-US: Chapter 8 · Shelter from the rain
+    pt-BR: Capítulo 8 · Abrigo da chuva
+  moment: "sylphiette-rain"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Chapter 8 · Rudeus and Sylphiette return to the house in the rain
+- id: "v1-09"
+  title:
+    en-US: Chapter 9 · Norn and Aisha are born
+    pt-BR: Capítulo 9 · O nascimento de Norn e Aisha
+  moment: "sisters-born"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 9 · The Greyrats and the midwife are at the house for both births
+- id: "v1-10"
+  title:
+    en-US: Chapter 10 · A letter from Roxy
+    pt-BR: Capítulo 10 · Uma carta de Roxy
+  moment: "roxy-letter"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Chapter 10 · Seven-year-old Rudeus receives a letter from his former teacher
+- id: "v1-11"
+  title:
+    en-US: Chapter 11 · Leaving Buena
+    pt-BR: Capítulo 11 · A partida de Buena
+  moment: "leave-buena"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Chapter 11 · Rudeus awakens in a carriage with Ghislaine
+- id: "v1-extra"
+  title:
+    en-US: Extra chapter · Zenith looks back
+    pt-BR: Capítulo extra · As lembranças de Zenith
+  moment: "zenith-family"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Extra chapter · Zenith reflects on life with her family in Buena after the girls are born

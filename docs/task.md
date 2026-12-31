@@ -124,3 +124,6 @@ A revisão atual não identificou P0 confirmado para o funcionamento local.
 
 
 - [x] BE-01 · Sete contratos, estrutura modular e rota pública de geometria. Cobertura em `test_atlas.py`.
+
+
+- [x] BE-02/03 · Importar, validar e consultar o catálogo com paginação e filtros.

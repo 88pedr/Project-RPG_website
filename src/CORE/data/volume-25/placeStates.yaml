@@ -1,0 +1,38 @@
+- place: "earthwyrm-ravine"
+  description:
+    en-US: "The search party finds the damaged bridge and traces of the ambush."
+    pt-BR: "O grupo de busca encontra a ponte danificada e sinais da emboscada."
+  from: "earthwyrm-ravine-ruijerd-search"
+  through: "earthwyrm-ravine-dohga-rescue"
+  revealed: "v25-01"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-25/"
+    locator: "Vol. 25, EPUB ch. 1 · Ruijerd identifies traces of Rudeus at the crossing."
+- place: "earthwyrm-ravine"
+  description:
+    en-US: "The hunting party reaches the crossing. The defenders destroy the suspension bridge during the confrontation."
+    pt-BR: "O grupo de caça chega à travessia. Os defensores destroem a ponte suspensa durante o confronto."
+  from: "earthwyrm-ravine-hunting-party"
+  through: "earthwyrm-ravine-alexander-defeat"
+  revealed: "v25-03"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-25/"
+    locator: "Vol. 25, EPUB ch. 3 · Rudeus and Ruijerd bring down the crossing as Alexander advances."
+- place: "superd-village"
+  description:
+    en-US: "The villagers tend the wounded, host prisoners from the hunting party and repair equipment."
+    pt-BR: "Os moradores cuidam dos feridos, recebem prisioneiros do grupo de caça e reparam o equipamento."
+  from: "superd-village-biheiril-recovery"
+  revealed: "v25-08"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-25/"
+    locator: "Vol. 25, EPUB ch. 8 · The forces recover at the village while Rudeus sends emissaries to Irel."
+- place: "heirul"
+  description:
+    en-US: "Marta and Rudeus make peace. A celebration on the shore is interrupted by the arrival of Geese and Badigadi."
+    pt-BR: "Marta e Rudeus fazem as pazes. A chegada de Geese e Badigadi interrompe a celebração no litoral."
+  from: "heirul-marta-truce-and-landing"
+  revealed: "v25-09"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-25/"
+    locator: "Vol. 25, EPUB ch. 9 · The parties share a drink in town and later gather by the shore."

@@ -44,8 +44,11 @@ class LayerConfig(Contract):
 
 
 class Place(Model):
+    category: Identifier = "Sem categoria"
+    deprecated: bool = False
+    substituto_id: Identifier | None = None
     name: Identifier
-    continent_id: Identifier
+    continent_id: Identifier | None
     point: Point | None = None
     aliases: list[str] = Field(default_factory=list)
     lore: str = ""
@@ -53,14 +56,22 @@ class Place(Model):
 
 
 class CanonicalIndex(Contract):
+    total: int | None = Field(default=None, ge=0)
+    limit: int | None = Field(default=None, ge=1)
+    offset: int = Field(default=0, ge=0)
     source_commit: str = Field(pattern="^[0-9a-f]{40}$")
     continents: dict[Identifier, Identifier]
     places: dict[Identifier, Place]
 
     @model_validator(mode="after")
     def validate_continents(self):
-        if any(p.continent_id not in self.continents for p in self.places.values()):
+        if any(p.continent_id is not None and p.continent_id not in self.continents for p in self.places.values()):
             raise ValueError("Continente desconhecido")
+        for key, place in self.places.items():
+            if place.substituto_id is not None:
+                target = self.places.get(place.substituto_id)
+                if not place.deprecated or not target or target.deprecated:
+                    raise ValueError(f"Substituto inválido para {key}")
         return self
 
 

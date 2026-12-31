@@ -1,0 +1,112 @@
+- id: "v15-01"
+  title:
+    en-US: "Chapter 1 · The Diary (Part 1)"
+    pt-BR: "Capítulo 1 · O Diário (Parte 1)"
+  moment: "sharia-diary-first-reading"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 1 · Rudeus starts reading the diary at home on the morning after the visitor’s warning."
+- id: "v15-02"
+  title:
+    en-US: "Chapter 2 · The Diary (Part 2)"
+    pt-BR: "Capítulo 2 · O Diário (Parte 2)"
+  moment: "sharia-diary-second-reading"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 2 · Rudeus reads the rest of the diary in Sharia. Aisha interrupts him, and Roxy comes home later in the day."
+- id: "v15-03"
+  title:
+    en-US: "Chapter 3 · Resolve"
+    pt-BR: "Capítulo 3 · Decisão"
+  moment: "sharia-family-discusses-letter"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 3 · Rudeus talks with Sylphiette and Roxy about his worries and tells them about the letter to Eris."
+- id: "v15-04"
+  title:
+    en-US: "Chapter 4 · Nanahoshi’s Hypothesis"
+    pt-BR: "Capítulo 4 · Hipótese da Nanahoshi"
+  moment: "chaos-breaker-nanahoshi-hypothesis"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 4 · Rudeus visits Nanahoshi in her room aboard the floating fortress after sending his letter."
+- id: "v15-05"
+  title:
+    en-US: "Chapter 5 · A Letter from Afar"
+    pt-BR: "Capítulo 5 · Uma Carta de Longe"
+  moment: "sword-sanctuary-letter-for-eris"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 5 · A courier reaches Eris as she prepares to leave the Sword Sanctuary, and Isolde reads the letter to her."
+- id: "v15-06"
+  title:
+    en-US: "Chapter 6 · Preparations"
+    pt-BR: "Capítulo 6 · Preparações"
+  moment: "sharia-cabin-armor-project"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 6 · Rudeus works on the Magic Armor with help from Cliff, Zanoba, Roxy and Sylphiette, using a cabin outside Sharia."
+- id: "v15-07"
+  title:
+    en-US: "Chapter 7 · Readying for Battle"
+    pt-BR: "Capítulo 7 · Preparando para a Batalha"
+  moment: "sharia-armor-field-test"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 7 · Rudeus and his collaborators test the completed armor in a field near Sharia."
+- id: "v15-08"
+  title:
+    en-US: "Chapter 8 · Quagmire vs. Dragon God"
+    pt-BR: "Capítulo 8 · Atoleiro vs Deus Dragão"
+  moment: "sharia-northeast-village-orsted"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 8 · Orsted enters an abandoned village in the forest north-northeast of Sharia, where Rudeus is waiting nearby."
+- id: "v15-09"
+  title:
+    en-US: "Chapter 9 · Berserker Sword King vs. Dragon God"
+    pt-BR: "Capítulo 9 · Rei da Espada Berserker vs. Deus Dragão"
+  moment: "sharia-northeast-village-reunion"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 9 · Eris, Ghislaine, Roxy and Sylphiette reach the forest and join Rudeus and Orsted."
+- id: "v15-10"
+  title:
+    en-US: "Chapter 10 · Eris Greyrat (Part 1)"
+    pt-BR: "Capítulo 10 · Eris Greyrat (Parte 1)"
+  moment: "sharia-eris-trains-norn"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 10 · Rudeus finds Eris giving Norn a sword lesson in the yard of the Greyrat house."
+- id: "v15-11"
+  title:
+    en-US: "Chapter 11 · Eris Greyrat (Part 2)"
+    pt-BR: "Capítulo 11 · Eris Greyrat (Parte 2)"
+  moment: "sharia-eris-proposal"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 11 · Ghislaine witnesses the meeting outside Sharia’s walls where Rudeus proposes to Eris."
+- id: "v15-12"
+  title:
+    en-US: "Chapter 12 · The Summons"
+    pt-BR: "Capítulo 12 · A Invocação"
+  moment: "sharia-cabin-orsted-summons"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 12 · Rudeus follows Orsted’s letter to the cabin outside Sharia, where Eris joins them."
+- id: "v15-13"
+  title:
+    en-US: "Chapter 13 · Explanations"
+    pt-BR: "Capítulo 13 · Explicações"
+  moment: "sharia-cabin-orsted-explanations"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 13 · Rudeus leaves his diary with Orsted in the cabin and returns toward Sharia with Eris."
+- id: "v15-extra"
+  title:
+    en-US: "Extra Chapter · A Wild Blade Finds Its Sheath"
+    pt-BR: "Capítulo Extra · Uma Lâmina Selvagem Encontra sua Bainha"
+  moment: "sharia-eris-helps-norn"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB extra chapter «A Wild Blade Finds Its Sheath» · After trying a campus job earlier that day, Eris intervenes when Richard pressures Norn at the Greyrat house."

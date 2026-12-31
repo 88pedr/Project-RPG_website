@@ -1,0 +1,56 @@
+- place: "heirul"
+  description:
+    en-US: "The battle with Badigadi reaches the coast and forces the defenders to retreat."
+    pt-BR: "O combate com Badigadi chega à costa e obriga os defensores a recuar."
+  from: "heirul-badigadi-first-battle"
+  through: "biheiril-forest-final-battle"
+  revealed: "v26-01"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-26/"
+    locator: "Vol. 26, EPUB ch. 1 · Sándor describes the fighting at the shore and the retreat."
+- place: "superd-village"
+  description:
+    en-US: "Roxy brings the new armor to the village. The defenders hold the route from the ravine."
+    pt-BR: "Roxy leva a nova armadura à vila. Os defensores protegem a rota que vem da ravina."
+  from: "earthwyrm-ravine-fighting-god-defense"
+  revealed: "v26-02"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-26/"
+    locator: "Vol. 26, EPUB ch. 2 · Rudeus retrieves the armor while the other fighters hold the crossing."
+- place: "superd-village"
+  description:
+    en-US: "The residents evacuate before Orsted’s confrontation with Alexander."
+    pt-BR: "Os moradores são evacuados antes do confronto de Orsted com Alexander."
+  from: "biheiril-forest-final-battle"
+  revealed: "v26-03"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-26/"
+    locator: "Vol. 26, EPUB ch. 3 · Rudeus and Alexander arrive to find the settlement empty."
+- place: "superd-new-settlement"
+  description:
+    en-US: "Aisha and the mercenaries help the Superd build homes and a road to the ravine."
+    pt-BR: "Aisha e os mercenários ajudam os Superd a erguer casas e abrir uma estrada até a ravina."
+  from: "superd-new-settlement-reconstruction"
+  revealed: "v26-04"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-26/"
+    locator: "Vol. 26, EPUB ch. 4 · Rudeus and Aisha work on the new settlement a month after the battle."
+- place: "earthwyrm-ravine"
+  description:
+    en-US: "Badigadi is held in a series of seals in the ravine."
+    pt-BR: "Badigadi permanece preso por uma série de selos na ravina."
+  from: "superd-new-settlement-reconstruction"
+  through: "asura-royal-archives-rudeus-dossier"
+  revealed: "v26-04"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-26/"
+    locator: "Vol. 26, EPUB ch. 4 · Rudeus visits Badigadi with Orsted and learns how the seals are arranged."
+- place: "roa"
+  description:
+    en-US: "Lyria’s intervention opens a rift over the citadel of Roa."
+    pt-BR: "A intervenção de Lyria abre uma fenda sobre a cidadela de Roa."
+  from: "roa-lyria-timeline-rift"
+  revealed: "v26-epilogue"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-26/"
+    locator: "Vol. 26, EPUB epilogue · The epilogue traces the opening of the rift above Roa to K400."

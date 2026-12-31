@@ -1,0 +1,80 @@
+- id: "v26-01"
+  title:
+    en-US: "The Threat of the Fighting God"
+    pt-BR: "A Ameaça do Deus Lutador"
+  moment: "heirul-badigadi-first-battle"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-26/"
+    locator: "Vol. 26, EPUB ch. 1 · Contents and chapter heading."
+- id: "v26-02"
+  title:
+    en-US: "The Trump Card"
+    pt-BR: "O Trunfo"
+  moment: "earthwyrm-ravine-fighting-god-defense"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-26/"
+    locator: "Vol. 26, EPUB ch. 2 · Contents and chapter heading."
+- id: "v26-03"
+  title:
+    en-US: "The Fifth Turning Point"
+    pt-BR: "O Quinto Ponto de Virada"
+  moment: "biheiril-forest-final-battle"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-26/"
+    locator: "Vol. 26, EPUB ch. 3 · Contents and chapter heading."
+- id: "v26-04"
+  title:
+    en-US: "The End of the Battle"
+    pt-BR: "O Fim da Batalha"
+  moment: "superd-new-settlement-reconstruction"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-26/"
+    locator: "Vol. 26, EPUB ch. 4 · Contents and chapter heading."
+- id: "v26-story-1"
+  title:
+    en-US: "The Final Dream"
+    pt-BR: "O Último Sonho"
+  moment: "sharia-rudeus-deathbed"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-26/"
+    locator: "Vol. 26, EPUB story 1 · Contents and chapter heading."
+- id: "v26-story-2"
+  title:
+    en-US: "Thirty-Four Years Old"
+    pt-BR: "Trinta e Quatro Anos"
+  moment: "sharia-rudeus-visit-to-graves"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-26/"
+    locator: "Vol. 26, EPUB story 2 · Contents and chapter heading."
+- id: "v26-story-3"
+  title:
+    en-US: "The World After Death"
+    pt-BR: "O Mundo Após a Morte"
+  moment: "rudeus-final-afterlife-conversation"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-26/"
+    locator: "Vol. 26, EPUB story 3 · Contents and chapter heading."
+- id: "v26-appendix"
+  title:
+    en-US: "The Asuran Kingdom’s Dossier on Rudeus Greyrat"
+    pt-BR: "Dossiê do Reino de Asura sobre Rudeus Greyrat"
+  moment: "asura-royal-archives-rudeus-dossier"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-26/"
+    locator: "Vol. 26, EPUB appendix · Contents and chapter heading."
+- id: "v26-afterword"
+  title:
+    en-US: "Afterword (Excerpted from The Book of Rudeus, Vol. 26)"
+    pt-BR: "Posfácio (Extraído de O Livro de Rudeus, Vol. 26)"
+  moment: "rudeus-diary-final-address"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-26/"
+    locator: "Vol. 26, EPUB afterword · Contents and chapter heading."
+- id: "v26-epilogue"
+  title:
+    en-US: "Prologue Zero"
+    pt-BR: "Prólogo Zero"
+  moment: "roa-lyria-timeline-rift"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-26/"
+    locator: "Vol. 26, EPUB epilogue · Contents and chapter heading."

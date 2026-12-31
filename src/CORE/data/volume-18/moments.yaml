@@ -1,0 +1,104 @@
+- id: "sharia-lara-birth"
+  order: 2070
+  date:
+    kind: "year"
+    year: 426
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 18, EPUB prologue «Rudeus’s Diary» · The diary recounts Lara’s birth during a blizzard. The reference chronology places both Lara’s and Clive’s births in K426."
+- id: "western-king-dragon-pham-rescue"
+  order: 2080
+  date:
+    kind: "year"
+    year: 427
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 18, EPUB ch. 1 · Rudeus returns from this assignment at the start of chapter 2, which the reference chronology places in K427."
+- id: "sharia-linia-arrival"
+  order: 2090
+  date:
+    kind: "year"
+    year: 427
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 18, EPUB ch. 2 · This occurs on the day Rudeus returns from the assignment described in chapter 1. The reference chronology places Linia’s return in K427."
+- id: "ranoa-norn-entrance-ceremony"
+  order: 2100
+  date:
+    kind: "year"
+    year: 427
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-18/"
+    locator: "Vol. 18, EPUB ch. 3 · Rudeus recognizes this as the opening of his sixth year at the university, after Linia returns to Sharia."
+- id: "sharia-orsted-research-test"
+  order: 2110
+  date:
+    kind: "year"
+    year: 427
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-18/"
+    locator: "Vol. 18, EPUB ch. 4 · The chapter continues the visit to Cliff’s research room from the end of chapter 3 and follows their test on the same day."
+- id: "sharia-linia-household-tensions"
+  order: 2120
+  date:
+    kind: "year"
+    year: 427
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-18/"
+    locator: "Vol. 18, EPUB ch. 5 · Rudeus returns after spending ten days training from the office following chapter 4."
+- id: "sharia-mercenary-office-setup"
+  order: 2130
+  date:
+    kind: "year"
+    year: 427
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-18/"
+    locator: "Vol. 18, EPUB ch. 6 · The business is proposed after the household dispute and before Rudeus leaves on his next assignment."
+- id: "sharia-ruquag-office-visit"
+  order: 2140
+  date:
+    kind: "year"
+    year: 427
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Rude_Mercenary_Company"
+    locator: "Vol. 18, EPUB ch. 7 · Rudeus returns after about a month. The reference chronology places the formation of the company in K427."
+- id: "doldia-leo-return-visit"
+  order: 2150
+  date:
+    kind: "year"
+    year: 427
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-18/"
+    locator: "Vol. 18, EPUB ch. 8 · The visit follows the message Linia shows Rudeus at the end of chapter 7."
+- id: "doldia-pursena-case-resolved"
+  order: 2160
+  date:
+    kind: "year"
+    year: 427
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 18, EPUB ch. 9 · The inquiry follows Rudeus’s arrival in chapter 8. The reference chronology places Pursena’s return to Sharia in K427."
+- id: "sharia-belfried-workshop-visit"
+  order: 2170
+  date:
+    kind: "year"
+    year: 427
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-18/"
+    locator: "Vol. 18, EPUB ch. 10 · The visit takes place after the party returns from the Great Forest."
+- id: "ranoa-juliette-misunderstanding-resolved"
+  order: 2180
+  date:
+    kind: "year"
+    year: 427
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-18/"
+    locator: "Vol. 18, EPUB ch. 11 · The chapter returns to the conversation that starts at the end of chapter 10."
+- id: "ranoa-zanoba-royal-summons"
+  order: 2190
+  date:
+    kind: "year"
+    year: 427
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 18, EPUB ch. 12 · The conversation follows the delivery of the royal letter in chapter 11. The reference chronology places Zanoba’s return to Shirone in K427."

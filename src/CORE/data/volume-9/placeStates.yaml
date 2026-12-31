@@ -1,0 +1,40 @@
+- place: "ranoa-academy"
+  description:
+    en-US: "Ranoa’s campus has lecture halls, research rooms, a library and dormitories. During the autumn dueling season, guards patrol the grounds. The university allows consensual duels and bars challengers from breaking into buildings."
+    pt-BR: "O campus de Ranoa tem salas de aula e de pesquisa, biblioteca e dormitórios. Na temporada de duelos do outono, guardas patrulham o campus. A universidade permite duelos consensuais e proíbe a entrada forçada de desafiantes nos prédios."
+  from: "ranoa-bridal-challenges"
+  through: "ranoa-badigadi-duel"
+  revealed: "v9-03"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB ch. 3 · Rudeus describes the campus rules during the autumn challenges and takes refuge in the library"
+- place: "ranoa-academy"
+  description:
+    en-US: "The university offers special students time for independent study. Silent Sevenstar introduced school uniforms and blackboards, arranged food imports from Asura and works in a private research room."
+    pt-BR: "A universidade dá aos alunos especiais tempo para estudos independentes. Setestrelas Silente introduziu os uniformes e quadros-negros, organizou a importação de alimentos de Asura e trabalha em uma sala de pesquisa particular."
+  from: "ranoa-nanahoshi-unmasked"
+  through: "ranoa-return-from-hail-forest"
+  revealed: "v9-05"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB ch. 5 · Rudeus describes Silent Sevenstar’s changes to campus life and visits the research room"
+- place: "sharia"
+  description:
+    en-US: "The city is home to the Mages’ Guild. Magic tools keep its main streets clear in winter. The commercial district sells magic equipment, and adventurers gather in a district of their own."
+    pt-BR: "A cidade abriga a Guilda dos Magos. Instrumentos mágicos mantêm as ruas principais livres de neve no inverno. O distrito comercial vende equipamentos mágicos e os aventureiros se reúnem em um distrito próprio."
+  from: "sharia-soldat-reunion"
+  through: "begaritt-galban-caravan"
+  revealed: "v9-08"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB ch. 8 · Rudeus describes how Sharia deals with snow and walks from the Adventurers’ District to the central commercial district"
+- place: "holy-land-of-swords"
+  description:
+    en-US: "The Sword Sanctuary occupies a remote region where snow lasts all year. The Sword God receives students of his school in the Ephemeral Hall."
+    pt-BR: "O Santuário da Espada fica numa região remota coberta de neve o ano todo. O Deus da Espada recebe os alunos de seu estilo no Salão Efêmero."
+  from: "sword-sanctuary-eris-audience"
+  through: "rapan-caravan-arrival"
+  revealed: "v9-extra"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB extra chapter «The Mad Dog Rages» · The opening describes the setting; in the flashback, Ghislaine and Eris enter the hall to meet the Sword God"

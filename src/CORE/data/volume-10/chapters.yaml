@@ -1,0 +1,112 @@
+- id: "v10-01"
+  title:
+    en-US: "Chapter 1 · Backing"
+    pt-BR: "Capítulo 1 · Apoio"
+  moment: "ranoa-engagement"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 1 · Rudeus asks Ariel for her support in the student council room and commits to marrying Sylphiette."
+- id: "v10-02"
+  title:
+    en-US: "Chapter 2 · Things to Prepare Before Marriage (Part 1)"
+    pt-BR: "Capítulo 2 · Coisas para Preparar Antes do Casamento – Parte 1"
+  moment: "sharia-mansion-inspection"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 2 · Rudeus, Cliff and Zanoba inspect a neglected mansion in Sharia."
+- id: "v10-03"
+  title:
+    en-US: "Chapter 3 · Things to Prepare Before Marriage (Part 2)"
+    pt-BR: "Capítulo 3 · Coisas para Preparar Antes do Casamento – Parte 2"
+  moment: "sharia-mansion-automaton"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 3 · The three investigate the noise at night and find its source in the basement."
+- id: "v10-04"
+  title:
+    en-US: "Chapter 4 · Dramatic"
+    pt-BR: "Capítulo 4 · Dramático"
+  moment: "sharia-mansion-renovation"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 4 · Rudeus hires the architect Balda and walks him through the property before work begins."
+- id: "v10-05"
+  title:
+    en-US: "Chapter 5 · Wedding Reception Preparations"
+    pt-BR: "Capítulo 5 · Preparações para a Recepção do Casamento"
+  moment: "sharia-wedding-preparations"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 5 · The couple make a guest list in the living room a week after the work finishes."
+- id: "v10-06"
+  title:
+    en-US: "Chapter 6 · Hosting the Wedding Reception"
+    pt-BR: "Capítulo 6 · Sediando a Recepção do Casamento"
+  moment: "sharia-wedding-reception"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 6 · The guests gather at the house and Badigadi arrives in time for the reception."
+- id: "v10-07"
+  title:
+    en-US: "Chapter 7 · End of the Wedding Reception"
+    pt-BR: "Capítulo 7 · Fim da Recepção do Casamento"
+  moment: "sharia-wedding-farewell"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 7 · As the party winds down, Rudeus and the remaining guests talk with Ariel and Luke at the property."
+- id: "v10-08"
+  title:
+    en-US: "Chapter 8 · Life With a House"
+    pt-BR: "Capítulo 8 · Vida com uma Casa"
+  moment: "sharia-newlywed-routine"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 8 · Rudeus describes the new morning routine, including breakfast at home with Sylphiette and Badigadi."
+- id: "v10-09"
+  title:
+    en-US: "Chapter 9 · The Letter"
+    pt-BR: "Capítulo 9 · A Carta"
+  moment: "sharia-paul-letter-arrives"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 9 · Rudeus reads his father’s letter and talks through the news with Sylphiette at home."
+- id: "v10-10"
+  title:
+    en-US: "Chapter 10 · Breakdown"
+    pt-BR: "Capítulo 10 · Colapso"
+  moment: "sharia-nanahoshi-guest"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 10 · After an experiment fails, Rudeus and Zanoba move Nanahoshi to a guest room at the house."
+- id: "v10-11"
+  title:
+    en-US: "Chapter 11 · Three Heads Are Better Than One"
+    pt-BR: "Capítulo 11 · Três Cabeças São Melhores do que Uma"
+  moment: "ranoa-summoning-breakthrough"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 11 · A revised circle produces an object from Nanahoshi’s world in front of the research group."
+- id: "v10-12"
+  title:
+    en-US: "Chapter 12 · Nostalgia and Frustration"
+    pt-BR: "Capítulo 12 · Nostalgia e Frustração"
+  moment: "sharia-ruijerd-farewell"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 12 · Ruijerd shares breakfast with the family and then leaves Sharia."
+- id: "v10-side"
+  title:
+    en-US: "Side Story · The Sharpening of Fangs"
+    pt-BR: "História Paralela · O Afiar das Presas"
+  moment: "sword-sanctuary-auber"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB side story «The Sharpening of Fangs» · Eris meets Auber outside the training hall, and Ghislaine later learns why Gal Farion summoned him."
+- id: "v10-extra"
+  title:
+    en-US: "Extra Chapter · The Master Babysitter"
+    pt-BR: "Capítulo Extra · O Babá Mestre"
+  moment: "east-port-paul-escort"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB extra chapter «The Master Babysitter» · Paul entrusts his daughters to Ruijerd while his party prepares to sail from East Port."

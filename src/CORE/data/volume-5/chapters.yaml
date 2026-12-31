@@ -1,0 +1,88 @@
+- id: "v5-01"
+  title:
+    en-US: "Chapter 1 · The Holy Country of Millis"
+    pt-BR: "Capítulo 1 · O País Sagrado de Millis"
+  moment: "millishion-arrival"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-5/"
+    locator: "Vol. 5, EPUB ch. 1 · Dead End and Geese enter Millishion through the Adventurers’ District"
+- id: "v5-02"
+  title:
+    en-US: "Chapter 2 · Paul’s Story"
+    pt-BR: "Capítulo 2 · A História de Paul"
+  moment: "calamity-landings"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-5/"
+    locator: "Vol. 5, EPUB ch. 2 · Paul recalls landing in southern Asura with Norn in his arms"
+- id: "v5-03"
+  title:
+    en-US: "Chapter 3 · Family Squabble"
+    pt-BR: "Capítulo 3 · Contenda de Família"
+  moment: "millishion-family-squabble"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-5/"
+    locator: "Vol. 5, EPUB ch. 3 · Paul recognizes Rudeus at the search squad’s warehouse"
+- id: "v5-04"
+  title:
+    en-US: "Chapter 4 · Reunited"
+    pt-BR: "Capítulo 4 · Reunidos"
+  moment: "millishion-reconciliation"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-5/"
+    locator: "Vol. 5, EPUB ch. 4 · Rudeus and Paul reconcile over breakfast at a tavern"
+- id: "v5-05"
+  title:
+    en-US: "Chapter 5 · Objectives Confirmed"
+    pt-BR: "Capítulo 5 · Objetivos Confirmados"
+  moment: "millishion-travel-plans"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-5/"
+    locator: "Vol. 5, EPUB ch. 5 · Dead End discusses its next destination after Rudeus and Paul reconcile"
+- id: "v5-06"
+  title:
+    en-US: "Chapter 6 · One Week in Millishion"
+    pt-BR: "Capítulo 6 · Uma Semana em Millishion"
+  moment: "millishion-departure"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-5/"
+    locator: "Vol. 5, EPUB ch. 6 · Paul and Norn see Dead End off at the gate of the Adventurers’ District"
+- id: "v5-eris-interlude"
+  title:
+    en-US: "Interlude · Eris the Goblin Slayer"
+    pt-BR: "Interlúdio · Eris, a Matadora de Goblins"
+  moment: "millishion-goblin-hunt"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-5/"
+    locator: "Vol. 5, EPUB interlude «Eris the Goblin Slayer» · Eris and Cliff encounter a Temple Knight and the Blessed Child in the forest"
+- id: "v5-07"
+  title:
+    en-US: "Chapter 7 · To the Central Continent"
+    pt-BR: "Capítulo 7 · Para o Continente Central"
+  moment: "west-port-customs"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-5/"
+    locator: "Vol. 5, EPUB ch. 7 · Dead End seeks permission to cross to the Central Continent at West Port"
+- id: "v5-roxy-interlude"
+  title:
+    en-US: "Interlude · Roxy’s Homecoming"
+    pt-BR: "Interlúdio · O Regresso de Roxy"
+  moment: "migurd-homecoming"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-5/"
+    locator: "Vol. 5, EPUB interlude «Roxy’s Homecoming» · Roxy returns to her childhood village and reunites with her parents"
+- id: "v5-extra-1"
+  title:
+    en-US: "Extra Chapter I · Dragon Meat, Nanahoshi-Style"
+    pt-BR: "Capítulo Extra I · Carne de Dragão, Estilo Nanahoshi"
+  moment: "east-port-dragon-meat"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-5/"
+    locator: "Vol. 5, EPUB extra I · Dead End eats at Randolph’s restaurant after reaching East Port"
+- id: "v5-extra-2"
+  title:
+    en-US: "Extra Chapter II · The Death of Ariel"
+    pt-BR: "Capítulo Extra II · A Morte de Ariel"
+  moment: "ariel-northern-checkpoint"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-5/"
+    locator: "Vol. 5, EPUB extra II · Gatlin recounts inspecting Ariel’s party at Asura’s northern checkpoint"

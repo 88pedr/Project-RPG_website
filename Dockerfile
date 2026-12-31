@@ -19,10 +19,12 @@ RUN python -m pip install --no-cache-dir -r requirements.txt /wheels/*.whl
 COPY src/CORE/python/main.py ./
 COPY src/CORE/python/db.py src/CORE/python/recuperacao.py src/CORE/python/catalogo.py src/CORE/python/sessao.py src/CORE/python/ficha.py src/CORE/python/foto.py ./
 COPY src/ATLAS/ /site/src/ATLAS/
+COPY storage/atlas/catalog/index.json /site/storage/atlas/catalog/index.json
 COPY src/APP/ /site/src/APP/
 COPY images/ /site/images/
 
 FROM runtime AS testes
+COPY storage/atlas/catalog/records.json /site/storage/atlas/catalog/records.json
 COPY src/CORE/python/requirements-dev.txt ./
 RUN python -m pip install --no-cache-dir -r requirements-dev.txt
 COPY src/CORE/python/tests/ ./tests/

@@ -1,0 +1,60 @@
+- place: "sharia-greyrat-house"
+  description:
+    en-US: "Aisha and Norn stay here with their older brother and Sylphiette after arriving in Sharia."
+    pt-BR: "Aisha e Norn ficam aqui com o irmão mais velho e Sylphiette depois de chegar a Sharia."
+  from: "sharia-sisters-breakfast"
+  through: "sharia-sisters-breakfast"
+  revealed: "v11-01"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 1 · The sisters share a meal with Rudeus after their arrival."
+- place: "sharia-greyrat-house"
+  description:
+    en-US: "Aisha lives at the house and takes care of the household. Norn moves into the university dormitory."
+    pt-BR: "Aisha mora na casa e cuida das tarefas domésticas. Norn se muda para o dormitório da universidade."
+  from: "ranoa-norn-moves-in"
+  through: "sharia-return-through-forest"
+  revealed: "v11-02"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 2 · The sisters choose different living arrangements after the entrance test."
+- place: "ranoa-academy"
+  description:
+    en-US: "The university examines prospective students and provides shared rooms. Students who start during the school year can be paired with more experienced roommates."
+    pt-BR: "A universidade avalia os candidatos e oferece quartos compartilhados. Alunos que começam durante o ano letivo podem dividir quarto com colegas mais experientes."
+  from: "ranoa-norn-moves-in"
+  through: "sharia-family-conversation"
+  revealed: "v11-02"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 2 · Norn takes the entrance test and is assigned to share a room with a fourth-year student."
+- place: "sharia"
+  description:
+    en-US: "Sharia has a branch of the Millis Church on a side street. Worshippers can pray at the sanctuary, and novice clergy receive visitors in the afternoon."
+    pt-BR: "Sharia tem uma igreja de Millis em uma rua lateral. Os fiéis podem rezar no santuário, e os noviços recebem visitantes à tarde."
+  from: "sharia-norn-millis-church"
+  through: "sharia-lucy-birth"
+  revealed: "v11-extra"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB extra chapter «Norn and the Millis Church» · Norn discovers the branch while walking through the city and returns regularly to pray."
+- place: "bazar"
+  description:
+    en-US: "An oasis market where caravans camp around the water. Traders exchange goods, supplies and currency, and some hire guards for the road to Rapan."
+    pt-BR: "Um mercado em um oásis onde as caravanas acampam ao redor da água. Mercadores negociam mercadorias, provisões e moedas, e alguns contratam guardas para a estrada até Rapan."
+  from: "bazar-galban-agreement"
+  through: "sharia-visit-to-pauls-grave"
+  revealed: "v11-13"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 13 · The travelers explore the market, exchange their money and seek passage with a merchant bound for Rapan."
+- place: "rapan"
+  description:
+    en-US: "Merchants come to this labyrinth city for magic items brought up from nearby labyrinths. Caravans carry goods between it and the oasis markets of Begaritt."
+    pt-BR: "Mercadores procuram nesta cidade os itens mágicos encontrados nos labirintos próximos. Caravanas transportam mercadorias entre Rapan e os mercados dos oásis de Begaritt."
+  from: "bazar-galban-agreement"
+  through: "rapan-caravan-arrival"
+  revealed: "v11-13"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 13 · A Bazaar trader explains Rapan’s trade in magic items, and Galban describes his trade route."

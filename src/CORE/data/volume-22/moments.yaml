@@ -1,0 +1,111 @@
+- id: "sharia-millis-debrief"
+  order: 2540
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB ch. 1 · Rudeus reports to Orsted in the office, then briefs the family at the Greyrat house after returning with Zenith, Aisha and Eris."
+- id: "wyvern-benedikte-pax-ii"
+  order: 2550
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB ch. 2 · In Wyvern, Rudeus, Eris and Zanoba visit Benedikte and Randolph in the palace and learn the name of Benedikte’s young son."
+- id: "wyvern-vio-meeting"
+  order: 2560
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB ch. 3 · Rudeus and Zanoba watch Shagall train his troops and speak with the man who introduces himself as Vio Pompadour."
+- id: "ars-ariel-diplomatic-audience"
+  order: 2570
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB ch. 4 · In Ars, Rudeus consults Luke and asks Ariel to intervene. Dohga guards her rooms, and Ghislaine, Sylvester and Chandle meet Rudeus outside."
+- id: "wyvern-pax-ii-guarantee"
+  order: 2580
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB ch. 5 · Rudeus negotiates with Prince Kirkland and Shagall. King Stelvio reveals that he was Vio and agrees to the proposal to protect Pax II."
+- id: "sharia-roxy-eris-kitchen"
+  order: 2590
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB interlude 1 · Roxy finds Eris at the stove in the Greyrat house. Sylphiette has taken the children out for a walk."
+- id: "fort-necross-atofe-audience"
+  order: 2600
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB ch. 6 · Moore brings Rudeus, Eris and Roxy into the fort and presents them to Atofe in the arena."
+- id: "fort-necross-ultimate-four"
+  order: 2610
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB ch. 7 · Eris and Roxy face Atofe’s Four in the arena. Calina and Benebene introduce themselves as the first two opponents."
+- id: "fort-necross-rudeus-captive"
+  order: 2605
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB ch. 8 · Atofe carries Rudeus to a building near the arena. Moore brings him tea and explains the challenge."
+- id: "fort-necross-arcantos-duel"
+  order: 2630
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB ch. 9 · Moore takes Rudeus to watch the arena, where Eris and Roxy deal with Arcantos and his familiars."
+- id: "fort-necross-atofe-alliance"
+  order: 2640
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB ch. 10 · Eris faces Atofe in the arena with support from Rudeus and Roxy. After the contest, Atofe recognizes their victory."
+- id: "migurd-roxy-family-visit"
+  order: 2650
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB interlude 2 · Two months after the alliance with Atofe, Roxy introduces Rudeus and Lara to her parents Rokari and Rowin at the Migurd village."
+- id: "sharia-sieghart-birth"
+  order: 2660
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB ch. 11 · Sylphiette gives birth in Sharia. Eris, Roxy, Lilia and Aisha help, and Almanfi arrives to summon Rudeus to the fortress."
+- id: "begaritt-geese-desert-recruitment"
+  order: 2665
+  date:
+    kind: "unknown"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB extra · Geese travels through Begaritt to the village of the desert warriors and approaches a young fighter who kills a Behemoth."

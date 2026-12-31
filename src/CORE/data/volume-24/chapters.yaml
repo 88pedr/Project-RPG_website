@@ -1,0 +1,96 @@
+- id: "v24-01"
+  title:
+    en-US: "A Strategy Meeting"
+    pt-BR: "Uma Reunião Estratégica"
+  moment: "sharia-biheiril-strategy"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB ch. 1 · Contents and chapter heading."
+- id: "v24-02"
+  title:
+    en-US: "A Sought-After Item"
+    pt-BR: "Um Item Procurado"
+  moment: "irel-rudeus-arrival"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB ch. 2 · Contents and chapter heading."
+- id: "v24-03"
+  title:
+    en-US: "A Sought-After Person"
+    pt-BR: "Uma Pessoa Procurada"
+  moment: "earthwyrm-ravine-superd-scout"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB ch. 3 · Contents and chapter heading."
+- id: "v24-04"
+  title:
+    en-US: "The Superd Village"
+    pt-BR: "A Vila Superd"
+  moment: "superd-village-ruijerd-reunion"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB ch. 4 · Contents and chapter heading."
+- id: "v24-05"
+  title:
+    en-US: "Abyssal King Vita"
+    pt-BR: "Rei Abissal Vita"
+  moment: "superd-village-vita-defeat"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB ch. 5 · Contents and chapter heading."
+- id: "v24-06"
+  title:
+    en-US: "The Plague"
+    pt-BR: "A Praga"
+  moment: "superd-village-cliff-arrives"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB ch. 6 · Contents and chapter heading."
+- id: "v24-07"
+  title:
+    en-US: "The Genius"
+    pt-BR: "O Gênio"
+  moment: "superd-village-sokas-treatment"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB ch. 7 · Contents and chapter heading."
+- id: "v24-interlude-1"
+  title:
+    en-US: "Somebody to Someone"
+    pt-BR: "Alguém para um Certo Alguém"
+  moment: "sharia-norn-cliff-departure"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB interlude 1 · Contents and chapter heading."
+- id: "v24-interlude-2"
+  title:
+    en-US: "Vita and Raxos"
+    pt-BR: "Vita e Raxos"
+  moment: "divine-continent-vita-recruitment"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB interlude 2 · Contents and chapter heading."
+- id: "v24-08"
+  title:
+    en-US: "The Capital"
+    pt-BR: "A Capital"
+  moment: "biheiril-king-superd-audience"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB ch. 8 · Contents and chapter heading."
+- id: "v24-09"
+  title:
+    en-US: "Four-Day Educational Superd Village Tour"
+    pt-BR: "Excursão Educacional de Quatro Dias pela Vila Superd"
+  moment: "earthwyrm-ravine-rudeus-ambush"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB ch. 9 · Contents and chapter heading."
+- id: "v24-10"
+  title:
+    en-US: "Disappearance"
+    pt-BR: "Desaparecimento"
+  moment: "sharia-biheiril-links-severed"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB ch. 10 · Contents and chapter heading."

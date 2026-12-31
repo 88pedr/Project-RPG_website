@@ -1,0 +1,120 @@
+- id: "v9-01"
+  title:
+    en-US: "Chapter 1 · The Prodigy’s Secret (Part 1)"
+    pt-BR: "Capítulo 1 · O Segredo do Prodígio – Parte 1"
+  moment: "ranoa-cliff-confidence"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB ch. 1 · Cliff takes Rudeus behind the school and asks him for help after Rudeus intervenes on his behalf"
+- id: "v9-02"
+  title:
+    en-US: "Chapter 2 · The Prodigy’s Secret (Part 2)"
+    pt-BR: "Capítulo 2 · O Segredo do Prodígio – Parte 2"
+  moment: "ranoa-cliff-elinalise"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB ch. 2 · Rudeus finds Cliff and Elinalise together in the special students’ classroom after introducing them"
+- id: "v9-sylphiette-3"
+  title:
+    en-US: "Interlude · Sylphiette (Part 3)"
+    pt-BR: "História Paralela · Sylphiette - Parte 3"
+  moment: "ranoa-sylphiette-sees-couple"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB interlude «Sylphiette (Part 3)» · Sylphiette and Ariel see the new couple while walking down a school corridor"
+- id: "v9-03"
+  title:
+    en-US: "Chapter 3 · The Impervious Fiancé (Part 1)"
+    pt-BR: "Capítulo 3 · O Noivo Insensível - Parte 1"
+  moment: "ranoa-bridal-challenges"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB ch. 3 · The challengers converge at the university library and Badigadi introduces himself to Rudeus"
+- id: "v9-04"
+  title:
+    en-US: "Chapter 4 · The Impervious Fiancé (Part 2)"
+    pt-BR: "Capítulo 4 · O Noivo Insensível - Parte 2"
+  moment: "ranoa-badigadi-duel"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB ch. 4 · Badigadi faces Rudeus in the university’s advanced magic training grounds"
+- id: "v9-05"
+  title:
+    en-US: "Chapter 5 · The White Mask (Part 1)"
+    pt-BR: "Capítulo 5 · A Máscara Branca - Parte 1"
+  moment: "ranoa-nanahoshi-unmasked"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB ch. 5 · The masked researcher identifies herself to Rudeus in the university infirmary"
+- id: "v9-06"
+  title:
+    en-US: "Chapter 6 · The White Mask (Part 2)"
+    pt-BR: "Capítulo 6 · A Máscara Branca - Parte 2"
+  moment: "ranoa-nanahoshi-partnership"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB ch. 6 · Rudeus and Nanahoshi outline a research partnership during their conversation in the infirmary"
+- id: "v9-sylphiette-4"
+  title:
+    en-US: "Interlude · Sylphiette (Part 4)"
+    pt-BR: "História Paralela · Sylphiette - Parte 4"
+  moment: "ranoa-sylphiette-worries"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB interlude «Sylphiette (Part 4)» · Sylphiette reflects on how Rudeus’s experiments with Nanahoshi have changed his routine at the university"
+- id: "v9-07"
+  title:
+    en-US: "Chapter 7 · A Day at the University of Magic"
+    pt-BR: "Capítulo 7 · Um dia na Universidade de Magia"
+  moment: "ranoa-magic-research-routine"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB ch. 7 · Rudeus recounts a day of training, study, summoning experiments and lessons for Juliette"
+- id: "v9-08"
+  title:
+    en-US: "Chapter 8 · Clueless, but Perceptive"
+    pt-BR: "Capítulo 8 · Sem Noção, Mas Perceptivo"
+  moment: "sharia-soldat-reunion"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB ch. 8 · Rudeus, Cliff and Elinalise meet Soldat and his party at a tavern in Sharia"
+- id: "v9-09"
+  title:
+    en-US: "Chapter 9 · Rain in the Forest (Part 1)"
+    pt-BR: "Capítulo 9 · Chuva na Floresta – Parte 1"
+  moment: "hail-forest-rain"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB ch. 9 · The two travelers reach the Hail Forest and look for shelter as the rain begins"
+- id: "v9-10"
+  title:
+    en-US: "Chapter 10 · Rain in the Forest (Part 2)"
+    pt-BR: "Capítulo 10 · Chuva na Floresta – Parte 2"
+  moment: "hail-forest-reunion"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB ch. 10 · Rudeus and his companion take shelter in a cave in the Hail Forest"
+- id: "v9-11"
+  title:
+    en-US: "Chapter 11 · The Final Push"
+    pt-BR: "Capítulo 11 · O Empurrão Final"
+  moment: "ranoa-return-from-hail-forest"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB ch. 11 · Sylphiette talks with Ariel and Luke at the university and visits Rudeus’s dormitory that evening"
+- id: "v9-sylphiette-0"
+  title:
+    en-US: "Interlude · Sylphiette (Part 0)"
+    pt-BR: "História Paralela · Sylphiette - Parte 0"
+  moment: "ranoa-entrance-exam"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB interlude «Sylphiette (Part 0)» · Sylphiette retells the entrance exam from her point of view before returning to the morning after the events of chapter 11"
+- id: "v9-extra"
+  title:
+    en-US: "Extra Chapter · The Mad Dog Rages"
+    pt-BR: "Capítulo Extra · A Ira do Cão Louco"
+  moment: "sword-sanctuary-eris-audience"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-9/"
+    locator: "Vol. 9, EPUB extra chapter «The Mad Dog Rages» · In a flashback, Ghislaine brings Eris to the Sword Sanctuary, where she faces Gino and Nina before the Sword God"

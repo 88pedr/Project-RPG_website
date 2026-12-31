@@ -1,0 +1,120 @@
+- id: "v17-01"
+  title:
+    en-US: "Chapter 1 · The Road to Asura"
+    pt-BR: "Capítulo 1 · A Estrada para Asura"
+  moment: "asura-upper-jaw-approach"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 1 · Ariel’s party leaves the teleportation ruins and camps northwest of the Red Wyrm’s Upper Jaw. Orsted follows and meets Rudeus nearby."
+- id: "v17-02"
+  title:
+    en-US: "Chapter 2 · The Red Wyrm’s Upper Jaw"
+    pt-BR: "Capítulo 2 · A Mandíbula Superior da Wyrm Vermelha"
+  moment: "asura-whiskers-ambush"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 2 · Ariel’s party enters the Red Wyrm’s Whiskers beyond the mountain pass and encounters Wi Taa and Auber."
+- id: "v17-03"
+  title:
+    en-US: "Chapter 3 · Suspicions and Theories"
+    pt-BR: "Capítulo 3 · Suspeitas e Teorias"
+  moment: "asura-whiskers-camp"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 3 · The party sets up camp deeper in the forest and discusses the crest found on the attackers’ armor."
+- id: "v17-04"
+  title:
+    en-US: "Chapter 4 · Ariel’s Choice"
+    pt-BR: "Capítulo 4 · A Escolha de Ariel"
+  moment: "asura-whiskers-ariel-choice"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 4 · Ariel leaves camp with Rudeus and speaks with Orsted in the forest."
+- id: "v17-05"
+  title:
+    en-US: "Chapter 5 · Tristina"
+    pt-BR: "Capítulo 5 · Tristina"
+  moment: "asura-whiskers-triss-meeting"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 5 · A bandit guide takes the party to a cabin in the forest, where Ariel meets Triss and hears her story."
+- id: "v17-06"
+  title:
+    en-US: "Chapter 6 · On the Road"
+    pt-BR: "Capítulo 6 · Na Estrada"
+  moment: "rikket-party-stop"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 6 · The travelers pass through Rikket, a trading town near the southern edge of Donati, on their way to Ars."
+- id: "v17-07"
+  title:
+    en-US: "Chapter 7 · Ars, the Royal Capital"
+    pt-BR: "Capítulo 7 · Ars, a Capital Real"
+  moment: "ars-ariel-arrival"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 7 · Ariel’s party enters Ars under escort and meets Isolde before reaching Ariel’s residence."
+- id: "v17-08"
+  title:
+    en-US: "Chapter 8 · Duel at Dusk"
+    pt-BR: "Capítulo 8 · Duelo no Crepúsculo"
+  moment: "ars-dusk-duel"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 8 · After visiting the Silver Palace, members of Ariel’s escort encounter Auber and two North Kings in a street in Ars."
+- id: "v17-09"
+  title:
+    en-US: "Chapter 9 · Ariel’s Battlefield"
+    pt-BR: "Capítulo 9 · Campo de Batalha da Ariel"
+  moment: "ars-palace-tristina-testimony"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 9 · Tristina speaks before the assembled nobles in the Silver Palace, where Perugius arrives to support Ariel."
+- id: "v17-10"
+  title:
+    en-US: "Chapter 10 · Rudeus’s Battlefield"
+    pt-BR: "Capítulo 10 · Campo de Batalha de Rudeus"
+  moment: "ars-palace-reida-confrontation"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 10 · Orsted confronts Reida in the Silver Palace, and Rudeus, Eris and Ghislaine pursue Darius and Auber through the palace."
+- id: "v17-11"
+  title:
+    en-US: "Chapter 11 · The Madness of Luke"
+    pt-BR: "Capítulo 11 · A Loucura de Luke"
+  moment: "ars-palace-luke-confrontation"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 11 · The remaining nobles gather in the reception hall, where Ariel speaks to Pilemon and Luke confronts the group."
+- id: "v17-12"
+  title:
+    en-US: "Chapter 12 · Ten Days in the Capital and the Truth About Orsted"
+    pt-BR: "Capítulo 12 · Dez Dias na Capital e a Verdade Sobre Orsted"
+  moment: "ars-cemetery-orsted-meeting"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 12 · Rudeus meets Orsted in a cemetery at the edge of Ars’s noble district."
+- id: "v17-13"
+  title:
+    en-US: "Chapter 13 · Farewells and Changes"
+    pt-BR: "Capítulo 13 · Despedidas e Mudanças"
+  moment: "ars-mansion-farewell"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 13 · Ghislaine visits the mansion in Ars to train with Eris and Rudeus before the travelers’ farewell."
+- id: "v17-14"
+  title:
+    en-US: "Chapter 14 · Home Again"
+    pt-BR: "Capítulo 14 · Em Casa Novamente"
+  moment: "sharia-return-from-asura"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 14 · Rudeus, Sylphiette and Eris return to the Greyrat house in Sharia after the trip to Asura."
+- id: "v17-extra"
+  title:
+    en-US: "Extra Chapter · ???"
+    pt-BR: "Capítulo Extra · ???"
+  moment: "unnamed-tavern-conversation"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB extra chapter «???» · A bartender watches an unnamed customer speak to someone the bartender cannot see."

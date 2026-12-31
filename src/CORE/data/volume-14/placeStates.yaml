@@ -1,0 +1,79 @@
+- place: "fort-scott"
+  description:
+    en-US: "Almanfi meets the visitors at the ruins and gives them rods for the trip to Perugius’s floating fortress."
+    pt-BR: "Almanfi encontra os visitantes nas ruínas e lhes entrega bastões para a viagem até a fortaleza flutuante de Perugius."
+  from: "fort-scott-departure"
+  through: "chaos-breaker-nanahoshi-recovery"
+  revealed: "v14-01"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-14/"
+    locator: "Vol. 14, EPUB ch. 1 · Ariel identifies the ruins; Almanfi distributes the teleportation rods before the group leaves."
+- place: "chaos-breaker"
+  description:
+    en-US: "Perugius receives visitors in the throne room of his floating fortress. This schematic marker represents the fortress during the visit. Its ground coordinates are unknown."
+    pt-BR: "Perugius recebe visitantes na sala do trono da fortaleza flutuante. Este marcador esquemático representa a fortaleza durante a visita. Sua posição em relação ao solo é desconhecida."
+  from: "chaos-breaker-perugius-audience"
+  through: "chaos-breaker-summoning-lesson"
+  revealed: "v14-02"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-14/"
+    locator: "Vol. 14, EPUB ch. 2 · The company enters the throne room after teleporting aboard in chapter 1."
+- place: "chaos-breaker"
+  description:
+    en-US: "The fortress has an infirmary and a library where Perugius’s familiars research Nanahoshi’s illness. The fortress is shown schematically because its ground coordinates are unknown."
+    pt-BR: "A fortaleza tem uma enfermaria e uma biblioteca onde os familiares de Perugius pesquisam a doença de Nanahoshi. A posição da fortaleza em relação ao solo é desconhecida, por isso o marcador é esquemático."
+  from: "chaos-breaker-nanahoshi-diagnosis"
+  through: "rikarisu-ruins-perugius-arrival"
+  revealed: "v14-04"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-14/"
+    locator: "Vol. 14, EPUB ch. 4 · Almanfi carries Nanahoshi to the infirmary, and Karowante looks for information in the fortress’s records."
+- place: "chaos-breaker"
+  description:
+    en-US: "Nanahoshi recovers in the infirmary while Perugius speaks with Ariel and her companions in the garden. The fortress is shown schematically because its ground coordinates are unknown."
+    pt-BR: "Nanahoshi se recupera na enfermaria enquanto Perugius conversa com Ariel e seus companheiros no jardim. A posição da fortaleza em relação ao solo é desconhecida, por isso o marcador é esquemático."
+  from: "chaos-breaker-nanahoshi-recovery"
+  through: "sharia-study-warning"
+  revealed: "v14-09"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-14/"
+    locator: "Vol. 14, EPUB ch. 9 · The chapter moves from Nanahoshi’s recovery in the infirmary to the meeting in the garden."
+- place: "rikarisu"
+  description:
+    en-US: "Rikarisu lies inside a broad crater. The old castle rises near the city’s center, and the party approaches from the surrounding slopes."
+    pt-BR: "Rikarisu fica dentro de uma ampla cratera. O antigo castelo se ergue perto do centro da cidade, e o grupo se aproxima pelas encostas ao redor."
+  from: "rikarisu-ruins-arrival"
+  through: "chaos-breaker-nanahoshi-recovery"
+  revealed: "v14-05"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-14/"
+    locator: "Vol. 14, EPUB ch. 5 · The group looks down into the crater after climbing out of the ruins."
+- place: "old-kishirika-castle"
+  description:
+    en-US: "Atofe currently occupies the castle. Her guards tell the visitors that Sokas grass grows in the cellar."
+    pt-BR: "Atofe ocupa o castelo. Seus guardas dizem aos visitantes que a grama Sokas cresce no porão."
+  from: "rikarisu-search-for-kishirika"
+  through: "rikarisu-ruins-perugius-arrival"
+  revealed: "v14-06"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-14/"
+    locator: "Vol. 14, EPUB ch. 6 · Kishirika explains where to find the grass, and Atofe’s captain offers to take the party to the castle."
+- place: "sharia-greyrat-house"
+  description:
+    en-US: "Rudeus and Sylphiette come home to Sharia. Later that night, a stranger appears in Rudeus’s study."
+    pt-BR: "Rudeus e Sylphiette voltam para casa em Sharia. Naquela noite, um estranho aparece no escritório de Rudeus."
+  from: "sharia-study-stranger"
+  through: "sharia-study-warning"
+  revealed: "v14-10"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-14/"
+    locator: "Vol. 14, EPUB ch. 10 · The family talks after the return, and Rudeus later encounters the stranger in his study."
+- place: "holy-land-of-swords"
+  description:
+    en-US: "Gal Farion holds the trial in the Ephemeral Hall, where he names Eris a Sword King."
+    pt-BR: "Gal Farion conduz a prova no Salão Efêmero, onde concede a Eris o título de Rei da Espada."
+  from: "sword-sanctuary-eris-sword-king"
+  revealed: "v14-extra"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-14/"
+    locator: "Vol. 14, EPUB extra chapter «The Birth of a New Sword King» · Gal Farion calls Eris, Nina and Gino to the Ephemeral Hall for the trial."

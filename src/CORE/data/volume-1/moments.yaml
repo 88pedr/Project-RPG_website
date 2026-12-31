@@ -1,0 +1,102 @@
+- id: "rudeus-born"
+  order: 10
+  date:
+    kind: year
+    year: 407
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Timeline
+    locator: K407 · Rudeus is born
+- id: "lilia-nursery"
+  order: 20
+  date:
+    kind: range
+    from:
+      year: 407
+    to:
+      year: 409
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Chapter 2 · Lilia looks after Rudeus before his magic practice begins
+- id: "first-spell"
+  order: 30
+  date:
+    kind: year
+    year: 409
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Timeline
+    locator: K409 · Rudeus starts using magic from a textbook
+- id: "roxy-lesson"
+  order: 40
+  date:
+    kind: year
+    year: 410
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Timeline
+    locator: K410 · Roxy becomes Rudeus’s tutor
+- id: "fifth-birthday"
+  order: 50
+  date:
+    kind: year
+    year: 412
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Chapter 5 · Rudeus turns five, given his K407 birth year
+- id: "roxy-farewell"
+  order: 60
+  date:
+    kind: year
+    year: 412
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Timeline
+    locator: K412 · Rudeus passes Roxy’s examination and Roxy leaves Buena
+- id: "sylphiette-meeting"
+  order: 70
+  date:
+    kind: year
+    year: 412
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Timeline
+    locator: K412 · Rudeus meets Sylphiette
+- id: "sylphiette-rain"
+  order: 80
+  date:
+    kind: year
+    year: 413
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Timeline
+    locator: K413 · Rudeus learns Sylphiette is a girl
+- id: "sisters-born"
+  order: 90
+  date:
+    kind: year
+    year: 413
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Timeline
+    locator: K413 · Norn and Aisha are born
+- id: "zenith-family"
+  order: 91
+  date:
+    kind: range
+    from:
+      year: 413
+    to:
+      year: 414
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Extra chapter · Zenith watches Rudeus with his sisters after the K413 births
+- id: "roxy-letter"
+  order: 92
+  date:
+    kind: year
+    year: 414
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Chapter 10 · Seven-year-old Rudeus receives a letter from his former teacher
+- id: "leave-buena"
+  order: 94
+  date:
+    kind: year
+    year: 414
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Timeline
+    locator: K414 · Rudeus is sent away to the Boreas household

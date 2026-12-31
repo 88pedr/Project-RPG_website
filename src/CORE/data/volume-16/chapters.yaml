@@ -1,0 +1,80 @@
+- id: "v16-01"
+  title:
+    en-US: "Chapter 1 · The First Mission"
+    pt-BR: "Capítulo 1 · A Primeira Missão"
+  moment: "sharia-cabin-first-mission"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-16/"
+    locator: "Vol. 16, EPUB ch. 1 · Rudeus returns to the workshop cabin, finds Zanoba outside and discusses his first assignment with Orsted."
+- id: "v16-02"
+  title:
+    en-US: "Chapter 2 · Guardian Beast"
+    pt-BR: "Capítulo 2 · Besta Guardiã"
+  moment: "sharia-leo-summoning"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-16/"
+    locator: "Vol. 16, EPUB ch. 2 · Rudeus summons the Greyrats’ guardian in the garden, and the family sees him name the beast Leo."
+- id: "v16-03"
+  title:
+    en-US: "Chapter 3 · Opening Move"
+    pt-BR: "Capítulo 3 · Movimento Inicial"
+  moment: "sharia-luke-asks-for-help"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-16/"
+    locator: "Vol. 16, EPUB ch. 3 · Luke visits the Greyrat house and asks Rudeus to help Ariel."
+- id: "v16-04"
+  title:
+    en-US: "Chapter 4 · Mind Made Up"
+    pt-BR: "Capítulo 4 · Opinião Formada"
+  moment: "sharia-cabin-luke-report"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-16/"
+    locator: "Vol. 16, EPUB ch. 4 · Rudeus meets Orsted outside the workshop cabin to report Luke’s visit and discuss their next steps."
+- id: "v16-05"
+  title:
+    en-US: "Chapter 5 · Working Together"
+    pt-BR: "Capítulo 5 · Trabalhando em Equipe"
+  moment: "chaos-breaker-ariel-tea"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-16/"
+    locator: "Vol. 16, EPUB ch. 5 · Rudeus joins Ariel and her companions in the garden of Chaos Breaker to work out how to gain Perugius’s support."
+- id: "v16-06"
+  title:
+    en-US: "Chapter 6 · Orsted’s Suggestion"
+    pt-BR: "Capítulo 6 · Sugestão de Orsted"
+  moment: "sharia-library-circle-departure"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-16/"
+    locator: "Vol. 16, EPUB ch. 6 · The party meets at a second cabin on the outskirts of Sharia to use the circle to the Library Labyrinth."
+- id: "v16-07"
+  title:
+    en-US: "Chapter 7 · Library Labyrinth"
+    pt-BR: "Capítulo 7 · A Biblioteca Labirinto"
+  moment: "hyleth-library-labyrinth-visit"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-16/"
+    locator: "Vol. 16, EPUB ch. 7 · Ariel’s party enters the Library Labyrinth in Hyleth’s Wraith Forest and meets its keeper, Beethove Tovetha."
+- id: "v16-08"
+  title:
+    en-US: "Chapter 8 · The Armored Dragon King and the Second Princess"
+    pt-BR: "Capítulo 8 · O Rei Dragão Blindado e a Segunda Princesa"
+  moment: "chaos-breaker-ariel-audience"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-16/"
+    locator: "Vol. 16, EPUB ch. 8 · Ariel answers Perugius’s question during an audience aboard Chaos Breaker after returning from the labyrinth."
+- id: "v16-09"
+  title:
+    en-US: "Chapter 9 · Before Traveling to Asura Kingdom"
+    pt-BR: "Capítulo 9 · Antes de Viajar para o Reino Asura"
+  moment: "sharia-asura-party-departure"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-16/"
+    locator: "Vol. 16, EPUB ch. 9 · Ariel’s eight-person party gathers to leave Sharia for the Asura Kingdom."
+- id: "v16-extra"
+  title:
+    en-US: "Extra Chapter · The Black Wolf Sword King"
+    pt-BR: "Capítulo Extra · A Rei da Espada Lobo Negro"
+  moment: "sharia-ghislaine-elinalise-reunion"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-16/"
+    locator: "Vol. 16, EPUB extra chapter «The Black Wolf Sword King» · Ghislaine and Elinalise reunite at a pub in Sharia and talk about the upcoming expedition."

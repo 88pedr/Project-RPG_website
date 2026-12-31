@@ -1,0 +1,48 @@
+- place: "red-dragon-upper-jaw"
+  description:
+    en-US: "A narrow pass connects the Northern Territories with Asura. At its southern end, the road descends into the Red Wyrm’s Whiskers toward a frontier fortress."
+    pt-BR: "Um passo estreito liga os Territórios do Norte a Asura. Ao sul, a estrada desce até a floresta dos Bigodes do Dragão Vermelho e segue rumo a uma fortaleza de fronteira."
+  from: "asura-upper-jaw-approach"
+  through: "asura-whiskers-triss-meeting"
+  revealed: "v17-01"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 1 · Rudeus explains the route through the pass, the forest and the frontier fortress."
+- place: "rikket"
+  description:
+    en-US: "A trading stop near the southern edge of Donati. Merchants pass through on their way to the King’s Region."
+    pt-BR: "Um entreposto comercial perto do limite sul de Donati. Mercadores passam por ali a caminho da Região Real."
+  from: "rikket-party-stop"
+  revealed: "v17-06"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 6 · Rudeus describes the town’s role in trade with the neighboring King’s Region."
+- place: "ars"
+  description:
+    en-US: "Canals cross Asura’s capital. The Silver Palace rises near the center, and the royal knights escort Ariel’s party through streets lined with spectators."
+    pt-BR: "Canais cruzam a capital de Asura. O Palácio de Prata se ergue perto do centro, e os cavaleiros reais escoltam o grupo de Ariel por ruas cheias de espectadores."
+  from: "ars-ariel-arrival"
+  through: "sharia-return-from-asura"
+  revealed: "v17-07"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 7 · Rudeus describes the canals, the palace and the reception along the route."
+- place: "ars-silver-palace"
+  description:
+    en-US: "Ariel holds a banquet in a large reception hall of the Silver Palace, bringing the rival factions of Asura’s nobility together."
+    pt-BR: "Ariel realiza um banquete em um grande salão do Palácio de Prata, reunindo as facções rivais da nobreza de Asura."
+  from: "ars-palace-tristina-testimony"
+  through: "ars-palace-luke-confrontation"
+  revealed: "v17-09"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 9 · The guests gather for the reception where Ariel presents Tristina to the court."
+- place: "sharia-greyrat-house"
+  description:
+    en-US: "Aisha and Lilia welcome the travelers home. Leo still guards the house, and Lucy plays with Zenith upstairs."
+    pt-BR: "Aisha e Lilia recebem os viajantes. Léo continua protegendo a casa, e Lucy brinca com Zenith no andar de cima."
+  from: "sharia-return-from-asura"
+  revealed: "v17-14"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 14 · The group returns from Asura and finds the household together."

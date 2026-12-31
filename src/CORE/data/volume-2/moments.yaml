@@ -1,0 +1,97 @@
+- id: "roa-arrival"
+  order: 100
+  date:
+    kind: year
+    year: 414
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Timeline
+    locator: K414 · Rudeus moves to the Boreas household
+- id: "roa-rescue"
+  order: 104
+  date:
+    kind: year
+    year: 414
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 2 · Ghislaine rescues Rudeus and Eris after they return to Roa
+- id: "roa-greeting"
+  order: 105
+  date:
+    kind: year
+    year: 414
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Side story · Eris asks Rudeus to teach her magic after the rescue
+- id: "roa-lessons"
+  order: 110
+  date:
+    kind: range
+    from:
+      year: 414
+    to:
+      year: 415
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 3 · A month into his tutoring job in Roa
+- id: "roa-market"
+  order: 120
+  date:
+    kind: range
+    from:
+      year: 414
+    to:
+      year: 415
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 4 · Rudeus and Eris go to the market around six months after he arrives
+- id: "eris-birthday"
+  order: 130
+  date:
+    kind: year
+    year: 415
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 5 · Eris turns ten, given her K405 birth year
+- id: "demon-language"
+  order: 140
+  date:
+    kind: year
+    year: 416
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 6 · Rudeus receives Roxy’s dictionary after turning nine, given his K407 birth year
+- id: "rudeus-birthday"
+  order: 150
+  date:
+    kind: year
+    year: 417
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Timeline
+    locator: K417 · Rudeus’s tenth birthday
+- id: "fittoa-displacement"
+  order: 155
+  date:
+    kind: year
+    year: 417
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Timeline
+    locator: K417 · The teleportation incident occurs the day after Rudeus’s birthday
+- id: "calamity-landings"
+  order: 160
+  date:
+    kind: year
+    year: 417
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Timeline
+    locator: K417 · The displaced people arrive at their destinations
+- id: "roxy-returns"
+  order: 280
+  date:
+    kind: range
+    from:
+      year: 417
+    to:
+      year: 418
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Epilogue · Six months after the K417 event, whose month is unspecified

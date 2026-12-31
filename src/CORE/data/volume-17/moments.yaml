@@ -1,0 +1,122 @@
+- id: "asura-upper-jaw-approach"
+  order: 1920
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 1 · The party travels from Sharia via Chaos Breaker after the departure in volume 16."
+- id: "asura-whiskers-ambush"
+  order: 1930
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 2 · Ariel’s party camps at the forest entrance before the attack on the following day."
+- id: "asura-whiskers-camp"
+  order: 1940
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 3 · They set up camp about an hour after the attack."
+- id: "asura-whiskers-ariel-choice"
+  order: 1950
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 4 · The conversation takes place by moonlight on the same night as the camp discussion."
+- id: "asura-whiskers-triss-meeting"
+  order: 1960
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 5 · The party enters the bandits’ territory on the day after Ariel meets Orsted."
+- id: "rikket-party-stop"
+  order: 1970
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 6 · The party reaches Rikket after about ten days on the road."
+- id: "ars-ariel-arrival"
+  order: 1980
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 7 · The group reaches Ars after continuing south on secondary roads from Donati."
+- id: "ars-dusk-duel"
+  order: 1990
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 8 · The street confrontation occurs after the palace visit on the day following their arrival."
+- id: "ars-palace-tristina-testimony"
+  order: 2000
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 17, EPUB ch. 9 · The banquet takes about ten days to organize. The reference chronology places Ariel’s campaign in K425."
+- id: "ars-palace-reida-confrontation"
+  order: 2010
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 10 · The confrontation continues Reida’s interruption of the banquet from the end of chapter 9."
+- id: "ars-palace-luke-confrontation"
+  order: 2020
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 11 · The scene begins just before Rudeus returns to the reception hall after the pursuit."
+- id: "ars-cemetery-orsted-meeting"
+  order: 2030
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 12 · The chapter recounts the ten days following the banquet. Rudeus describes this meeting as taking place on the first day."
+- id: "ars-mansion-farewell"
+  order: 2040
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB ch. 13 · The farewell follows the capital stay described in chapter 12 and takes place on the morning of departure."
+- id: "sharia-return-from-asura"
+  order: 2050
+  date:
+    kind: "range"
+    from:
+      year: 425
+    to:
+      year: 426
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 17, EPUB ch. 14 · Rudeus says the household has been away for about two months. Roxy is still expecting her child, whose birth the reference chronology places in K426."
+- id: "unnamed-tavern-conversation"
+  order: 2060
+  date:
+    kind: "unknown"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-17/"
+    locator: "Vol. 17, EPUB extra chapter «???» · The extra gives no date or identifiable location. Its order follows the volume’s closing sequence."

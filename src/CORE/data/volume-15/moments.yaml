@@ -1,0 +1,112 @@
+- id: "sharia-diary-first-reading"
+  order: 1690
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 15, EPUB ch. 1 · The first reading begins the next morning after the events of volume 14, chapter 11, which the reference chronology places in K425."
+- id: "sharia-diary-second-reading"
+  order: 1700
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 2 · Rudeus opens the diary again on the morning after his first reading."
+- id: "sharia-family-discusses-letter"
+  order: 1710
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 3 · The family conversation follows the two readings of the diary, before Rudeus sends the letter."
+- id: "chaos-breaker-nanahoshi-hypothesis"
+  order: 1720
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 4 · Rudeus visits Nanahoshi the day after his conversation with the Man-God, during her recovery from volume 14."
+- id: "sword-sanctuary-letter-for-eris"
+  order: 1730
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 5 · The letter arrives after its dispatch in chapter 4 and before Eris and Ghislaine travel to Sharia."
+- id: "sharia-cabin-armor-project"
+  order: 1740
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 6 · At the start of the chapter, a month has elapsed since Rudeus’s discussion with the Man-God. The workshop scene is set during the project before its completion."
+- id: "sharia-armor-field-test"
+  order: 1750
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 7 · By the field test, the project has taken about three months. The test precedes Rudeus’s departure by several days."
+- id: "sharia-northeast-village-orsted"
+  order: 1760
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 15, EPUB ch. 8 · The confrontation follows the departure at the end of chapter 7. The reference chronology places it in K425."
+- id: "sharia-northeast-village-reunion"
+  order: 1770
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 9 · The meeting in the forest continues the events at the end of chapter 8. The chapter opens with an earlier arrival in Sharia."
+- id: "sharia-eris-helps-norn"
+  order: 1785
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB extra chapter «A Wild Blade Finds Its Sheath» · The extra is set a few days after the confrontation with Orsted. Eris’s closing resolve places it before the proposal in chapter 11, and its timing relative to the lesson in chapter 10 is approximate."
+- id: "sharia-eris-trains-norn"
+  order: 1790
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 10 · The lesson takes place after Eris moves into the house, before her conversation with Rudeus leads to the meeting outside the walls."
+- id: "sharia-eris-proposal"
+  order: 1800
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 15, EPUB ch. 11 · The meeting follows Eris’s challenge at the end of chapter 10. The reference chronology places the marriage in K425."
+- id: "sharia-cabin-orsted-summons"
+  order: 1810
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 12 · Aisha hands Rudeus the letter at the end of chapter 11, after his engagement to Eris."
+- id: "sharia-cabin-orsted-explanations"
+  order: 1820
+  date:
+    kind: "year"
+    year: 425
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-15/"
+    locator: "Vol. 15, EPUB ch. 13 · The briefing continues the visit from chapter 12. Orsted stays at the cabin, and Rudeus plans to return the next day."

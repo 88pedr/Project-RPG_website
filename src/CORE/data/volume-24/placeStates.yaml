@@ -1,0 +1,57 @@
+- place: "irel"
+  description:
+    en-US: "The Second City has human and ogre residents. One local tavern serves food seasoned with soy sauce."
+    pt-BR: "A Segunda Cidade tem moradores humanos e ogros. Uma taverna local serve pratos temperados com molho de soja."
+  from: "irel-rudeus-arrival"
+  revealed: "v24-02"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB ch. 2 · Rudeus discovers the seasoning in a tavern run by an ogre."
+- place: "superd-village"
+  description:
+    en-US: "The hidden settlement houses survivors of the Superd tribe and admits the visitors."
+    pt-BR: "O povoado oculto abriga sobreviventes da tribo Superd e recebe os visitantes."
+  from: "superd-village-ruijerd-reunion"
+  through: "superd-village-vita-defeat"
+  revealed: "v24-04"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB ch. 4 · The village chief allows the party to speak with Ruijerd."
+- place: "superd-village"
+  description:
+    en-US: "The spreading illness overwhelms the settlement. A relief effort brings healers to the village."
+    pt-BR: "O avanço da doença sobrecarrega o povoado. Uma operação de socorro leva curandeiros à vila."
+  from: "superd-village-cliff-arrives"
+  revealed: "v24-06"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB ch. 6 · Rudeus summons help as Dohga gathers the sick."
+- place: "superd-village"
+  description:
+    en-US: "Cliff’s treatment allows the Superd to begin recovering."
+    pt-BR: "O tratamento de Cliff permite que os Superd comecem a se recuperar."
+  from: "superd-village-sokas-treatment"
+  through: "sharia-biheiril-links-severed"
+  revealed: "v24-07"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB ch. 7 · The symptoms abate after Cliff administers the Sokas infusion."
+- place: "earthwyrm-ravine"
+  description:
+    en-US: "The bridge used on the return journey collapses during the ambush."
+    pt-BR: "A ponte usada no trajeto de volta desaba durante a emboscada."
+  from: "earthwyrm-ravine-rudeus-ambush"
+  through: "sharia-biheiril-links-severed"
+  revealed: "v24-09"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB ch. 9 · Rudeus falls into the ravine when the bridge gives way."
+- place: "sharia-workshop-cabin"
+  description:
+    en-US: "An ogre destroys the company office and the links to the expedition stop working."
+    pt-BR: "Um ogro destrói o escritório da companhia e os contatos com a expedição param de funcionar."
+  from: "sharia-biheiril-links-severed"
+  revealed: "v24-10"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB ch. 10 · Faria witnesses the attack, and the teams find their circles and communication stones inactive."

@@ -43,3 +43,8 @@ decisão mudar, registre a revisão em uma entrada nova.
 ## 30/12/2026 · Atlas BE-01
 
 Pydantic gera os sete schemas em `src/ATLAS/contracts`. A rota de geometria é independente do frontend. Testes em `src/CORE/python/tests/test_atlas.py`.
+
+
+## 30/12/2026 · BE-02/03
+
+3.312 registros de origem incluem 55 localidades. Chromium confirmou a busca Shária no FE-04 com FastAPI real. Sete testes Atlas passaram.

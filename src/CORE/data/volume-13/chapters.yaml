@@ -1,0 +1,104 @@
+- id: "v13-01"
+  title:
+    en-US: "Chapter 1 · Roxy’s New Job"
+    pt-BR: "Capítulo 1 · O Novo Trabalho de Roxy"
+  moment: "ranoa-roxy-teaching-interview"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
+    locator: "Vol. 13, EPUB ch. 1 · In the flashback, Rudeus accompanies Roxy to the university to ask Jenius about teaching."
+- id: "v13-02"
+  title:
+    en-US: "Chapter 2 · Year Three"
+    pt-BR: "Capítulo 2 · Terceiro Ano"
+  moment: "ranoa-roxy-special-class"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
+    locator: "Vol. 13, EPUB ch. 2 · Rudeus starts his third year and Samson introduces Roxy to the special class."
+- id: "v13-03"
+  title:
+    en-US: "Chapter 3 · Training with Norn"
+    pt-BR: "Capítulo 3 · Treinamento com a Norn"
+  moment: "ranoa-norn-sword-training"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
+    locator: "Vol. 13, EPUB ch. 3 · Rudeus meets Norn at one of the outdoor training grounds to begin her formal lessons."
+- id: "v13-04"
+  title:
+    en-US: "Chapter 4 · Can I Keep Him?"
+    pt-BR: "Capítulo 4 · Posso Ficar com Ele?"
+  moment: "sharia-aisha-adopts-treant"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
+    locator: "Vol. 13, EPUB ch. 4 · Aisha shows Rudeus the young treant she has been raising at the Greyrat house."
+- id: "v13-05"
+  title:
+    en-US: "Chapter 5 · Paternal Dignity"
+    pt-BR: "Capítulo 5 · Dignidade Paternal"
+  moment: "sharia-lucy-with-suzanne"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
+    locator: "Vol. 13, EPUB ch. 5 · Suzanne and Rudeus talk about caring for Lucy at the Greyrat house."
+- id: "v13-06"
+  title:
+    en-US: "Chapter 6 · A Water King Is Born"
+    pt-BR: "Capítulo 6 · Surge um Nível Rei de Água"
+  moment: "sharia-water-king-lesson"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
+    locator: "Vol. 13, EPUB ch. 6 · Roxy holds a lesson on the plains outside Sharia, where Rudeus successfully casts the King-tier spell."
+- id: "v13-07"
+  title:
+    en-US: "Chapter 7 · The Wedding Ceremony"
+    pt-BR: "Capítulo 7 · A Cerimônia de Casamento"
+  moment: "sharia-cliff-elinalise-wedding"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
+    locator: "Vol. 13, EPUB ch. 7 · Cliff and Elinalise marry at Sharia’s Millis church, with their friends in attendance."
+- id: "v13-08"
+  title:
+    en-US: "Chapter 8 · A Lucky Man"
+    pt-BR: "Capítulo 8 · Um Homem Sortudo"
+  moment: "sharia-harvest-market"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
+    locator: "Vol. 13, EPUB ch. 8 · Rudeus, Roxy and Sylphiette shop for gifts in Sharia during the harvest celebrations."
+- id: "v13-09"
+  title:
+    en-US: "Chapter 9 · The Party"
+    pt-BR: "Capítulo 9 · A Festa"
+  moment: "sharia-sisters-birthday-party"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
+    locator: "Vol. 13, EPUB ch. 9 · The family welcomes Norn and Aisha home for a belated birthday celebration."
+- id: "v13-10"
+  title:
+    en-US: "Chapter 10 · Workplace Drama"
+    pt-BR: "Capítulo 10 · Catástrofe no Local de Trabalho"
+  moment: "sharia-royal-pilgrimage-meeting"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
+    locator: "Vol. 13, EPUB ch. 10 · Ariel’s party meets the Ranoan princess and her escort at an inn, where Rudeus sees Sara again."
+- id: "v13-11"
+  title:
+    en-US: "Chapter 11 · Graduation Day"
+    pt-BR: "Capítulo 11 · O Dia da Graduação"
+  moment: "ranoa-linia-pursena-graduation"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
+    locator: "Vol. 13, EPUB ch. 11 · Linia and Pursena receive their diplomas at the university before leaving Sharia."
+- id: "v13-12"
+  title:
+    en-US: "Chapter 12 · Phase Four"
+    pt-BR: "Capítulo 12 · Quarta Fase"
+  moment: "sharia-summoning-celebration"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
+    locator: "Vol. 13, EPUB ch. 12 · The group celebrates the successful summoning of a seedless watermelon and Nanahoshi mentions Perugius."
+- id: "v13-extra"
+  title:
+    en-US: "Extra Chapter · Sharpening the Mad Dog’s Sword"
+    pt-BR: "Capítulo Extra · O Cão Louco Afia a Sua Espada"
+  moment: "sword-sanctuary-reida-visit"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
+    locator: "Vol. 13, EPUB extra chapter «Sharpening the Mad Dog’s Sword» · Reida and Isolde reach the Sword Sanctuary, where Gal Farion arranges for Isolde, Nina and Eris to train together."

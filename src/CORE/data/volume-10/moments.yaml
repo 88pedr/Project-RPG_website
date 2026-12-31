@@ -1,0 +1,123 @@
+- id: "east-port-paul-escort"
+  order: 765
+  date:
+    kind: "year"
+    year: 422
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB extra chapter «The Master Babysitter» · The opening dates the port scene about a year before Rudeus receives the letter. The chronology places the sisters’ arrival in K423."
+- id: "sword-sanctuary-auber"
+  order: 995
+  date:
+    kind: "range"
+    from:
+      year: 422
+    to:
+      year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB side story «The Sharpening of Fangs» · Eris places her training roughly three years after the encounter in the Red Dragon’s Lower Jaw. Its exact timing relative to events in Sharia is uncertain."
+- id: "ranoa-engagement"
+  order: 1000
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 10, EPUB ch. 1 · The council meeting follows the events at the end of volume 9. The chronology places the engagement and marriage in K423."
+- id: "sharia-mansion-inspection"
+  order: 1010
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 2 · The inspection takes place a few days after the realtor shows Rudeus the listing."
+- id: "sharia-mansion-automaton"
+  order: 1020
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 3 · The overnight watch follows the daytime inspection of chapter 2."
+- id: "sharia-mansion-renovation"
+  order: 1030
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 4 · Balda visits after Rudeus buys the property. The repairs take two weeks."
+- id: "sharia-wedding-preparations"
+  order: 1040
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 5 · The couple plans the reception one week after the renovation is complete."
+- id: "sharia-wedding-reception"
+  order: 1050
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 6 · The reception takes place on a holiday while snow is still on the ground."
+- id: "sharia-wedding-farewell"
+  order: 1060
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 7 · The departures and conversations follow the reception the same day."
+- id: "sharia-newlywed-routine"
+  order: 1070
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 8 · The routine follows the reception and precedes the arrival of Paul’s letter."
+- id: "sharia-paul-letter-arrives"
+  order: 1080
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 10, EPUB ch. 9 · The letter reaches Sharia about one month before Norn and Aisha do. The chronology places their arrival in K423."
+- id: "sharia-nanahoshi-guest"
+  order: 1090
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 10 · Nanahoshi’s failed experiment happens after Rudeus starts setting aside rooms for his sisters."
+- id: "ranoa-summoning-breakthrough"
+  order: 1100
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 11 · The successful test follows a week of work on the revised circle."
+- id: "sharia-sisters-arrive"
+  order: 1105
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 11 · Norn, Aisha and Ruijerd reach the house in Sharia on the evening of the successful experiment."
+- id: "sharia-ruijerd-farewell"
+  order: 1110
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 10, EPUB ch. 12 · The family has breakfast the morning after the sisters arrive. The chronology places their arrival in K423."

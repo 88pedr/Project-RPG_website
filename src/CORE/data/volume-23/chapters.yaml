@@ -1,0 +1,88 @@
+- id: "v23-01"
+  title:
+    en-US: "The Green-Haired Baby"
+    pt-BR: "O Bebê de Cabelos Verdes"
+  moment: "chaos-breaker-sieghart-audience"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-23/"
+    locator: "Vol. 23, EPUB ch. 1 · Contents and chapter heading."
+- id: "v23-02"
+  title:
+    en-US: "Path to the Divine Continent"
+    pt-BR: "Caminho para o Continente Celestial"
+  moment: "divine-continent-cliff-ascent"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-23/"
+    locator: "Vol. 23, EPUB ch. 2 · Contents and chapter heading."
+- id: "v23-03"
+  title:
+    en-US: "Aluce, City of the Divine Continent"
+    pt-BR: "Aluce, Cidade do Continente Celestial"
+  moment: "aluce-greyrat-arrival"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-23/"
+    locator: "Vol. 23, EPUB ch. 3 · Contents and chapter heading."
+- id: "v23-04"
+  title:
+    en-US: "Christening"
+    pt-BR: "Batismo"
+  moment: "mount-aluce-saladin-christening"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-23/"
+    locator: "Vol. 23, EPUB ch. 4 · Contents and chapter heading."
+- id: "v23-05"
+  title:
+    en-US: "Teleportation Device to Another World"
+    pt-BR: "Dispositivo de Teletransporte para Outro Mundo"
+  moment: "chaos-breaker-nanahoshi-test"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-23/"
+    locator: "Vol. 23, EPUB ch. 5 · Contents and chapter heading."
+- id: "v23-06"
+  title:
+    en-US: "Nanahoshi’s Fate"
+    pt-BR: "O Destino de Nanahoshi"
+  moment: "chaos-breaker-nanahoshi-stasis"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-23/"
+    locator: "Vol. 23, EPUB ch. 6 · Contents and chapter heading."
+- id: "v23-07"
+  title:
+    en-US: "The Mad Dog’s Old Stomping Grounds"
+    pt-BR: "O Antigo Reduto do Cão Louco"
+  moment: "sword-sanctuary-eris-return"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-23/"
+    locator: "Vol. 23, EPUB ch. 7 · Contents and chapter heading."
+- id: "v23-08"
+  title:
+    en-US: "A North God, an Adventurer, and More…"
+    pt-BR: "Um Deus do Norte, uma Aventureira e Muito Mais…"
+  moment: "conflict-zone-kide-sara-reunion"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-23/"
+    locator: "Vol. 23, EPUB ch. 8 · Contents and chapter heading."
+- id: "v23-09"
+  title:
+    en-US: "A North God, a Mercenary, and More…"
+    pt-BR: "Um Deus do Norte, um Mercenário e Muito Mais…"
+  moment: "conflict-zone-hammerpolka-soldat-reunion"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-23/"
+    locator: "Vol. 23, EPUB ch. 9 · Contents and chapter heading."
+- id: "v23-10"
+  title:
+    en-US: "The Second Eye"
+    pt-BR: "O Segundo Olho"
+  moment: "fort-necross-kishirika-search"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-23/"
+    locator: "Vol. 23, EPUB ch. 10 · Contents and chapter heading."
+- id: "v23-extra"
+  title:
+    en-US: "Geese and His Final Ally"
+    pt-BR: "Geese e Seu Último Aliado"
+  moment: "biegoya-geese-badigadi-meeting"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-23/"
+    locator: "Vol. 23, EPUB extra · Contents and chapter heading."

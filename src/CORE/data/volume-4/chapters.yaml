@@ -1,0 +1,96 @@
+- id: "v4-01"
+  title:
+    en-US: "Chapter 1 · Wind Port"
+    pt-BR: "Capítulo 1 · Porto Vento"
+  moment: "wind-port-arrival"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
+    locator: "Vol. 4, EPUB ch. 1 · Dead End reaches Wind Port after crossing the Demon Continent"
+- id: "v4-02"
+  title:
+    en-US: "Chapter 2 · Missed Connections, Prequel"
+    pt-BR: "Capítulo 2 · Conexões Perdidas, a Prequela"
+  moment: "wind-port-kishirika"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
+    locator: "Vol. 4, EPUB ch. 2 · Rudeus meets Kishirika in a Wind Port alley"
+- id: "v4-03"
+  title:
+    en-US: "Chapter 3 · Missed Connections, Sequel"
+    pt-BR: "Capítulo 3 · Conexões Perdidas, a Continuação"
+  moment: "wind-port-agreement"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
+    locator: "Vol. 4, EPUB ch. 3 · Dead End accepts Gallus Cleaner’s offer in Wind Port"
+- id: "v4-side"
+  title:
+    en-US: "Side Story · Missed Connections, Extra Story"
+    pt-BR: "Capítulo 3.5 · Conexões Perdidas, História Extra"
+  moment: "wind-port-training"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
+    locator: "Vol. 4, EPUB ch. 3.5 · Roxy spots Eris and Ruijerd training on the beach"
+- id: "v4-04"
+  title:
+    en-US: "Chapter 4 · The Sage on Board"
+    pt-BR: "Capítulo 4 · O Sábio a Bordo"
+  moment: "wind-zant-voyage"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
+    locator: "Vol. 4, EPUB ch. 4 · Rudeus and Eris sail to Zant Port after Ruijerd is smuggled aboard a different ship"
+- id: "v4-05"
+  title:
+    en-US: "Chapter 5 · The Demon in the Warehouse"
+    pt-BR: "Capítulo 5 · O Demônio no Armazém"
+  moment: "zant-smugglers-hideout"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
+    locator: "Vol. 4, EPUB ch. 5 · Rudeus reaches Ruijerd at the smugglers’ hideout outside Zant Port"
+- id: "v4-06"
+  title:
+    en-US: "Chapter 6 · Beastfolk Children"
+    pt-BR: "Capítulo 6 · As Crianças do Povo-Fera"
+  moment: "zant-beastfolk-rescue"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
+    locator: "Vol. 4, EPUB ch. 6 · Ruijerd leads the children out while Rudeus frees the Sacred Beast"
+- id: "v4-07"
+  title:
+    en-US: "Chapter 7 · Free Apartment"
+    pt-BR: "Capítulo 7 · Apartamento Grátis"
+  moment: "dedoldia-captivity"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
+    locator: "Vol. 4, EPUB ch. 7 · Rudeus meets Geese in the village jail"
+- id: "v4-08"
+  title:
+    en-US: "Chapter 8 · Fire Emergency"
+    pt-BR: "Capítulo 8 · Emergência Incendiária"
+  moment: "dedoldia-raid"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
+    locator: "Vol. 4, EPUB ch. 8 · The fire leads to a pursuit and a fight with Gallus near the village"
+- id: "v4-09"
+  title:
+    en-US: "Chapter 9 · Slow Life in Doldia Village"
+    pt-BR: "Capítulo 9 · Vida Tranquila no Vilarejo Doldia"
+  moment: "dedoldia-rainy-season"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
+    locator: "Vol. 4, EPUB ch. 9 · The village hosts Dead End during the rainy season"
+- id: "v4-10"
+  title:
+    en-US: "Chapter 10 · The Holy Sword Highway"
+    pt-BR: "Capítulo 10 · A Estrada da Espada Sagrada"
+  moment: "holy-sword-highway-journey"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
+    locator: "Vol. 4, EPUB ch. 10 · Dead End and Geese take the highway through the Great Forest"
+- id: "v4-extra"
+  title:
+    en-US: "Extra Chapter · Guardian Fitz"
+    pt-BR: "Capítulo Extra · Guardião Fitz"
+  moment: "ars-guardian-fitz"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
+    locator: "Vol. 4, EPUB extra chapter · Fitz guards Ariel as rival factions maneuver at the royal palace"

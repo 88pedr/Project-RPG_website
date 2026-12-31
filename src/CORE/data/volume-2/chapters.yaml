@@ -1,0 +1,88 @@
+- id: "v2-01"
+  title:
+    en-US: Chapter 1 · Tutoring in Roa
+    pt-BR: Capítulo 1 · Aulas em Roa
+  moment: "roa-arrival"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 1 · Rudeus arrives at the Boreas manor
+- id: "v2-02"
+  title:
+    en-US: Chapter 2 · The return to Roa
+    pt-BR: Capítulo 2 · O retorno a Roa
+  moment: "roa-rescue"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 2 · Ghislaine rescues Rudeus and Eris after they return to Roa
+- id: "v2-side"
+  title:
+    en-US: Side story · A Boreas custom
+    pt-BR: História paralela · Um costume dos Boreas
+  moment: "roa-greeting"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Side story · Eris asks Rudeus to teach her magic after the rescue
+- id: "v2-03"
+  title:
+    en-US: Chapter 3 · An unruly pupil
+    pt-BR: Capítulo 3 · Uma aluna indisciplinada
+  moment: "roa-lessons"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 3 · A month into his tutoring job in Roa
+- id: "v2-04"
+  title:
+    en-US: Chapter 4 · A day off in Roa
+    pt-BR: Capítulo 4 · Um dia de folga em Roa
+  moment: "roa-market"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 4 · Rudeus, Eris and Ghislaine spend their day off in Roa
+- id: "v2-05"
+  title:
+    en-US: Chapter 5 · Eris’s tenth birthday
+    pt-BR: Capítulo 5 · O décimo aniversário de Eris
+  moment: "eris-birthday"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 5 · Eris turns ten, given her K405 birth year
+- id: "v2-06"
+  title:
+    en-US: Chapter 6 · Studying languages
+    pt-BR: Capítulo 6 · Estudo de idiomas
+  moment: "demon-language"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 6 · Rudeus receives Roxy’s dictionary after turning nine, given his K407 birth year
+- id: "v2-07"
+  title:
+    en-US: Chapter 7 · Rudeus’s tenth birthday
+    pt-BR: Capítulo 7 · O décimo aniversário de Rudeus
+  moment: "rudeus-birthday"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 7 · Eris gives Rudeus his staff for his tenth birthday
+- id: "v2-08"
+  title:
+    en-US: Chapter 8 · The Fittoa calamity
+    pt-BR: Capítulo 8 · A calamidade de Fittoa
+  moment: "fittoa-displacement"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 8 · The light engulfs Fittoa
+- id: "v2-epilogue"
+  title:
+    en-US: Epilogue · Roxy returns to Fittoa
+    pt-BR: Epílogo · Roxy retorna a Fittoa
+  moment: "roxy-returns"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Epilogue · Roxy reaches the affected region six months later
+- id: "v2-extra"
+  title:
+    en-US: Extra chapter · The forest goddess
+    pt-BR: Capítulo extra · A deusa da floresta
+  moment: "calamity-landings"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Extra chapter · Ghislaine appears in Ejin Forest

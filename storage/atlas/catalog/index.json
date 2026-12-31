@@ -1,0 +1,1109 @@
+{
+  "schema_version": 1,
+  "geometry_id": "world-v1",
+  "total": null,
+  "limit": null,
+  "offset": 0,
+  "source_commit": "01528b5bb957630a11500d0f3089af559c9df64f",
+  "continents": {
+    "central": "Central",
+    "demon": "Demônio",
+    "ceu": "Céu",
+    "begaritt": "Begaritt",
+    "millis": "Millis"
+  },
+  "places": {
+    "buena": {
+      "category": "city",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Vila Buena",
+      "continent_id": "central",
+      "point": {
+        "x": 0.15933,
+        "y": 0.28922
+      },
+      "aliases": [
+        "Buena Village",
+        "buena"
+      ],
+      "lore": "Uma vila agrícola de Fittoa à beira de uma área arborizada.",
+      "volume_refs": [
+        "volume-1",
+        "volume-2",
+        "volume-5"
+      ]
+    },
+    "roa": {
+      "category": "city",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Roa",
+      "continent_id": "central",
+      "point": {
+        "x": 0.172,
+        "y": 0.26863
+      },
+      "aliases": [
+        "roa"
+      ],
+      "lore": "A sede fortificada da região de Fittoa, no Reino de Asura.",
+      "volume_refs": [
+        "volume-2",
+        "volume-26",
+        "volume-6"
+      ]
+    },
+    "migurd": {
+      "category": "city",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Vila dos Migurd",
+      "continent_id": "demon",
+      "point": {
+        "x": 0.87867,
+        "y": 0.13235
+      },
+      "aliases": [
+        "Migurd Village",
+        "migurd"
+      ],
+      "lore": "Um pequeno povoado dos Migurd na região de Biegoya, no Continente Demoníaco.",
+      "volume_refs": [
+        "volume-22",
+        "volume-3",
+        "volume-5"
+      ]
+    },
+    "rikarisu": {
+      "category": "city",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Rikarisu",
+      "continent_id": "demon",
+      "point": {
+        "x": 0.92133,
+        "y": 0.1598
+      },
+      "aliases": [
+        "rikarisu"
+      ],
+      "lore": "Um dos principais centros urbanos de Biegoya, construído dentro de uma cratera.",
+      "volume_refs": [
+        "volume-14",
+        "volume-3"
+      ]
+    },
+    "ars": {
+      "category": "city",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Ars",
+      "continent_id": "central",
+      "point": {
+        "x": 0.11333,
+        "y": 0.3402
+      },
+      "aliases": [
+        "ars"
+      ],
+      "lore": "A capital do Reino de Asura e sede da corte real.",
+      "volume_refs": [
+        "volume-17",
+        "volume-20",
+        "volume-3",
+        "volume-4"
+      ]
+    },
+    "wind-port": {
+      "category": "port",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Porto do Vento",
+      "continent_id": "demon",
+      "point": {
+        "x": 0.894,
+        "y": 0.54608
+      },
+      "aliases": [
+        "Wind Port",
+        "wind-port"
+      ],
+      "lore": "Um porto no extremo sul do Continente Demoníaco com uma rota marítima até Millis.",
+      "volume_refs": [
+        "volume-4"
+      ]
+    },
+    "sharia": {
+      "category": "city",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Sharia",
+      "continent_id": "central",
+      "point": {
+        "x": 0.16333,
+        "y": 0.13922
+      },
+      "aliases": [
+        "sharia"
+      ],
+      "lore": "Uma das maiores cidades de Ranoa e sede da universidade de magia.",
+      "volume_refs": [
+        "volume-11",
+        "volume-12",
+        "volume-13",
+        "volume-16",
+        "volume-20",
+        "volume-22",
+        "volume-24",
+        "volume-26",
+        "volume-8",
+        "volume-9"
+      ]
+    },
+    "ranoa-academy": {
+      "category": "landmark",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Universidade de Magia de Ranoa",
+      "continent_id": "central",
+      "point": {
+        "x": 0.15133,
+        "y": 0.15392
+      },
+      "aliases": [
+        "Ranoa University of Magic",
+        "ranoa-academy"
+      ],
+      "lore": "Uma universidade em Sharia dedicada ao estudo e à prática da magia.",
+      "volume_refs": [
+        "volume-10",
+        "volume-11",
+        "volume-12",
+        "volume-13",
+        "volume-14",
+        "volume-18",
+        "volume-19",
+        "volume-20",
+        "volume-7",
+        "volume-8",
+        "volume-9"
+      ]
+    },
+    "sharia-greyrat-house": {
+      "category": "landmark",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Mansão Antiga de Sharia",
+      "continent_id": "central",
+      "point": {
+        "x": 0.158,
+        "y": 0.148
+      },
+      "aliases": [
+        "Old Mansion in Sharia",
+        "sharia-greyrat-house"
+      ],
+      "lore": "Uma mansão no distrito residencial de Sharia, a uma caminhada da universidade.",
+      "volume_refs": [
+        "volume-10",
+        "volume-11",
+        "volume-12",
+        "volume-13",
+        "volume-14",
+        "volume-15",
+        "volume-16",
+        "volume-17",
+        "volume-18",
+        "volume-19",
+        "volume-20",
+        "volume-22",
+        "volume-24",
+        "volume-26"
+      ]
+    },
+    "sharia-millis-church": {
+      "category": "landmark",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Igreja de Millis em Sharia",
+      "continent_id": "central",
+      "point": {
+        "x": 0.17,
+        "y": 0.146
+      },
+      "aliases": [
+        "Millis Church in Sharia",
+        "sharia-millis-church"
+      ],
+      "lore": "Uma igreja de Millis em Sharia.",
+      "volume_refs": [
+        "volume-13"
+      ]
+    },
+    "holy-land-of-swords": {
+      "category": "city",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Terra Sagrada das Espadas",
+      "continent_id": "central",
+      "point": {
+        "x": 0.04467,
+        "y": 0.09902
+      },
+      "aliases": [
+        "Holy Land of Swords",
+        "holy-land-of-swords"
+      ],
+      "lore": "Uma cidade no noroeste nevado e sede do estilo do Deus da Espada.",
+      "volume_refs": [
+        "volume-10",
+        "volume-13",
+        "volume-14",
+        "volume-15",
+        "volume-23",
+        "volume-9"
+      ]
+    },
+    "ratakia": {
+      "category": "city",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Ratakia",
+      "continent_id": "central",
+      "point": {
+        "x": 0.38667,
+        "y": 0.53137
+      },
+      "aliases": [
+        "ratakia"
+      ],
+      "lore": "A capital de Shirone, no sul do Continente Central.",
+      "volume_refs": [
+        "volume-19",
+        "volume-6"
+      ]
+    },
+    "wyvern": {
+      "category": "city",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Wyvern",
+      "continent_id": "central",
+      "point": {
+        "x": 0.49667,
+        "y": 0.85588
+      },
+      "aliases": [
+        "wyvern"
+      ],
+      "lore": "A capital do Reino do Rei Dragão, no sudeste do Continente Central.",
+      "volume_refs": [
+        "volume-22",
+        "volume-6"
+      ]
+    },
+    "east-port": {
+      "category": "port",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Porto Leste",
+      "continent_id": "central",
+      "point": {
+        "x": 0.55667,
+        "y": 0.86765
+      },
+      "aliases": [
+        "East Port",
+        "east-port"
+      ],
+      "lore": "Um porto do Continente Central ligado por mar ao Porto Oeste, em Millis.",
+      "volume_refs": [
+        "volume-10",
+        "volume-5",
+        "volume-6"
+      ]
+    },
+    "west-port": {
+      "category": "port",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Porto Oeste",
+      "continent_id": "millis",
+      "point": {
+        "x": 0.604,
+        "y": 0.86765
+      },
+      "aliases": [
+        "West Port",
+        "west-port"
+      ],
+      "lore": "Um porto no oeste de Millis e uma das extremidades da Estrada da Espada Sagrada.",
+      "volume_refs": [
+        "volume-5"
+      ]
+    },
+    "zant-port": {
+      "category": "port",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Porto Zant",
+      "continent_id": "millis",
+      "point": {
+        "x": 0.876,
+        "y": 0.59706
+      },
+      "aliases": [
+        "Zant Port",
+        "zant-port"
+      ],
+      "lore": "Um porto no norte de Millis com travessia marítima até o Porto do Vento.",
+      "volume_refs": [
+        "volume-4"
+      ]
+    },
+    "millishion": {
+      "category": "city",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Millishion",
+      "continent_id": "millis",
+      "point": {
+        "x": 0.83067,
+        "y": 0.81471
+      },
+      "aliases": [
+        "millishion"
+      ],
+      "lore": "A capital do País Sagrado de Millis, ao sul das Montanhas do Dragão Azul.",
+      "volume_refs": [
+        "volume-20",
+        "volume-21",
+        "volume-5",
+        "volume-6"
+      ]
+    },
+    "dedoldia": {
+      "category": "city",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Vila Dedoldia",
+      "continent_id": "millis",
+      "point": {
+        "x": 0.90933,
+        "y": 0.65882
+      },
+      "aliases": [
+        "Dedoldia Village",
+        "dedoldia"
+      ],
+      "lore": "Uma aldeia do povo Dedoldia na Grande Floresta.",
+      "volume_refs": [
+        "volume-18",
+        "volume-4"
+      ]
+    },
+    "kurasuma": {
+      "category": "city",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Kurasuma",
+      "continent_id": "demon",
+      "point": {
+        "x": 0.716,
+        "y": 0.14216
+      },
+      "aliases": [
+        "kurasuma"
+      ],
+      "lore": "Uma cidade no noroeste do Continente Demoníaco.",
+      "volume_refs": [
+        "volume-6"
+      ]
+    },
+    "fort-necross": {
+      "category": "landmark",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Forte Necross",
+      "continent_id": "demon",
+      "point": {
+        "x": 0.76333,
+        "y": 0.20784
+      },
+      "aliases": [
+        "Fort Necross",
+        "fort-necross"
+      ],
+      "lore": "Uma fortaleza na região de Gaslow, no Continente Demoníaco.",
+      "volume_refs": [
+        "volume-22",
+        "volume-23"
+      ]
+    },
+    "rapan": {
+      "category": "city",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Rapan",
+      "continent_id": "begaritt",
+      "point": {
+        "x": 0.28133,
+        "y": 0.89216
+      },
+      "aliases": [
+        "rapan"
+      ],
+      "lore": "Uma cidade no deserto de Begaritt conhecida pelos labirintos próximos.",
+      "volume_refs": [
+        "volume-11",
+        "volume-12"
+      ]
+    },
+    "teleportation-labyrinth": {
+      "category": "landmark",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Labirinto de Teletransporte",
+      "continent_id": "begaritt",
+      "point": {
+        "x": 0.282,
+        "y": 0.878
+      },
+      "aliases": [
+        "Teleportation Labyrinth",
+        "teleportation-labyrinth"
+      ],
+      "lore": "Um complexo subterrâneo com entrada por uma caverna a cerca de um dia ao norte de Rapan.",
+      "volume_refs": [
+        "volume-12"
+      ]
+    },
+    "bazar": {
+      "category": "landmark",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Bazaar",
+      "continent_id": "begaritt",
+      "point": {
+        "x": 0.28333,
+        "y": 0.92647
+      },
+      "aliases": [
+        "bazar"
+      ],
+      "lore": "O mercado indicado ao sul de Rapan no mapa de referência.",
+      "volume_refs": [
+        "volume-11"
+      ]
+    },
+    "ogre-island": {
+      "category": "landmark",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Ilha dos Ogros",
+      "continent_id": null,
+      "point": {
+        "x": 0.51867,
+        "y": 0.2098
+      },
+      "aliases": [
+        "Ogre Island",
+        "ogre-island"
+      ],
+      "lore": "Uma ilha no arquipélago ao largo da costa de Biheiril.",
+      "volume_refs": [
+        "volume-8"
+      ]
+    },
+    "ranoa": {
+      "category": "region",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Reino de Ranoa",
+      "continent_id": "central",
+      "point": {
+        "x": 0.17867,
+        "y": 0.17549
+      },
+      "aliases": [
+        "Ranoa Kingdom",
+        "ranoa"
+      ],
+      "lore": "Um reino do norte que integra a aliança das três nações da magia.",
+      "volume_refs": []
+    },
+    "neris": {
+      "category": "region",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Neris",
+      "continent_id": "central",
+      "point": {
+        "x": 0.148,
+        "y": 0.1098
+      },
+      "aliases": [
+        "neris"
+      ],
+      "lore": "Uma das três nações do norte que formam a aliança da magia.",
+      "volume_refs": []
+    },
+    "basherant": {
+      "category": "region",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Basherant",
+      "continent_id": "central",
+      "point": {
+        "x": 0.20333,
+        "y": 0.10294
+      },
+      "aliases": [
+        "basherant"
+      ],
+      "lore": "Um ducado do norte aliado a Ranoa e Neris.",
+      "volume_refs": []
+    },
+    "biheiril": {
+      "category": "region",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Reino de Biheiril",
+      "continent_id": "central",
+      "point": {
+        "x": 0.46733,
+        "y": 0.19118
+      },
+      "aliases": [
+        "Biheiril Kingdom",
+        "biheiril"
+      ],
+      "lore": "Um reino no extremo nordeste do Continente Central.",
+      "volume_refs": [
+        "volume-24"
+      ]
+    },
+    "shirone": {
+      "category": "region",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Reino de Shirone",
+      "continent_id": "central",
+      "point": {
+        "x": 0.37333,
+        "y": 0.50588
+      },
+      "aliases": [
+        "Shirone Kingdom",
+        "shirone"
+      ],
+      "lore": "Um reino do sul ligado ao Reino do Rei Dragão.",
+      "volume_refs": [
+        "volume-2"
+      ]
+    },
+    "kikka": {
+      "category": "region",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Reino de Kikka",
+      "continent_id": "central",
+      "point": {
+        "x": 0.39667,
+        "y": 0.59706
+      },
+      "aliases": [
+        "Kikka Kingdom",
+        "kikka"
+      ],
+      "lore": "Um reino no lado oriental do sul do Continente Central.",
+      "volume_refs": []
+    },
+    "sanakia": {
+      "category": "region",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Reino de Sanakia",
+      "continent_id": "central",
+      "point": {
+        "x": 0.41,
+        "y": 0.66765
+      },
+      "aliases": [
+        "Sanakia Kingdom",
+        "sanakia"
+      ],
+      "lore": "Um reino no lado oriental do sul do Continente Central.",
+      "volume_refs": [
+        "volume-6"
+      ]
+    },
+    "donati": {
+      "category": "region",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Região de Donati",
+      "continent_id": "central",
+      "point": {
+        "x": 0.076,
+        "y": 0.26765
+      },
+      "aliases": [
+        "Donati Region",
+        "donati"
+      ],
+      "lore": "Um território do Reino de Asura.",
+      "volume_refs": []
+    },
+    "great-forest": {
+      "category": "region",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Grande Floresta",
+      "continent_id": "millis",
+      "point": {
+        "x": 0.85,
+        "y": 0.70294
+      },
+      "aliases": [
+        "Great Forest",
+        "great-forest"
+      ],
+      "lore": "Uma extensa floresta no norte de Millis, cortada pela Estrada da Espada Sagrada.",
+      "volume_refs": [
+        "volume-4"
+      ]
+    },
+    "red-dragon-upper-jaw": {
+      "category": "landmark",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Mandíbula Superior do Dragão Vermelho",
+      "continent_id": "central",
+      "point": {
+        "x": 0.074,
+        "y": 0.1951
+      },
+      "aliases": [
+        "Red Dragon's Upper Jaw",
+        "red-dragon-upper-jaw"
+      ],
+      "lore": "Um passo montanhoso ao norte, na fronteira de Asura.",
+      "volume_refs": [
+        "volume-17",
+        "volume-5"
+      ]
+    },
+    "red-dragon-lower-jaw": {
+      "category": "landmark",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Mandíbula Inferior do Dragão Vermelho",
+      "continent_id": "central",
+      "point": {
+        "x": 0.224,
+        "y": 0.56667
+      },
+      "aliases": [
+        "Red Dragon's Lower Jaw",
+        "red-dragon-lower-jaw"
+      ],
+      "lore": "Um passo ao sul que cruza as montanhas na fronteira de Asura.",
+      "volume_refs": [
+        "volume-6"
+      ]
+    },
+    "dragon-gods-hole": {
+      "category": "landmark",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Abismo do Deus Dragão",
+      "continent_id": "central",
+      "point": {
+        "x": 0.318,
+        "y": 0.30784
+      },
+      "aliases": [
+        "Dragon God's Hole",
+        "dragon-gods-hole"
+      ],
+      "lore": "Um labirinto nas montanhas do Continente Central.",
+      "volume_refs": []
+    },
+    "rosenburg": {
+      "category": "city",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Rosenburg",
+      "continent_id": "central",
+      "point": {
+        "x": 0.215,
+        "y": 0.117
+      },
+      "aliases": [
+        "rosenburg"
+      ],
+      "lore": "Uma cidade do Ducado de Basherant alcançada por caravanas que viajam ao norte a partir de Asura.",
+      "volume_refs": [
+        "volume-7"
+      ]
+    },
+    "galgau-ruins": {
+      "category": "landmark",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Ruínas Galgau",
+      "continent_id": "central",
+      "point": {
+        "x": 0.216,
+        "y": 0.146
+      },
+      "aliases": [
+        "Galgau Ruins",
+        "galgau-ruins"
+      ],
+      "lore": "Uma antiga fortaleza com galerias sob as montanhas, acessível por um riacho ao sul de Rosenburg.",
+      "volume_refs": [
+        "volume-7"
+      ]
+    },
+    "pipin": {
+      "category": "city",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Pipin",
+      "continent_id": "central",
+      "point": {
+        "x": 0.233,
+        "y": 0.105
+      },
+      "aliases": [
+        "pipin"
+      ],
+      "lore": "A terceira maior cidade do Ducado de Basherant e uma base de aventureiros nos Territórios do Norte.",
+      "volume_refs": [
+        "volume-8"
+      ]
+    },
+    "fort-scott": {
+      "category": "landmark",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Ruínas da Fortaleza Scott",
+      "continent_id": "central",
+      "point": {
+        "x": 0.16333,
+        "y": 0.108
+      },
+      "aliases": [
+        "Scott Fortress Ruins",
+        "fort-scott"
+      ],
+      "lore": "As ruínas de uma fortaleza construída durante a Guerra de Laplace, a meio dia de caminhada ao norte de Sharia.",
+      "volume_refs": [
+        "volume-14"
+      ]
+    },
+    "chaos-breaker": {
+      "category": "landmark",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Destruidora do Caos (esquemática)",
+      "continent_id": "central",
+      "point": {
+        "x": 0.194,
+        "y": 0.095
+      },
+      "aliases": [
+        "Chaos Breaker (schematic)",
+        "chaos-breaker"
+      ],
+      "lore": "A fortaleza móvel de Perugius. Seu marcador é esquemático e fica próximo ao ponto de partida documentado na Fortaleza Scott.",
+      "volume_refs": [
+        "volume-14",
+        "volume-15",
+        "volume-16",
+        "volume-17",
+        "volume-19",
+        "volume-23"
+      ]
+    },
+    "old-kishirika-castle": {
+      "category": "landmark",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Antigo Castelo Kishirika",
+      "continent_id": "demon",
+      "point": {
+        "x": 0.9185,
+        "y": 0.161
+      },
+      "aliases": [
+        "Old Kishirika Castle",
+        "old-kishirika-castle"
+      ],
+      "lore": "A antiga fortaleza de Kishirika no centro da cratera de Rikarisu.",
+      "volume_refs": [
+        "volume-14"
+      ]
+    },
+    "sharia-workshop-cabin": {
+      "category": "landmark",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Cabana da Oficina",
+      "continent_id": "central",
+      "point": {
+        "x": 0.179,
+        "y": 0.154
+      },
+      "aliases": [
+        "Workshop Cabin",
+        "sharia-workshop-cabin"
+      ],
+      "lore": "Uma pequena cabana fora dos muros de Sharia. O marcador indica uma posição aproximada nos arredores.",
+      "volume_refs": [
+        "volume-15",
+        "volume-16",
+        "volume-18",
+        "volume-19",
+        "volume-22",
+        "volume-24",
+        "volume-25"
+      ]
+    },
+    "rikket": {
+      "category": "city",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Rikket",
+      "continent_id": "central",
+      "point": {
+        "x": 0.078,
+        "y": 0.298
+      },
+      "aliases": [
+        "rikket"
+      ],
+      "lore": "Uma cidade comercial perto do limite sul de Donati. O marcador indica sua localização aproximada.",
+      "volume_refs": [
+        "volume-17"
+      ]
+    },
+    "ars-silver-palace": {
+      "category": "landmark",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Palácio de Prata",
+      "continent_id": "central",
+      "point": {
+        "x": 0.119,
+        "y": 0.332
+      },
+      "aliases": [
+        "Silver Palace",
+        "ars-silver-palace"
+      ],
+      "lore": "O palácio real no centro de Ars, onde se reúne a corte de Asura.",
+      "volume_refs": [
+        "volume-17",
+        "volume-22"
+      ]
+    },
+    "sharia-ruquag-office": {
+      "category": "landmark",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Sede do Bando Mercenário Ruato",
+      "continent_id": "central",
+      "point": {
+        "x": 0.172,
+        "y": 0.135
+      },
+      "aliases": [
+        "Ruquag’s Mercenary Band Office",
+        "sharia-ruquag-office"
+      ],
+      "lore": "Um escritório no bairro dos aventureiros de Sharia. A posição do marcador dentro da cidade é aproximada.",
+      "volume_refs": [
+        "volume-18"
+      ]
+    },
+    "sharia-belfried-workshop": {
+      "category": "landmark",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Oficina de Belfried",
+      "continent_id": "central",
+      "point": {
+        "x": 0.152,
+        "y": 0.137
+      },
+      "aliases": [
+        "Belfried’s Workshop",
+        "sharia-belfried-workshop"
+      ],
+      "lore": "Uma oficina no bairro dos artesãos de Sharia. A posição do marcador dentro da cidade é aproximada.",
+      "volume_refs": [
+        "volume-18"
+      ]
+    },
+    "fort-karon": {
+      "category": "landmark",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Forte Karon",
+      "continent_id": "central",
+      "point": {
+        "x": 0.383,
+        "y": 0.493
+      },
+      "aliases": [
+        "Fort Karon",
+        "fort-karon"
+      ],
+      "lore": "Fortificação no norte de Shirone, na confluência de dois rios na rota que vem de Bista. Sua posição no mapa é aproximada.",
+      "volume_refs": [
+        "volume-19"
+      ]
+    },
+    "aluce": {
+      "category": "city",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Aluce",
+      "continent_id": "ceu",
+      "point": {
+        "x": 0.589,
+        "y": 0.094
+      },
+      "aliases": [
+        "aluce"
+      ],
+      "lore": "Povoado do Povo do Céu no Continente Celestial, a nordeste do ponto de subida dos Greyrat. Sua posição no mapa é aproximada.",
+      "volume_refs": [
+        "volume-23"
+      ]
+    },
+    "mount-aluce": {
+      "category": "landmark",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Monte Aluce",
+      "continent_id": "ceu",
+      "point": {
+        "x": 0.612,
+        "y": 0.076
+      },
+      "aliases": [
+        "Mount Aluce",
+        "mount-aluce"
+      ],
+      "lore": "Montanha do Continente Celestial com um santuário e uma fonte batismal. Sua posição no mapa é aproximada.",
+      "volume_refs": [
+        "volume-23"
+      ]
+    },
+    "irel": {
+      "category": "city",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Irel",
+      "continent_id": "central",
+      "point": {
+        "x": 0.467,
+        "y": 0.234
+      },
+      "aliases": [
+        "irel"
+      ],
+      "lore": "Segunda cidade de Biheiril, na orla da floresta ao sul da capital. Sua posição no mapa é aproximada.",
+      "volume_refs": [
+        "volume-24",
+        "volume-25"
+      ]
+    },
+    "heirul": {
+      "category": "port",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Heirul",
+      "continent_id": "central",
+      "point": {
+        "x": 0.492,
+        "y": 0.194
+      },
+      "aliases": [
+        "heirul"
+      ],
+      "lore": "Terceira cidade de Biheiril, um porto a leste da capital com ligações à Ilha dos Ogros. Sua posição no mapa é aproximada.",
+      "volume_refs": [
+        "volume-24",
+        "volume-25",
+        "volume-26"
+      ]
+    },
+    "earthwyrm-ravine": {
+      "category": "landmark",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Ravina do Dragão da Terra",
+      "continent_id": "central",
+      "point": {
+        "x": 0.445,
+        "y": 0.228
+      },
+      "aliases": [
+        "Earthwyrm Ravine",
+        "earthwyrm-ravine"
+      ],
+      "lore": "Ravina a oeste de Irel, no caminho para a Floresta Sem Retorno. Sua posição no mapa é aproximada.",
+      "volume_refs": [
+        "volume-24",
+        "volume-25",
+        "volume-26"
+      ]
+    },
+    "superd-village": {
+      "category": "city",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Vila Superd",
+      "continent_id": "central",
+      "point": {
+        "x": 0.432,
+        "y": 0.221
+      },
+      "aliases": [
+        "Superd Village",
+        "superd-village"
+      ],
+      "lore": "Povoado da Floresta Sem Retorno, do outro lado da Ravina do Dragão da Terra para quem vem de Irel. Sua posição no mapa é aproximada.",
+      "volume_refs": [
+        "volume-24",
+        "volume-25",
+        "volume-26"
+      ]
+    },
+    "superd-new-settlement": {
+      "category": "city",
+      "deprecated": false,
+      "substituto_id": null,
+      "name": "Novo Povoado Superd",
+      "continent_id": "central",
+      "point": {
+        "x": 0.442,
+        "y": 0.207
+      },
+      "aliases": [
+        "New Superd Settlement",
+        "superd-new-settlement"
+      ],
+      "lore": "Após a batalha, os Superd se mudam e reconstroem o povoado na borda da floresta junto à Ravina do Dragão da Terra. Sua posição no mapa é aproximada.",
+      "volume_refs": [
+        "volume-26"
+      ]
+    }
+  }
+}

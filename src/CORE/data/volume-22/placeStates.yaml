@@ -1,0 +1,38 @@
+- place: "wyvern"
+  description:
+    en-US: "Benedikte returns to the royal palace, where Randolph watches over her and her son."
+    pt-BR: "Benedikte volta ao palácio real, onde Randolph protege a princesa e seu filho."
+  from: "wyvern-benedikte-pax-ii"
+  through: "ars-ariel-diplomatic-audience"
+  revealed: "v22-02"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB ch. 2 · Randolph receives the delegation in Benedikte’s rooms."
+- place: "wyvern"
+  description:
+    en-US: "Stelvio accepts Rudeus’s proposal and agrees to protect Pax II."
+    pt-BR: "Stelvio aceita a proposta de Rudeus e concorda em proteger Pax II."
+  from: "wyvern-pax-ii-guarantee"
+  revealed: "v22-05"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB ch. 5 · The king joins the palace audience and accepts the bargain."
+- place: "fort-necross"
+  description:
+    en-US: "Atofe’s guards use the arena to put visiting challengers through a series of trials."
+    pt-BR: "A guarda de Atofe usa a arena para submeter visitantes a uma série de provas."
+  from: "fort-necross-atofe-audience"
+  through: "fort-necross-arcantos-duel"
+  revealed: "v22-06"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB ch. 6 · Moore guides the party to the arena, where Atofe sets the challenge."
+- place: "fort-necross"
+  description:
+    en-US: "Atofe recognizes the Greyrats as victors and agrees to help Rudeus contact other demon rulers."
+    pt-BR: "Atofe reconhece a vitória dos Greyrat e concorda em ajudar Rudeus a contatar outros governantes demônios."
+  from: "fort-necross-atofe-alliance"
+  revealed: "v22-10"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB ch. 10 · The contest ends with Atofe’s support."

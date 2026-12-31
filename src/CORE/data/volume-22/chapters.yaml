@@ -1,0 +1,112 @@
+- id: "v22-01"
+  title:
+    en-US: "Coming Home and Making Reports"
+    pt-BR: "De Volta para Casa e Prestando Contas"
+  moment: "sharia-millis-debrief"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB ch. 1 · Contents and chapter heading."
+- id: "v22-02"
+  title:
+    en-US: "Randolph’s Woes"
+    pt-BR: "As Preocupações de Randolph"
+  moment: "wyvern-benedikte-pax-ii"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB ch. 2 · Contents and chapter heading."
+- id: "v22-03"
+  title:
+    en-US: "The Politics of the King Dragon Realm"
+    pt-BR: "A Política do Reino do Rei Dragão"
+  moment: "wyvern-vio-meeting"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB ch. 3 · Contents and chapter heading."
+- id: "v22-04"
+  title:
+    en-US: "The Naughtiest Kid"
+    pt-BR: "A Criança Mais Travessa"
+  moment: "ars-ariel-diplomatic-audience"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB ch. 4 · Contents and chapter heading."
+- id: "v22-05"
+  title:
+    en-US: "The King of the King Dragon Realm"
+    pt-BR: "O Rei do Reino do Rei Dragão"
+  moment: "wyvern-pax-ii-guarantee"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB ch. 5 · Contents and chapter heading."
+- id: "v22-interlude-1"
+  title:
+    en-US: "Blue and Red"
+    pt-BR: "Azul e Vermelho"
+  moment: "sharia-roxy-eris-kitchen"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB interlude 1 · Contents and chapter heading."
+- id: "v22-06"
+  title:
+    en-US: "Infiltrating Fort Necross"
+    pt-BR: "Infiltrando-se no Forte Necross"
+  moment: "fort-necross-atofe-audience"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB ch. 6 · Contents and chapter heading."
+- id: "v22-07"
+  title:
+    en-US: "Dueling Atofe’s Ultimate Four"
+    pt-BR: "Enfrentando os Quatro Supremos de Atofe"
+  moment: "fort-necross-ultimate-four"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB ch. 7 · Contents and chapter heading."
+- id: "v22-08"
+  title:
+    en-US: "Imprisoned in Fort Necross"
+    pt-BR: "Aprisionado no Forte Necross"
+  moment: "fort-necross-rudeus-captive"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB ch. 8 · Contents and chapter heading."
+- id: "v22-09"
+  title:
+    en-US: "Princess Rudeus Enters the Fray"
+    pt-BR: "A Princesa Rudeus Entra na Batalha"
+  moment: "fort-necross-arcantos-duel"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB ch. 9 · Contents and chapter heading."
+- id: "v22-10"
+  title:
+    en-US: "Clash with Demon King Atofe"
+    pt-BR: "Confronto com a Rei Demônio Atofe"
+  moment: "fort-necross-atofe-alliance"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB ch. 10 · Contents and chapter heading."
+- id: "v22-interlude-2"
+  title:
+    en-US: "We Got Married"
+    pt-BR: "Nós nos Casamos"
+  moment: "migurd-roxy-family-visit"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB interlude 2 · Contents and chapter heading."
+- id: "v22-11"
+  title:
+    en-US: "Number Four"
+    pt-BR: "Número Quatro"
+  moment: "sharia-sieghart-birth"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB ch. 11 · Contents and chapter heading."
+- id: "v22-extra"
+  title:
+    en-US: "The Monkey and the Dreaming Youth"
+    pt-BR: "O Macaco e o Jovem Sonhador"
+  moment: "begaritt-geese-desert-recruitment"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-22/"
+    locator: "Vol. 22, EPUB extra · Contents and chapter heading."

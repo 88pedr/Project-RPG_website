@@ -1,0 +1,83 @@
+- id: "millishion-arrival"
+  order: 420
+  date:
+    kind: "year"
+    year: 418
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-5/"
+    locator: "Vol. 5, EPUB ch. 1 · Rudeus reaches Millishion about eighteen months after the K417 displacement"
+- id: "millishion-family-squabble"
+  order: 430
+  date:
+    kind: "year"
+    year: 418
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-5/"
+    locator: "Vol. 5, EPUB ch. 3 · The confrontation continues the warehouse scene that closes chapter 1"
+- id: "millishion-goblin-hunt"
+  order: 440
+  date:
+    kind: "year"
+    year: 418
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-5/"
+    locator: "Vol. 5, EPUB interlude «Eris the Goblin Slayer» · Eris goes out during Dead End’s first day off and returns to the inn after Rudeus and Paul’s quarrel"
+- id: "millishion-reconciliation"
+  order: 450
+  date:
+    kind: "year"
+    year: 418
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-5/"
+    locator: "Vol. 5, EPUB ch. 4 · After speaking with Geese that night, Paul meets Rudeus again the next morning"
+- id: "millishion-travel-plans"
+  order: 460
+  date:
+    kind: "year"
+    year: 418
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-5/"
+    locator: "Vol. 5, EPUB ch. 5 · Rudeus talks to Paul over breakfast before briefing Eris and Ruijerd that day"
+- id: "millishion-departure"
+  order: 470
+  date:
+    kind: "year"
+    year: 418
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-5/"
+    locator: "Vol. 5, EPUB ch. 6 · Dead End leaves after a week spent making preparations in Millishion"
+- id: "ariel-northern-checkpoint"
+  order: 480
+  date:
+    kind: "year"
+    year: 418
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 5, EPUB extra II · The K418 departure from Asura precedes the group’s enrollment at Ranoa in K419"
+- id: "west-port-customs"
+  order: 490
+  date:
+    kind: "year"
+    year: 418
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 5, EPUB ch. 7 · Dead End reaches West Port two months after leaving Millishion and sails shortly before Roxy’s K418 visit"
+- id: "migurd-homecoming"
+  order: 500
+  date:
+    kind: "year"
+    year: 418
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-5/"
+    locator: "Vol. 5, EPUB interlude «Roxy’s Homecoming» · The opening places Roxy’s visit around the time Dead End sails from Millis"
+- id: "east-port-dragon-meat"
+  order: 510
+  date:
+    kind: "range"
+    from:
+      year: 418
+    to:
+      year: 419
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-5/"
+    locator: "Vol. 5, EPUB extra I · The meal follows the departure from West Port and precedes the opening of volume 6, when Rudeus is twelve and still in East Port"

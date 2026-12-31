@@ -1,0 +1,99 @@
+- id: "chaos-breaker-sieghart-audience"
+  order: 2680
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-23/"
+    locator: "Vol. 23, EPUB ch. 1 · Perugius receives Rudeus, Sylphiette, their baby, Eris, Orsted and Zanoba. Sylvaril escorts them, and Nanahoshi is there when Perugius directs them to Mount Aluce."
+- id: "divine-continent-cliff-ascent"
+  order: 2690
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-23/"
+    locator: "Vol. 23, EPUB ch. 2 · The Greyrats travel to the northeastern end of the Central Continent and ascend the cliff to the high plateau."
+- id: "aluce-greyrat-arrival"
+  order: 2700
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-23/"
+    locator: "Vol. 23, EPUB ch. 3 · After crossing the plateau, the family enters Aluce. Its elder welcomes them and the residents greet Sieghart."
+- id: "mount-aluce-saladin-christening"
+  order: 2710
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-23/"
+    locator: "Vol. 23, EPUB ch. 4 · Perugius receives the family at the mountaintop sanctuary. Sylvaril presents Sieghart at the font, and Perugius gives the child the name Saladin."
+- id: "chaos-breaker-nanahoshi-test"
+  order: 2720
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-23/"
+    locator: "Vol. 23, EPUB ch. 5 · In the lower levels of the floating fortress, Nanahoshi, Rudeus, Perugius and his familiars test the apparatus as their guests watch."
+- id: "chaos-breaker-nanahoshi-stasis"
+  order: 2730
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-23/"
+    locator: "Vol. 23, EPUB ch. 6 · After the attempts to send her home fail, Nanahoshi arranges to enter stasis with the help of Perugius’s familiar and retires to her room."
+- id: "sword-sanctuary-eris-return"
+  order: 2740
+  date:
+    kind: "range"
+    from:
+      year: 429
+    to:
+      year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-23/"
+    locator: "Vol. 23, EPUB ch. 7 · Eris and Rudeus meet Nina at the Sword Sanctum. She explains that Jino has won the title there and Gall has left."
+- id: "conflict-zone-kide-sara-reunion"
+  order: 2750
+  date:
+    kind: "range"
+    from:
+      year: 429
+    to:
+      year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-23/"
+    locator: "Vol. 23, EPUB ch. 8 · Rudeus and Eris come to Kide in Gardenia to ask about the North God, then meet Sara and Alisa in the Adventurers’ Guild."
+- id: "conflict-zone-hammerpolka-soldat-reunion"
+  order: 2760
+  date:
+    kind: "range"
+    from:
+      year: 429
+    to:
+      year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-23/"
+    locator: "Vol. 23, EPUB ch. 9 · In Hammerpolka, Rudeus and Eris recognize Soldat and learn that the person confronted by Millis’s knights is Glanze."
+- id: "fort-necross-kishirika-search"
+  order: 2770
+  date:
+    kind: "range"
+    from:
+      year: 429
+    to:
+      year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-23/"
+    locator: "Vol. 23, EPUB ch. 10 · Atofe has Kishirika brought to Rudeus at the fort. Kishirika sees Geese in a forest in Biheiril."
+- id: "biegoya-geese-badigadi-meeting"
+  order: 2745
+  date:
+    kind: "unknown"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-23/"
+    locator: "Vol. 23, EPUB extra · Geese visits an unnamed mayor’s estate in Biegoya and approaches Badigadi during a gathering."
