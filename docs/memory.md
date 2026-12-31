@@ -46,3 +46,7 @@ Grade SVG temporária e câmera em src/ATLAS/web/. Teste Chromium com geometria 
 ## 30/12/2026 — FE-03 a FE-05
 
 Seletor, catálogo e cards públicos verificados no Chromium com FastAPI. Veja src/ATLAS/web/README.md.
+
+## 30/12/2026 — FE-06 e FE-07
+
+Seis camadas em layers.js e 14 polígonos de territories.json. Chromium mediu 0 px de desvio com campanha simulada.

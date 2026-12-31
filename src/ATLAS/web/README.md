@@ -30,3 +30,13 @@ associado quando disponível. Campos ausentes aparecem como Sem informação.
 Abra /app/atlas/?campaign_id=UUID para consultar detalhes com sessão.
 O servidor filtra master_notes em GET /app/atlas/catalog/{id}.
 Fechar o diálogo descarta seus campos. Escape também fecha o card.
+
+## Camadas e mapas
+
+Em Camadas, marque cada camada visível e ajuste sua ordem numérica.
+Números maiores ficam à frente. A ordem e a visibilidade da base são
+locais à tela. A opção política acrescenta os polígonos territoriais
+ao fundo sintético. Execute build_cards.py após alterar o catálogo para
+regenerar territories.json. A vista geográfica conserva a grade provisória.
+O histórico em /app/atlas/campaigns/{id}/party/history desenha a rota.
+O teste camera.cjs verifica os seis controles, ordem e desvio após pan e zoom.

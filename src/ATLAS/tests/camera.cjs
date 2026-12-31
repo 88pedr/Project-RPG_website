@@ -13,6 +13,11 @@ const fs = require('node:fs')
           .map(([key, field]) => [key, field.const])) })
       }
       const file = route.request().url().split('/').pop().replace(/^\?campaign_id=demo$/, '')
+      if (file === 'territories.json') return route.fulfill({json:require('../web/territories.json')})
+      if (file === 'history') return route.fulfill({json:[{point:{x:.2,y:.4}},{point:{x:.4,y:.3}}]})
+      if (file === 'demo') return route.fulfill({json:{campaign_id:'demo',
+        party:{point:{x:.4,y:.3}}, locations:{custom:{name:'Teste',point:{x:.2,y:.4}}},
+        pins:[{title:'Evento',point:{x:.6,y:.5}}]}})
       if (file === 'cards.json') return route.fulfill({json:require('../web/cards.json')})
       if (file.startsWith('sharia?')) return route.fulfill({json:{
         role:'mestre', master_notes:'<b>Secreto</b>', lore:'Cidade de magia'
@@ -110,5 +115,34 @@ const fs = require('node:fs')
       assert.doesNotMatch(await page.locator('dialog').textContent(),/Secreto|Oculto/)
     }
     console.log('PASS cards')
+    await page.keyboard.press('Escape')
+    await page.click('#fit')
+    await map.press('+')
+    await map.press('ArrowRight')
+    await frame()
+    const points = () => page.locator('svg circle').evaluateAll(nodes =>
+      nodes.map(n => {const r=n.getBoundingClientRect(); return [r.x,r.y]}))
+    const before = await points()
+    assert.equal(before.length,4)
+    assert.equal(await page.locator('#routes polyline').count(),1)
+    const view = await box()
+    await page.click('button[popovertarget=layers]')
+    await page.selectOption('#base','political')
+    assert.equal(await page.locator('#ground polygon:visible').count(),14)
+    const after = await points()
+    const drift = Math.max(...after.map(([x,y],i) => Math.hypot(x-before[i][0],y-before[i][1])))
+    assert.ok(drift<=1)
+    assert.equal(await box(),view)
+    for (const toggle of await page.locator('#layers input[type=checkbox]').all()) {
+      await toggle.uncheck()
+      assert.equal(await page.locator('svg > g[style*="display: none"]').count(),1)
+      await toggle.check()
+    }
+    await page.fill('[aria-label="Ordem de Cidades"]','20')
+    await page.keyboard.press('Tab')
+    assert.equal(await page.locator('svg > g').last().getAttribute('id'),'cities')
+    await page.selectOption('#base','geographic')
+    assert.equal(await page.locator('#ground polygon:visible').count(),0)
+    console.log('PASS layers, drift px',drift)
   } finally { await browser.close() }
 })()

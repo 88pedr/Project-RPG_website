@@ -26,6 +26,11 @@ details input,details select{display:block;margin:8px 0;width:100%;box-sizing:bo
 dialog{box-sizing:border-box;width:min(440px,94vw);max-height:85dvh;background:#141d2b;color:#efe5cf;border:1px solid #c9a255;padding:24px;overflow-wrap:anywhere}
 dialog::backdrop{background:#080d1799}
 dialog form{float:right} h2{font:26px Georgia;margin:6px 54px 22px 0}dt{color:#e0bd76;margin-top:14px}dd{margin:4px 0;white-space:pre-wrap;line-height:1.5}
+#layers{color:#efe5cf;background:#141d2b;border:1px solid #c9a255;padding:18px;max-height:78dvh}
+#layers label{display:flex;align-items:center;gap:10px;margin:8px 0}
+#layers input{width:22px;height:22px;accent-color:#c9a255}
+#layers input[type=number]{width:5ch;height:auto;margin-left:auto}
+#layers small{display:block;color:#bcb29d;max-width:30ch}
 </style>
 <header><h1>Atlas mundial</h1>
 <select id="continent" aria-label="Continente"><option value="">Mundo inteiro</option></select>
@@ -33,6 +38,10 @@ dialog form{float:right} h2{font:26px Georgia;margin:6px 54px 22px 0}dt{color:#e
 <input type="search" placeholder="Nome ou apelido" aria-label="Nome ou apelido">
 <select id="category" aria-label="Categoria"><option value="">Todas as categorias</option></select>
 <div role="status">Carregando catálogo…</div><div id="results"></div></details>
+<button popovertarget="layers">Camadas</button>
+<section id="layers" popover aria-label="Camadas"><button popovertarget="layers" style="float:right" aria-label="Fechar camadas">×</button><h2>Camadas</h2>
+<label>Mapa <select id="base"><option value="geographic">Geográfico</option><option value="political">Político</option></select></label>
+<small>Ordem de desenho · números maiores ficam à frente</small><div id="order"></div><small id="layerInfo" aria-live="polite"></small></section>
 <nav aria-label="Câmera">
 <button id="out" aria-label="Reduzir">−</button><output>1×</output><button id="in" aria-label="Ampliar">+</button>
 <button id="fit">Enquadrar</button>
@@ -47,10 +56,12 @@ dialog form{float:right} h2{font:26px Georgia;margin:6px 54px 22px 0}dt{color:#e
 <path d="M150 0H0V102" stroke="#c9a255" fill="none"/>
 </pattern>
 </defs>
+<g id="ground">
 <rect width="1500" height="1020" fill="url(#major)" stroke="#c9a255" stroke-width="3"/>
 <g text-anchor="middle" fill="#efe5cf" font-family="Georgia,serif" font-size="49" stroke="#101c2a" stroke-width="8" paint-order="stroke">
 <text x="480" y="310">Central</text><text x="1190" y="240">Demônio</text>
 <text x="860" y="510">Céu</text><text x="315" y="775">Begaritt</text><text x="1120" y="825">Millis</text>
+</g>
 </g>
 </svg>
 <dialog aria-labelledby="title"><form method="dialog"><button aria-label="Fechar" autofocus>×</button></form><h2 id="title"></h2><dl></dl></dialog>

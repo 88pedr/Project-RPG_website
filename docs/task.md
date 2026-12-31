@@ -127,3 +127,6 @@ A revisão atual não identificou P0 confirmado para o funcionamento local.
 
 - [x] FE-03 a FE-05 públicos, cinco tipos no Chromium.
 - [ ] Validar notas em duas sessões reais após recarga.
+
+- [x] FE-06 e FE-07 com campanha simulada em camera.cjs.
+- [ ] Conferir histórico e posições com BE-07 autenticado.

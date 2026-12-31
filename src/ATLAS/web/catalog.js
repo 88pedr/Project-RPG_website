@@ -1,3 +1,4 @@
+import { drawCities } from './layers.js'
 import { frameBounds } from './camera.js'
 
 const continent = document.querySelector('#continent')
@@ -81,6 +82,7 @@ try {
   const labelsPT = {city:'Cidade', port:'Porto', region:'Região', landmark:'Ponto de interesse'}
   const extra = await fetch('./cards.json').then(r => r.json()).catch(() => [])
   const entries = Object.entries(index.places).map(([id,p]) => ({...p,id}))
+  drawCities(entries.filter(p => !p.deprecated))
   places = entries.concat(extra).filter(p => !p.deprecated).map(p => ({
     ...p, category: labelsPT[p.category] || p.category || 'Sem categoria', key: normalize([p.name,...(p.aliases ?? [])].join(' '))
   }))

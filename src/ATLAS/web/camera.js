@@ -1,7 +1,7 @@
 const map = document.querySelector('svg')
 const output = document.querySelector('output')
 const contract = { schema_version: 1, geometry_id: 'world-v1' }
-const world = Object.freeze({ ...contract, width: 1500, height: 1020,
+export const world = Object.freeze({ ...contract, width: 1500, height: 1020,
   origin: 'top-left', coordinates: 'normalized' })
 if (location.pathname.startsWith('/app/atlas/')) {
   try {

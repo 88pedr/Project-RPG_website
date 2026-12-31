@@ -33,3 +33,7 @@ for group, label in [('characters','Personagem'), ('territories','Território'),
                           lore=row.get('description', {}).get('pt-BR', ''),
                           volume_refs=sorted(refs)))
 (root / 'web/cards.json').write_text(json.dumps(cards, ensure_ascii=False, indent=1)+'\n')
+
+territories = [dict(name=t['name']['pt-BR'], color=t['color'], polygon=t['polygon'])
+               for t in records['territories']]
+(root / 'web/territories.json').write_text(json.dumps(territories, ensure_ascii=False)+'\n')
