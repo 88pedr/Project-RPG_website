@@ -5,3 +5,8 @@
 reference
 **/__pycache__
 **/target
+
+storage/atlas/campaigns
+
+node_modules
+.lighthouseci

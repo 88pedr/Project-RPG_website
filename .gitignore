@@ -92,3 +92,8 @@ Thumbs.db
 *.sql.gz
 *.sql.bak
 *.dump
+
+/storage/atlas/campaigns/
+
+/node_modules/
+/.lighthouseci/

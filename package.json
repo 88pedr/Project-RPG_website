@@ -1,0 +1,15 @@
+{
+  "name": "site-mushoko-atlas-tests",
+  "private": true,
+  "scripts": {
+    "test:e2e": "node src/ATLAS/tests/m5.cjs && node src/ATLAS/tests/camera.cjs",
+    "test:a11y": "node src/ATLAS/tests/fe10.cjs --a11y",
+    "test:perf": "lhci collect --config=src/ATLAS/tests/lighthouserc.cjs && lhci assert --config=src/ATLAS/tests/lighthouserc.cjs && node src/ATLAS/tests/fe10.cjs --perf",
+    "test:all": "npm run test:e2e && npm run test:a11y && npm run test:perf"
+  },
+  "devDependencies": {
+    "@lhci/cli": "0.15.1",
+    "axe-core": "4.14.1",
+    "playwright": "1.66.0"
+  }
+}
