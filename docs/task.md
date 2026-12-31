@@ -130,3 +130,6 @@ A revisão atual não identificou P0 confirmado para o funcionamento local.
 
 
 - [x] BE-04/05 · Persistência, perfis por campanha e notas privadas.
+
+
+- [x] BE-06/07 · Localidades versionadas, movimentação e histórico do grupo.

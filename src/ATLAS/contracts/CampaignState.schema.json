@@ -1,5 +1,66 @@
 {
   "$defs": {
+    "Location": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Name",
+          "type": "string"
+        },
+        "continent_id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Continent Id",
+          "type": "string"
+        },
+        "point": {
+          "$ref": "#/$defs/Point"
+        },
+        "category": {
+          "default": "Personalizada",
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Category",
+          "type": "string"
+        },
+        "lore": {
+          "default": "",
+          "title": "Lore",
+          "type": "string"
+        },
+        "aliases": {
+          "items": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "title": "Aliases",
+          "type": "array"
+        },
+        "id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Id",
+          "type": "string"
+        },
+        "version": {
+          "minimum": 1,
+          "title": "Version",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "name",
+        "continent_id",
+        "point",
+        "id",
+        "version"
+      ],
+      "title": "Location",
+      "type": "object"
+    },
     "PartyPosition": {
       "additionalProperties": false,
       "properties": {
@@ -25,6 +86,57 @@
           "minimum": 0,
           "title": "Revision",
           "type": "integer"
+        },
+        "location_id": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Location Id"
+        },
+        "location_name": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Location Name"
+        },
+        "timestamp": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "format": "date-time",
+          "title": "Timestamp"
+        },
+        "mover_id": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Mover Id"
         },
         "point": {
           "$ref": "#/$defs/Point"
@@ -166,6 +278,25 @@
       "minimum": 0,
       "title": "Revision",
       "type": "integer"
+    },
+    "locations": {
+      "patternProperties": {
+        "\\S": {
+          "$ref": "#/$defs/Location"
+        }
+      },
+      "propertyNames": {
+        "minLength": 1
+      },
+      "title": "Locations",
+      "type": "object"
+    },
+    "history": {
+      "items": {
+        "$ref": "#/$defs/PartyPosition"
+      },
+      "title": "History",
+      "type": "array"
     },
     "party": {
       "anyOf": [

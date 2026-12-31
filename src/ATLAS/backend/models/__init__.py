@@ -80,7 +80,25 @@ class CampaignRecord(Contract):
     revision: int = Field(ge=0)
 
 
+class LocationInput(Model):
+    name: Identifier
+    continent_id: Identifier
+    point: Point
+    category: Identifier = "Personalizada"
+    lore: str = ""
+    aliases: list[Identifier] = Field(default_factory=list)
+
+
+class Location(LocationInput):
+    id: Identifier
+    version: int = Field(ge=1)
+
+
 class PartyPosition(CampaignRecord):
+    location_id: Identifier | None = None
+    location_name: str | None = None
+    timestamp: str | None = Field(default=None, json_schema_extra={"format": "date-time"})
+    mover_id: int | None = None
     point: Point
     place_id: Identifier | None = None
 
@@ -94,11 +112,17 @@ class Pin(CampaignRecord):
 
 
 class CampaignState(CampaignRecord):
+    locations: dict[Identifier, Location] = Field(default_factory=dict)
+    history: list[PartyPosition] = Field(default_factory=list)
     party: PartyPosition | None = None
     pins: list[Pin] = Field(default_factory=list)
 
     @model_validator(mode="after")
     def validate_membership(self):
+        if any(key != loc.id for key, loc in self.locations.items()):
+            raise ValueError("ID de localidade divergente")
+        if any(pos.campaign_id != self.campaign_id for pos in self.history):
+            raise ValueError("Histórico de outra campanha")
         if self.party and self.party.campaign_id != self.campaign_id:
             raise ValueError("Grupo de outra campanha")
         if any(pin.campaign_id != self.campaign_id for pin in self.pins):

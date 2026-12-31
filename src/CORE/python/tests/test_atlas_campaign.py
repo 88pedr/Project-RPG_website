@@ -70,3 +70,39 @@ class CampaignTests(unittest.TestCase):
         self.assertEqual(player.delete(note).status_code, 403)
         self.assertEqual(player.post(url+"/players", json={"email": email}).status_code, 403)
         self.assertEqual(TestClient(app).get(url).status_code, 401)
+        locations = url + "/locations"
+        party = url + "/party"
+        body = dict(name="Porto", continent_id="central", point={"x": .1, "y": .4})
+        self.assertEqual(player.post(locations, json=body).status_code, 403)
+        self.assertEqual(master.post(locations, json=dict(body, continent_id="invalid")).status_code, 422)
+        created = master.post(locations, json=body)
+        self.assertEqual(created.status_code, 201)
+        location = created.json()["id"]
+        item = locations + "/" + location
+        self.assertEqual(player.get(item).json()["name"], "Porto")
+        other = root + "/" + master.post(root).json()["campaign_id"]
+        move = {"location_id": location}
+        self.assertEqual(master.post(other+"/party/move", json=move).status_code, 404)
+        self.assertEqual(player.post(party+"/move", json=move).status_code, 403)
+        self.assertEqual(master.post(party+"/move", json=move).status_code, 200)
+        self.assertEqual(master.delete(item+"?version=1").status_code, 409)
+        body["point"]["x"] = .9
+        self.assertEqual(master.put(item+"?version=1", json=body).status_code, 200)
+        self.assertEqual(master.put(item+"?version=1", json=body).status_code, 409)
+        self.assertEqual(master.post(party+"/move", json={"location_id":"sharia"}).status_code, 200)
+        self.assertEqual(master.delete(item+"?version=2").status_code, 204)
+        self.assertEqual(player.get(item).status_code, 404)
+        self.assertEqual(player.get(party).json()["location_id"], "sharia")
+        history = master.get(party+"/history").json()
+        self.assertEqual(len(history), 2)
+        self.assertEqual(history[0]["point"]["x"], .1)
+        self.assertTrue(history[1]["timestamp"])
+        self.assertTrue(history[1]["mover_id"])
+        self.assertNotIn("mover_id", player.get(party+"/history").text)
+        self.assertEqual(master.get(other+"/party/history").json(), [])
+        snapshot = player.get(url).json()
+        self.assertEqual(len(snapshot["history"]), 1)
+        self.assertNotIn("mover_id", snapshot["party"])
+        self.assertNotIn("mover_id", snapshot["history"][0])
+        self.assertEqual(master.post(party+"/move", json={}).status_code, 422)
+        self.assertEqual(master.post(party+"/move", json={"point":{"x":0,"y":1}}).status_code, 200)

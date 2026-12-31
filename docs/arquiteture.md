@@ -289,3 +289,15 @@ O volume atlas_campaigns guarda JSON e backup anterior em storage/atlas/campaign
 Use disco Linux local com flock. SHA-256 detecta corrupção acidental.
 Para testar, use MySQL descartável em 127.0.0.1, configure DB_* e execute
 `MUSHOKO_TEST_MYSQL=1 PYTHONPATH=src/CORE/python python3 -m unittest discover -s src/CORE/python/tests -p 'test_atlas*.py'`.
+
+
+## Atlas · Localidades e grupo
+
+Sob /app/atlas/campaigns/{uuid}, GET e POST /locations listam e criam localidades.
+Envie name, continent_id e point com x e y normalizados. GET /locations/{id} consulta.
+PUT e DELETE exigem ?version=N e retornam 409 para versão antiga.
+POST /party/move aceita location_id ou point. GET /party retorna a posição atual.
+GET /party/history inclui a posição atual. A resposta da campanha separa party das posições anteriores em history.
+O movimento preserva nome e coordenadas daquele instante mesmo após edições. Para excluir a localidade atual, mova o grupo primeiro.
+Somente o mestre pode alterar dados e consultar mover_id.
+Verifique com a suíte Atlas e MySQL descartável descritos em Campanhas.

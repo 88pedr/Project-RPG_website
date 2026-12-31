@@ -40,8 +40,12 @@ def create(user: int = Depends(usuario_autenticado)):
 def campaign(campaign_id: UUID, response: Response, user: int = Depends(usuario_autenticado)):
     response.headers["Cache-Control"] = "private, no-store"
     state, role = membership(campaign_id, user)
-    data = state.model_dump(exclude={"master", "players", "notes", "pins"})
+    data = state.model_dump(exclude={"master", "players", "notes", "pins", "history"})
+    if role == "jogador" and data["party"]:
+        data["party"].pop("mover_id", None)
     data["role"] = role
+    data["history"] = [pos.model_dump(exclude={"mover_id"} if role == "jogador" else set())
+                       for pos in state.history[:-1]]
     data["pins"] = [p for p in state.pins if role == "mestre" or p.visibility == "players"]
     if role == "mestre":
         data["notes"] = state.notes
