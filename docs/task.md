@@ -133,3 +133,6 @@ A revisão atual não identificou P0 confirmado para o funcionamento local.
 
 
 - [x] BE-06/07 · Localidades versionadas, movimentação e histórico do grupo.
+
+
+- [x] BE-08/09 · Visibilidade de pins, exportação e restauração validadas.

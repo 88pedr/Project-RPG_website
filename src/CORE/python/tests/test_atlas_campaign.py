@@ -106,3 +106,52 @@ class CampaignTests(unittest.TestCase):
         self.assertNotIn("mover_id", snapshot["history"][0])
         self.assertEqual(master.post(party+"/move", json={}).status_code, 422)
         self.assertEqual(master.post(party+"/move", json={"point":{"x":0,"y":1}}).status_code, 200)
+        pins = "/app/atlas/pins"
+        params = {"campaign_id": key}
+        body = dict(title="Oculto", category="evento", continent_id="central",
+                    point={"x": .5, "y": .3}, visibility="mestre")
+        self.assertEqual(player.post(pins, params=params, json=body).status_code, 403)
+        invalid = dict(body, continent_id="invalid")
+        self.assertEqual(master.post(pins, params=params, json=invalid).status_code, 422)
+        created = master.post(pins, params=params, json=body)
+        self.assertEqual(created.status_code, 201)
+        item = pins + "/" + created.json()["id"]
+        self.assertEqual(player.get(item, params=params).status_code, 404)
+        self.assertNotIn("Oculto", player.get(url).text)
+        self.assertNotIn("Oculto", player.get(pins, params=params).text)
+        body["visibility"] = "publico"
+        self.assertEqual(master.put(item, params=params, json=body).status_code, 200)
+        self.assertEqual(player.get(item, params=params).json()["title"], "Oculto")
+        self.assertIn("Oculto", player.get(url).text)
+        self.assertNotIn("Oculto", master.get(other).text)
+        self.assertEqual(player.delete(item, params=params).status_code, 403)
+        backup = "/app/atlas/backup"
+        restore = "/app/atlas/restore"
+        saved = master.post(backup, params=params).json()
+        download = backup + "/" + saved["id"] + "/download"
+        self.assertEqual(player.get(download).status_code, 403)
+        archive = master.get(download).json()
+        self.assertEqual(master.delete(item, params=params).status_code, 204)
+        self.assertEqual(player.post(restore, params=params, json=archive).status_code, 403)
+        tampered = dict(archive, sha256="0"*64)
+        self.assertEqual(master.post(restore, params=params, json=tampered).status_code, 422)
+        self.assertNotIn("Oculto", master.get(url).text)
+        self.assertEqual(master.post(restore, params=params, json=archive).status_code, 200)
+        self.assertIn("Oculto", player.get(url).text)
+        private = dict(body, visibility="jogador", title="Individual")
+        self.assertEqual(master.post(pins, params=params, json=private).status_code, 201)
+        filters = dict(params, categoria="evento", continente="central", visibilidade="jogador", limit=1)
+        page = player.get(pins, params=filters).json()
+        self.assertEqual(page["total"], 1)
+        self.assertEqual(page["items"][0]["title"], "Individual")
+        self.assertEqual(player.get(pins, params=dict(filters, offset=1)).json()["items"], [])
+        self.assertEqual(master.post(restore, params={"campaign_id":other.split("/")[-1]},
+                                     json=archive).status_code, 422)
+        outsider = TestClient(app, base_url="https://testserver")
+        account = dict(email=f"{uuid4()}@example.test", password=uuid4().hex)
+        self.assertEqual(outsider.post("/app/register", json=account).status_code, 201)
+        self.assertEqual(outsider.post("/app/login", json=account).status_code, 200)
+        self.assertEqual(master.post(url+"/players", json={"email":account["email"]}).status_code, 200)
+        self.assertNotIn("Individual", outsider.get(url).text)
+        self.assertEqual(outsider.get(pins, params=filters).json()["total"], 0)
+        self.assertEqual(master.post(pins, params=params, json=private).status_code, 422)

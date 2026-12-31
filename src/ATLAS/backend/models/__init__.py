@@ -103,12 +103,23 @@ class PartyPosition(CampaignRecord):
     place_id: Identifier | None = None
 
 
-class Pin(CampaignRecord):
-    id: Identifier
+class PinCreate(Contract):
     title: Identifier
     point: Point
     markdown: str = ""
-    visibility: Literal["master", "players"] = "master"
+    visibility: Literal["mestre", "jogador", "publico", "master", "players"] = "mestre"
+    category: Identifier = Field(default="evento", max_length=80)
+    continent_id: Identifier | None = None
+    owner_id: int | None = Field(default=None, gt=0)
+
+
+class Pin(CampaignRecord, PinCreate):
+    id: Identifier
+    visibility: Literal["mestre", "jogador", "publico", "master", "players"] = "master"
+
+    def visible_to(self, user, role):
+        return (role == "mestre" or self.visibility in ("publico", "players")
+                or (self.visibility == "jogador" and self.owner_id == user))
 
 
 class CampaignState(CampaignRecord):

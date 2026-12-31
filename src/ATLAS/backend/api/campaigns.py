@@ -46,9 +46,10 @@ def campaign(campaign_id: UUID, response: Response, user: int = Depends(usuario_
     data["role"] = role
     data["history"] = [pos.model_dump(exclude={"mover_id"} if role == "jogador" else set())
                        for pos in state.history[:-1]]
-    data["pins"] = [p for p in state.pins if role == "mestre" or p.visibility == "players"]
+    data["pins"] = [p for p in state.pins if p.visible_to(user, role)]
     if role == "mestre":
         data["notes"] = state.notes
+        data["players"] = state.players
     return data
 
 

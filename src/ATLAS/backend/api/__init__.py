@@ -1,4 +1,4 @@
-from . import campaigns, tracker
+from . import campaigns, tracker, pins, backups
 from fastapi import APIRouter, Query
 
 from ..services.catalog import load, normalize
@@ -27,3 +27,6 @@ def catalog(q: str = "", categoria: str | None = None, continente: str | None = 
             "total": len(matches), "limit": limit, "offset": offset}
 router.include_router(campaigns.router)
 router.include_router(tracker.router)
+router.include_router(pins.router)
+router.include_router(backups.router)
+router.include_router(pins.router, prefix="/campaigns/{campaign_id}")

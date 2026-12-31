@@ -58,3 +58,8 @@ Dez testes Atlas passaram. Chromium confirmou a nota de Sharia apenas para o mes
 ## 30/12/2026 · BE-06/07
 
 Dez testes Atlas passaram com MySQL. Chromium exibiu a rota Buena–Sharia após reload e desvio zero do marcador na troca de base.
+
+
+## 30/12/2026 · BE-08/09
+
+Dez testes Atlas passaram com MySQL incluindo isolamento entre três contas. Chromium confirmou o pin secreto, revelação e recarga em duas sessões.

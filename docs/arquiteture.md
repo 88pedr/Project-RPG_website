@@ -301,3 +301,18 @@ GET /party/history inclui a posição atual. A resposta da campanha separa party
 O movimento preserva nome e coordenadas daquele instante mesmo após edições. Para excluir a localidade atual, mova o grupo primeiro.
 Somente o mestre pode alterar dados e consultar mover_id.
 Verifique com a suíte Atlas e MySQL descartável descritos em Campanhas.
+
+
+## Atlas · Pins e backups
+
+Sob /app/atlas, use campaign_id na consulta de /pins, /backup e /restore.
+GET /pins aceita categoria, continente, visibilidade, limit e offset. POST cria.
+GET, PUT e DELETE usam /pins/{id}. A variante /campaigns/{uuid}/pins também está disponível.
+Use title, point, category, continent_id, markdown e visibility (mestre, publico ou jogador).
+Para jogador, envie owner_id de um participante. Com um único jogador o servidor pode inferir o destinatário.
+Somente participantes veem pins públicos. Apenas o mestre altera pins.
+POST /backup retorna id e SHA-256. GET /backup/{id}/download exporta o arquivo.
+POST /restore recebe o JSON baixado na mesma campanha ativa, preserva participantes atuais e incrementa a revisão.
+SHA-256 verifica corrupção acidental. Guarde o arquivo fora do volume e proteja as notas privadas.
+A recuperação pela API exige campanha legível para autenticar o mestre.
+Verifique com a suíte Atlas usando MySQL descartável descrita na seção Campanhas.
