@@ -58,3 +58,28 @@ participante. Os filtros da campanha afetam a lista e o mapa.
 Execute node src/ATLAS/tests/m5.cjs somente em instância descartável com
 ATLAS_TEST_URL apontando para uma origem local como http://127.0.0.1:18764.
 O teste cria duas contas e duas campanhas no servidor informado.
+
+## FE-10 · Verificação do frontend
+
+No editor de pins, Enter em Novo pin abre as coordenadas do centro da
+câmera. X e Y permitem posicionar ou mover sem arrastar. Use Tab e
+Shift+Tab entre controles e Escape para fechar.
+
+Use o servidor descartável do M5. Na raiz do projeto, com Playwright,
+axe-core e Lighthouse CI disponíveis no ambiente de testes, execute
+
+```bash
+export ATLAS_TEST_URL=http://127.0.0.1:18764
+node src/ATLAS/tests/m5.cjs
+node src/ATLAS/tests/camera.cjs
+node src/ATLAS/tests/fe10.cjs
+lhci collect --config=src/ATLAS/tests/lighthouserc.cjs
+lhci assert --config=src/ATLAS/tests/lighthouserc.cjs
+```
+
+O teste fe10 mede 300 intervalos de animação com pan e zoom, 100
+filtragens locais com cálculo de layout e o gzip por arquivo. Execute
+sem outras cargas sempre que possível. A taxa de callbacks é um indicador
+de cadência e não mede a apresentação física de cada quadro. O teste de
+teclado e a árvore de acessibilidade complementam o axe. Ainda é necessária
+a revisão com leitor de tela e dos itens classificados como incompletos.

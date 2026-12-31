@@ -55,7 +55,7 @@ textarea{font:inherit;color:inherit;background:#0e1520;padding:10px}
 <small>Ordem de desenho · números maiores ficam à frente</small><div id="order"></div><small id="layerInfo" aria-live="polite"></small></section>
 <button popovertarget="session">Campanha</button><button id="newPin" hidden>Novo pin</button>
 <nav aria-label="Câmera">
-<button id="out" aria-label="Reduzir">−</button><output>1×</output><button id="in" aria-label="Ampliar">+</button>
+<button id="out" aria-label="Reduzir">−</button><output aria-label="Zoom" aria-live="off">1×</output><button id="in" aria-label="Ampliar">+</button>
 <button id="fit">Enquadrar</button>
 </nav></header>
 <svg tabindex="0" role="group" aria-label="Mapa mundial" aria-describedby="help" viewBox="0 0 1500 1020">
@@ -102,6 +102,7 @@ textarea{font:inherit;color:inherit;background:#0e1520;padding:10px}
 <dialog id="editor" aria-labelledby="pinHeading"><h2 id="pinHeading">Pin</h2>
 <form id="pinForm">
 <input id="pinTitle" aria-label="Título" placeholder="Título" required maxlength="120">
+<label>X <input id="pinX" type="number" min="0" max="1" step="any" required></label><label>Y <input id="pinY" type="number" min="0" max="1" step="any" required></label>
 <input id="pinKind" aria-label="Categoria do pin" placeholder="Categoria" required>
 <select id="pinRegion" required aria-label="Continente do pin"></select>
 <select id="visibility" aria-label="Visibilidade"></select>

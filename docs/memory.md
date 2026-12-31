@@ -54,3 +54,7 @@ Seis camadas em layers.js e 14 polígonos de territories.json. Chromium mediu 0 
 ## 30/12/2026 — FE-08 e FE-09
 
 Campanha, grupo e pins em campaign.js. M5 passou com Chromium, FastAPI e MySQL isolado em src/ATLAS/tests/m5.cjs.
+
+## 30/12/2026 — FE-10
+
+No-Go. M5 e Lighthouse passaram, mas pan e zoom ficaram abaixo de 60 Hz. Ver src/ATLAS/tests/FE10.md.

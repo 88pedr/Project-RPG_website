@@ -128,6 +128,8 @@ el('visibility').onchange = () => {
 }
 function openPin(pin) {
   editing = pin
+  el('pinX').value = pin.point.x
+  el('pinY').value = pin.point.y
   el('pinError').textContent = ''
   el('pinTitle').value = pin.title ?? ''
   el('pinKind').value = pin.category ?? 'Evento'
@@ -151,13 +153,19 @@ async function save(pin, method) {
   el('editor').close()
   await refresh()
 }
-el('pinForm').onsubmit = action(() => save({...editing,owner_id:el('owner').valueAsNumber,title:el('pinTitle').value.trim(),
+el('pinForm').onsubmit = action(() => save({...editing,
+  point:{x:el('pinX').valueAsNumber,y:el('pinY').valueAsNumber}, owner_id:el('owner').valueAsNumber,title:el('pinTitle').value.trim(),
   category:el('pinKind').value.trim(),continent_id:el('pinRegion').value,
   visibility:el('visibility').value,markdown:el('markdown').value},editing.id?'PUT':'POST'))
 el('remove').onclick = action(() => {
   if (confirm('Excluir este pin?')) return save(editing,'DELETE')
 })
-el('newPin').onclick = () => {
+el('newPin').onclick = event => {
+  if (event.detail === 0 && !placing) {
+    const box = map.viewBox.baseVal
+    openPin({point:{x:(box.x+box.width/2)/world.width,y:(box.y+box.height/2)/world.height}})
+    return
+  }
   placing = !placing
   el('notice').textContent = placing ? 'Clique no mapa para posicionar o pin. Esc cancela.' : ''
 }

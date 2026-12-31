@@ -133,3 +133,6 @@ A revisão atual não identificou P0 confirmado para o funcionamento local.
 
 - [x] FE-08/09 e fluxo M5 em duas contas com recarga e segunda campanha intacta.
 - [ ] Validar visibilidade individual por ID e revisão independente na fase 6.
+
+- [x] FE-10 medido em Chromium e documentado em src/ATLAS/tests/FE10.md.
+- [ ] Corrigir cadência da câmera, revisar WCAG com leitor de tela e repetir em CI.

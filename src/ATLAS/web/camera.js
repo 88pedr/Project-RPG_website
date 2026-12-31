@@ -21,6 +21,7 @@ const viewport = { ...contract, center: { x: .5, y: .5 }, zoom: 1 }
 const pointers = new Map()
 let pending = false
 
+const formatZoom = new Intl.NumberFormat('pt-BR',{maximumFractionDigits:2})
 function draw() {
   pending = false
   const { center: { x, y }, zoom } = viewport
@@ -28,7 +29,8 @@ function draw() {
     (x - .5 / zoom) * world.width, (y - .5 / zoom) * world.height,
     world.width / zoom, world.height / zoom
   ].join(' '))
-  output.value = Number(zoom.toFixed(2)).toLocaleString('pt-BR') + '×'
+  const label = formatZoom.format(zoom) + '×'
+  if (output.value !== label) output.value = label
 }
 
 function center() {
