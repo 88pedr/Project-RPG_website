@@ -5,7 +5,7 @@ import os
 from contextlib import contextmanager
 from pathlib import Path
 from tempfile import NamedTemporaryFile
-from uuid import UUID
+from uuid import UUID, uuid4
 
 from pydantic import Field
 
@@ -45,6 +45,10 @@ def atomic(path: Path, raw: bytes):
             os.replace(temp.name, path)
         finally:
             Path(temp.name).unlink(missing_ok=True)
+    sync_directory()
+
+
+def sync_directory():
     fd = os.open(DIRECTORY, os.O_DIRECTORY)
     try:
         os.fsync(fd)
@@ -58,7 +62,14 @@ def save(state):
     path = DIRECTORY / f"{key}.json"
     if path.exists():
         read(key)
-        atomic(path.with_suffix(".bak"), path.read_bytes())
+        # O arquivo anterior já foi sincronizado e nunca é alterado in-place.
+        link = DIRECTORY / f".{uuid4()}.previous"
+        os.link(path, link)
+        try:
+            os.replace(link, path.with_suffix(".bak"))
+        finally:
+            link.unlink(missing_ok=True)
+        sync_directory()
     data = state.model_dump()
     atomic(path, json.dumps(dict(data, sha256=digest(data))).encode())
 

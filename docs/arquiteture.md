@@ -316,3 +316,8 @@ POST /restore recebe o JSON baixado na mesma campanha ativa, preserva participan
 SHA-256 verifica corrupção acidental. Guarde o arquivo fora do volume e proteja as notas privadas.
 A recuperação pela API exige campanha legível para autenticar o mestre.
 Verifique com a suíte Atlas usando MySQL descartável descrita na seção Campanhas.
+
+
+## Atlas · BE-10
+
+CSP e limite por conta no processo único. Consulte src/ATLAS/tests/BE10.md para operação e carga.

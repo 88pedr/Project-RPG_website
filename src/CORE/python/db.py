@@ -33,7 +33,7 @@ def _erro_seguro(operacao, erro):
     return mysql.connector.Error("Database operation failed", errno=erro.errno)
 
 
-def get_db_connection() -> mysql.connector.connection.MySQLConnection:
+def get_db_connection(*, session_read=False) -> mysql.connector.connection.MySQLConnection:
     """Get a connection to the MySQL database.
 
     Reads from required environment variables with no defaults - will raise
@@ -51,7 +51,10 @@ def get_db_connection() -> mysql.connector.connection.MySQLConnection:
         )
 
     try:
+        pool = dict(pool_name="session_reads", pool_size=8, pool_reset_session=False,
+                    autocommit=True) if session_read else {}
         connection = mysql.connector.connect(
+            **pool,
             host=os.getenv("DB_HOST"),
             port=int(os.getenv("DB_PORT", "3306")),
             user=os.getenv("DB_USER"),

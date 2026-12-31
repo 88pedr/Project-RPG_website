@@ -20,6 +20,7 @@ from recuperacao import iniciar, confirmar_codigo, trocar_senha, migrar_contas
 
 sys.path.append(str(Path(__file__).resolve().parents[2]))
 from ATLAS.backend.api import router as router_atlas
+from ATLAS.backend.security import AtlasSecurity
 
 API_PREFIX = "/app"
 
@@ -79,6 +80,7 @@ app.include_router(router_sessao)
 app.include_router(router_ficha)
 app.include_router(router_foto)
 app.include_router(router_atlas)
+app.add_middleware(AtlasSecurity)
 
 
 @app.exception_handler(RequestValidationError)

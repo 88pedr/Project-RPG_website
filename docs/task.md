@@ -136,3 +136,6 @@ A revisão atual não identificou P0 confirmado para o funcionamento local.
 
 
 - [x] BE-08/09 · Visibilidade de pins, exportação e restauração validadas.
+
+
+- [ ] BE-10 · Reduzir p95 de catálogo e pins antes da publicação.
