@@ -121,3 +121,6 @@ A revisão atual não identificou P0 confirmado para o funcionamento local.
   oficiais. **Aceite** · leitura inicial, regras, arquitetura, PRD,
   design, tarefas e memória interligados. **Validação** · checagem local
   de arquivos, links e escopo da alteração. Entrega de 28/12/2026.
+
+- [x] FE-01/02 — Grade e câmera isoladas verificadas em Chromium (src/ATLAS/tests/camera.cjs).
+- [ ] Integrar /app/atlas/web/ e validar com o servidor real.

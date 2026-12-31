@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas mundial</title>
+<style>
+body{margin:0;background:#0e1520;color:#efe5cf;height:100dvh;display:grid;grid-template-rows:auto 1fr auto;font:16px system-ui}
+header,footer,nav{display:flex;align-items:center;gap:10px}
+header,footer{padding:12px 4%;justify-content:space-between;flex-wrap:wrap}
+h1{font:normal 24px Georgia;margin:0}
+button{min-width:44px;height:44px;background:#141d2b;border:1px solid #98754b;color:#efe5cf;font-size:18px;cursor:pointer}
+button:hover{background:#26354a}
+:focus-visible{outline:2px solid #e0bd76;outline-offset:-2px}
+output{min-width:7ch;text-align:center;font-variant-numeric:tabular-nums}
+svg{width:100%;height:100%;min-height:0;touch-action:none;user-select:none;cursor:grab;background:radial-gradient(#213955,#0a101a)}
+svg:active{cursor:grabbing}
+footer{font-size:14px;color:#bcb29d}
+strong{color:#e0bd76}
+</style>
+<header><h1>Atlas mundial</h1>
+<nav aria-label="Câmera">
+<button id="out" aria-label="Reduzir">−</button><output>1×</output><button id="in" aria-label="Ampliar">+</button>
+<button id="fit">Enquadrar</button>
+</nav></header>
+<svg tabindex="0" role="group" aria-label="Mapa mundial" aria-describedby="help" viewBox="0 0 1500 1020">
+<defs>
+<pattern id="grid" width="15" height="10.2" patternUnits="userSpaceOnUse">
+<path d="M15 0H0V10.2" stroke="#83aecc" opacity=".33" fill="none"/>
+</pattern>
+<pattern id="major" width="150" height="102" patternUnits="userSpaceOnUse">
+<rect width="150" height="102" fill="url(#grid)"/>
+<path d="M150 0H0V102" stroke="#c9a255" fill="none"/>
+</pattern>
+</defs>
+<rect width="1500" height="1020" fill="url(#major)" stroke="#c9a255" stroke-width="3"/>
+<g text-anchor="middle" fill="#efe5cf" font-family="Georgia,serif" font-size="49" stroke="#101c2a" stroke-width="8" paint-order="stroke">
+<text x="480" y="310">Central</text><text x="1190" y="240">Demônio</text>
+<text x="860" y="510">Céu</text><text x="315" y="775">Begaritt</text><text x="1120" y="825">Millis</text>
+</g>
+</svg>
+<footer><strong>Grade provisória · 100 × 100</strong><span id="help">Arraste ou use setas/WASD · Zoom com roda, pinça ou +/− · 0 para enquadrar</span></footer>
+<script type="module" src="./camera.js"></script>
+</html>

@@ -38,3 +38,7 @@ decisão mudar, registre a revisão em uma entrada nova.
 - A exposição pública depende de decisões de mídia, ambiente e proteção dos dados. O MVP foi validado localmente.
 - A suíte HTTP versionada e a validação de acessibilidade ainda precisam avançar. O [backlog](task.md) guarda os critérios.
 - O estado de publicação deve ser consultado pelo Git. Na revisão de 28/12, `main` e a referência local `origin/main` apareciam alinhadas. Essa observação não determina quando ocorreu a atualização do remoto.
+
+## 30/12/2026 — Atlas FE-01 e FE-02
+
+Grade SVG temporária e câmera em src/ATLAS/web/. Teste Chromium com geometria simulada em src/ATLAS/tests/camera.cjs. Montagem HTTP pendente.
