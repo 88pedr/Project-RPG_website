@@ -42,3 +42,7 @@ decisão mudar, registre a revisão em uma entrada nova.
 ## 30/12/2026 — Atlas FE-01 e FE-02
 
 Grade SVG temporária e câmera em src/ATLAS/web/. Teste Chromium com geometria simulada em src/ATLAS/tests/camera.cjs. Montagem HTTP pendente.
+
+## 30/12/2026 — FE-03 a FE-05
+
+Seletor, catálogo e cards públicos verificados no Chromium com FastAPI. Veja src/ATLAS/web/README.md.

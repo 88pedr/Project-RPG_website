@@ -12,11 +12,27 @@ const fs = require('node:fs')
         return route.fulfill({ json: Object.fromEntries(Object.entries(schema.properties)
           .map(([key, field]) => [key, field.const])) })
       }
-      const js = route.request().url().endsWith('camera.js')
+      const file = route.request().url().split('/').pop().replace(/^\?campaign_id=demo$/, '')
+      if (file === 'cards.json') return route.fulfill({json:require('../web/cards.json')})
+      if (file.startsWith('sharia?')) return route.fulfill({json:{
+        role:'mestre', master_notes:'<b>Secreto</b>', lore:'Cidade de magia'
+      }})
+      if (file.includes('?')) return route.fulfill({json:{
+        role:'jogador', campaign_id:'demo', master_notes:'Oculto'
+      }})
+      if (file === 'catalog') {
+        const places = Object.fromEntries(Array.from({length:3311}, (_,i) => [i,
+          { name:'Cidade '+i, continent_id:'millis', category:'Cidade' }]))
+        places.sharia = { name:'Sharia', aliases:['Cidade Mágica'], continent_id:'central',
+          category:'Capital', point:{x:.3,y:.2} }
+        return route.fulfill({json:{schema_version:1,geometry_id:'world-v1',places,
+          continents:{central:'Central',millis:'Millis',ceu:'Céu',demonio:'Demônio',begaritt:'Begaritt'}}})
+      }
+      const js = file.endsWith('.js')
       return route.fulfill({ contentType: js ? 'text/javascript' : 'text/html',
-        body: fs.readFileSync('src/ATLAS/web/' + (js ? 'camera.js' : 'index.html')) })
+        body: fs.readFileSync('src/ATLAS/web/' + (js ? file : 'index.html')) })
     })
-    await page.goto('http://atlas.test/app/atlas/web/')
+    await page.goto('http://atlas.test/app/atlas/?campaign_id=demo')
     const map = page.locator('svg')
     const box = () => map.getAttribute('viewBox')
     const frame = () => page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => resolve())))
@@ -56,5 +72,43 @@ const fs = require('node:fs')
       return 90000/(performance.now()-start)
     })
     console.log('PASS camera, RAF/s', fps.toFixed(1))
+    await page.setViewportSize({width:1200,height:800})
+    const boxes = new Set()
+    for (const id of ['central','millis','ceu','demonio','begaritt']) {
+      await page.selectOption('#continent',id)
+      boxes.add(await box())
+    }
+    assert.equal(boxes.size,5)
+    await page.selectOption('#continent','')
+    await page.click('summary')
+    const elapsed = await page.evaluate(() => {
+      const input = document.querySelector('input')
+      input.value = 'magica'
+      const start = performance.now()
+      input.dispatchEvent(new Event('input'))
+      return performance.now()-start
+    })
+    assert.equal(await page.locator('#results').textContent(),'Sharia')
+    await page.selectOption('#category','Cidade')
+    assert.equal(await page.locator('#results button').count(),0)
+    await page.selectOption('#category','Capital')
+    await page.click('#results button')
+    assert.equal(await page.inputValue('#continent'),'central')
+    console.log('PASS catalog, filter ms',elapsed)
+    await page.getByText('<b>Secreto</b>').waitFor()
+    assert.equal(await page.locator('dialog b').count(),0)
+    for (const group of ['Personagem','Território','Capítulo','Momento']) {
+      await page.keyboard.press('Escape')
+      await page.selectOption('#continent','')
+      await page.click('summary')
+      await page.fill('input','')
+      await page.selectOption('#category',group)
+      await Promise.all([page.waitForResponse(r => r.url().includes('/catalog/')),
+        page.locator('#results button').first().click()])
+      await frame()
+      assert.equal(await page.locator('dialog dd').first().textContent(),group)
+      assert.doesNotMatch(await page.locator('dialog').textContent(),/Secreto|Oculto/)
+    }
+    console.log('PASS cards')
   } finally { await browser.close() }
 })()

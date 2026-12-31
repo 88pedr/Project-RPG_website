@@ -124,3 +124,6 @@ A revisão atual não identificou P0 confirmado para o funcionamento local.
 
 - [x] FE-01/02 — Grade e câmera isoladas verificadas em Chromium (src/ATLAS/tests/camera.cjs).
 - [ ] Integrar /app/atlas/web/ e validar com o servidor real.
+
+- [x] FE-03 a FE-05 públicos, cinco tipos no Chromium.
+- [ ] Validar notas em duas sessões reais após recarga.

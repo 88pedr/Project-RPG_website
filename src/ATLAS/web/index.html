@@ -16,8 +16,23 @@ svg{width:100%;height:100%;min-height:0;touch-action:none;user-select:none;curso
 svg:active{cursor:grabbing}
 footer{font-size:14px;color:#bcb29d}
 strong{color:#e0bd76}
+details{position:absolute;top:100%;left:4%;z-index:1;background:#141d2b;border:1px solid #98754b;padding:10px;max-width:85vw}
+header{position:relative}
+summary{cursor:pointer}
+select,input{font:inherit;background:#0e1520;color:inherit;border:1px solid #98754b;padding:8px;max-width:100%}
+details input,details select{display:block;margin:8px 0;width:100%;box-sizing:border-box}
+#results{max-height:30dvh;overflow:auto;display:grid;width:min(310px,75vw)}
+#results button{height:auto;text-align:left;font-size:15px;padding:6px;overflow-wrap:anywhere}
+dialog{box-sizing:border-box;width:min(440px,94vw);max-height:85dvh;background:#141d2b;color:#efe5cf;border:1px solid #c9a255;padding:24px;overflow-wrap:anywhere}
+dialog::backdrop{background:#080d1799}
+dialog form{float:right} h2{font:26px Georgia;margin:6px 54px 22px 0}dt{color:#e0bd76;margin-top:14px}dd{margin:4px 0;white-space:pre-wrap;line-height:1.5}
 </style>
 <header><h1>Atlas mundial</h1>
+<select id="continent" aria-label="Continente"><option value="">Mundo inteiro</option></select>
+<details><summary>Catálogo</summary>
+<input type="search" placeholder="Nome ou apelido" aria-label="Nome ou apelido">
+<select id="category" aria-label="Categoria"><option value="">Todas as categorias</option></select>
+<div role="status">Carregando catálogo…</div><div id="results"></div></details>
 <nav aria-label="Câmera">
 <button id="out" aria-label="Reduzir">−</button><output>1×</output><button id="in" aria-label="Ampliar">+</button>
 <button id="fit">Enquadrar</button>
@@ -38,6 +53,8 @@ strong{color:#e0bd76}
 <text x="860" y="510">Céu</text><text x="315" y="775">Begaritt</text><text x="1120" y="825">Millis</text>
 </g>
 </svg>
+<dialog aria-labelledby="title"><form method="dialog"><button aria-label="Fechar" autofocus>×</button></form><h2 id="title"></h2><dl></dl></dialog>
 <footer><strong>Grade provisória · 100 × 100</strong><span id="help">Arraste ou use setas/WASD · Zoom com roda, pinça ou +/− · 0 para enquadrar</span></footer>
 <script type="module" src="./camera.js"></script>
+<script type="module" src="./catalog.js"></script>
 </html>

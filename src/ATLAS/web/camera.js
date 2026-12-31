@@ -100,3 +100,9 @@ map.onkeydown = e => {
   e.preventDefault()
 }
 draw()
+
+export function frameBounds([left, top, right, bottom]) {
+  viewport.center = { x: (left + right)/2, y: (top + bottom)/2 }
+  viewport.zoom = Math.min(25, .9 / Math.max(right-left, bottom-top))
+  draw()
+}
