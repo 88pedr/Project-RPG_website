@@ -1,6 +1,7 @@
 """FastAPI application with authentication (registration & login)."""
 
 import re
+import sys
 
 from fastapi import BackgroundTasks, FastAPI, HTTPException, Request, Response, status
 from contextlib import asynccontextmanager
@@ -16,6 +17,9 @@ from foto import migrar_fotos, router as router_foto
 from sessao import iniciar_sessao, migrar_sessoes, router as router_sessao
 from db import get_db_connection, init_db, register_user, verify_user
 from recuperacao import iniciar, confirmar_codigo, trocar_senha, migrar_contas
+
+sys.path.append(str(Path(__file__).resolve().parents[2]))
+from ATLAS.backend.api import router as router_atlas
 
 API_PREFIX = "/app"
 
@@ -74,6 +78,7 @@ app.include_router(router_catalogo)
 app.include_router(router_sessao)
 app.include_router(router_ficha)
 app.include_router(router_foto)
+app.include_router(router_atlas)
 
 
 @app.exception_handler(RequestValidationError)
@@ -171,4 +176,8 @@ def index():
 
 
 app.mount("/src/APP", StaticFiles(directory=SITE_DIR / "src" / "APP", html=True, check_dir=False))
+atlas_dir = SITE_DIR / "src" / "ATLAS"
+app.mount("/src/ATLAS/contracts", StaticFiles(directory=atlas_dir / "contracts"))
+if (atlas_dir / "web").is_dir():
+    app.mount("/app/atlas", StaticFiles(directory=atlas_dir / "web", html=True))
 app.mount("/images", StaticFiles(directory=SITE_DIR / "images", check_dir=False))

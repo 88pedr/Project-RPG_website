@@ -1,0 +1,53 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "geometry_id": {
+      "const": "world-v1",
+      "default": "world-v1",
+      "title": "Geometry Id",
+      "type": "string"
+    },
+    "base": {
+      "default": "geographic",
+      "enum": [
+        "geographic",
+        "political"
+      ],
+      "title": "Base",
+      "type": "string"
+    },
+    "cities": {
+      "default": true,
+      "title": "Cities",
+      "type": "boolean"
+    },
+    "borders": {
+      "default": true,
+      "title": "Borders",
+      "type": "boolean"
+    },
+    "routes": {
+      "default": true,
+      "title": "Routes",
+      "type": "boolean"
+    },
+    "party": {
+      "default": true,
+      "title": "Party",
+      "type": "boolean"
+    },
+    "events": {
+      "default": true,
+      "title": "Events",
+      "type": "boolean"
+    }
+  },
+  "title": "LayerConfig",
+  "type": "object"
+}

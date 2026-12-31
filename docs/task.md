@@ -121,3 +121,6 @@ A revisão atual não identificou P0 confirmado para o funcionamento local.
   oficiais. **Aceite** · leitura inicial, regras, arquitetura, PRD,
   design, tarefas e memória interligados. **Validação** · checagem local
   de arquivos, links e escopo da alteração. Entrega de 28/12/2026.
+
+
+- [x] BE-01 · Sete contratos, estrutura modular e rota pública de geometria. Cobertura em `test_atlas.py`.

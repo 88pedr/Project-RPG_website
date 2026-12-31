@@ -253,3 +253,14 @@ O `Dockerfile` monta a wheel Rust, instala dependências Python e serve
 a aplicação como UID/GID `10001`. A pasta `reference/` e o ambiente
 local ficam fora do contexto de build. Consulte [mvp.md](mvp.md) antes de
 executar contra um volume existente.
+
+
+## Atlas · BE-01
+
+GET /app/atlas retorna somente WorldGeometry. Com o frontend instalado,
+GET /app/atlas/ serve a interface. Os sete contratos públicos ficam em
+`/src/ATLAS/contracts/<Modelo>.schema.json`. MapViewport usa center.x e
+center.y normalizados e zoom entre 0.25 e 25. Regras entre registros,
+como isolamento por campaign_id, são verificadas no backend.
+Regenerar na raiz com `PYTHONPATH=src python3 -m ATLAS.backend.models`.
+Verificar com `PYTHONPATH=src/CORE/python python3 -B -m unittest discover -s src/CORE/python/tests -p test_atlas.py -v`.

@@ -1,0 +1,101 @@
+from pathlib import Path
+from typing import Annotated, Literal
+
+from pydantic import BaseModel, ConfigDict, Field, model_validator
+
+DIRECTORY = Path(__file__).resolve().parents[2] / "contracts"
+Unit = Annotated[float, Field(ge=0, le=1)]
+Identifier = Annotated[str, Field(min_length=1, pattern=r"\S")]
+
+
+class Model(BaseModel):
+    model_config = ConfigDict(extra="forbid", strict=True, allow_inf_nan=False, frozen=True)
+
+
+class Point(Model):
+    x: Unit
+    y: Unit
+
+
+class Contract(Model):
+    schema_version: Literal[1] = 1
+    geometry_id: Literal["world-v1"] = "world-v1"
+
+
+class WorldGeometry(Contract):
+    width: Literal[1500] = 1500
+    height: Literal[1020] = 1020
+    origin: Literal["top-left"] = "top-left"
+    coordinates: Literal["normalized"] = "normalized"
+
+
+class MapViewport(Contract):
+    center: Point = Field(default_factory=lambda: Point(x=0.5, y=0.5))
+    zoom: float = Field(default=1, ge=0.25, le=25)
+
+
+class LayerConfig(Contract):
+    base: Literal["geographic", "political"] = "geographic"
+    cities: bool = True
+    borders: bool = True
+    routes: bool = True
+    party: bool = True
+    events: bool = True
+
+
+class Place(Model):
+    name: Identifier
+    continent_id: Identifier
+    point: Point | None = None
+    aliases: list[str] = Field(default_factory=list)
+    lore: str = ""
+    volume_refs: list[str] = Field(default_factory=list)
+
+
+class CanonicalIndex(Contract):
+    source_commit: str = Field(pattern="^[0-9a-f]{40}$")
+    continents: dict[Identifier, Identifier]
+    places: dict[Identifier, Place]
+
+    @model_validator(mode="after")
+    def validate_continents(self):
+        if any(p.continent_id not in self.continents for p in self.places.values()):
+            raise ValueError("Continente desconhecido")
+        return self
+
+
+class CampaignRecord(Contract):
+    campaign_id: Identifier
+    revision: int = Field(ge=0)
+
+
+class PartyPosition(CampaignRecord):
+    point: Point
+    place_id: Identifier | None = None
+
+
+class Pin(CampaignRecord):
+    id: Identifier
+    title: Identifier
+    point: Point
+    markdown: str = ""
+    visibility: Literal["master", "players"] = "master"
+
+
+class CampaignState(CampaignRecord):
+    party: PartyPosition | None = None
+    pins: list[Pin] = Field(default_factory=list)
+
+    @model_validator(mode="after")
+    def validate_membership(self):
+        if self.party and self.party.campaign_id != self.campaign_id:
+            raise ValueError("Grupo de outra campanha")
+        if any(pin.campaign_id != self.campaign_id for pin in self.pins):
+            raise ValueError("Pin de outra campanha")
+        if len({pin.id for pin in self.pins}) != len(self.pins):
+            raise ValueError("Pin duplicado")
+        return self
+
+
+CONTRACTS = (WorldGeometry, CanonicalIndex, MapViewport, LayerConfig,
+             CampaignState, PartyPosition, Pin)
