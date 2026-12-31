@@ -1,0 +1,128 @@
+- id: "v12-01"
+  title:
+    en-US: "Chapter 1 · Arrival"
+    pt-BR: "Capítulo 1 · Chegada"
+  moment: "rapan-reunion-at-the-inn"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 1 · Geese leads Rudeus and Elinalise from the guild to the inn where Paul’s party is staying."
+- id: "v12-02"
+  title:
+    en-US: "Chapter 2 · Confirming the Situation"
+    pt-BR: "Capítulo 2 · Confirmando a Situação"
+  moment: "rapan-labyrinth-planning"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 2 · The group studies the guidebook at the inn and decides who will enter the labyrinth and who will provide support."
+- id: "v12-03"
+  title:
+    en-US: "Chapter 3 · Entering the Labyrinth"
+    pt-BR: "Capítulo 3 · Entrando no Labirinto"
+  moment: "teleportation-labyrinth-first-descent"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 3 · The expedition enters the cave and uses the mapped circles to reach the third floor."
+- id: "v12-04"
+  title:
+    en-US: "Chapter 4 · Her Emotional Perspective"
+    pt-BR: "Capítulo 4 · A Perspectiva Emocional Dela"
+  moment: "teleportation-labyrinth-roxy-rescue"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 4 · Roxy recounts being trapped and meets Rudeus in the labyrinth."
+- id: "v12-05"
+  title:
+    en-US: "Chapter 5 · The Indomitable Magician"
+    pt-BR: "Capítulo 5 · O Mago é Implacável"
+  moment: "rapan-roxy-recovers"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 5 · Roxy recovers at the inn and joins the preparations for another expedition."
+- id: "v12-06"
+  title:
+    en-US: "Chapter 6 · Easy as Pie"
+    pt-BR: "Capítulo 6 · Moleza"
+  moment: "teleportation-labyrinth-deeper-floors"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 6 · With Roxy, the group maps the third floor and reaches the stone corridors of the fourth floor."
+- id: "v12-07"
+  title:
+    en-US: "Chapter 7 · The Magic Circles on the Sixth Floor"
+    pt-BR: "Capítulo 7 · Os Círculos Mágicos do Sexto Piso"
+  moment: "teleportation-labyrinth-sixth-floor"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 7 · The expedition explores the sixth floor and searches for a route beyond the apparent dead end."
+- id: "v12-08"
+  title:
+    en-US: "Chapter 8 · The Guardian of the Teleportation Labyrinth"
+    pt-BR: "Capítulo 8 · O Guardião do Labirinto de Teletransporte"
+  moment: "teleportation-labyrinth-guardian"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 8 · The group follows a hidden route and finds Zenith in the chamber guarded by the hydra."
+- id: "v12-09"
+  title:
+    en-US: "Chapter 9 · Mortal Combat"
+    pt-BR: "Capítulo 9 · Combate Mortal"
+  moment: "teleportation-labyrinth-final-battle"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 9 · The expedition returns to the guardian’s chamber and confronts the hydra."
+- id: "v12-10"
+  title:
+    en-US: "Chapter 10 · Parents"
+    pt-BR: "Capítulo 10 · Pais"
+  moment: "rapan-zenith-awakens"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 10 · After the survivors return to Rapan, Zenith awakens while Rudeus and Lilia keep watch."
+- id: "v12-11"
+  title:
+    en-US: "Chapter 11 · Looking Ahead"
+    pt-BR: "Capítulo 11 · Seguindo em Frente"
+  moment: "rapan-companions-gather"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 11 · Elinalise, Geese, Talhand and Roxy discuss how to help Rudeus while they are staying in Rapan."
+- id: "v12-12"
+  title:
+    en-US: "Chapter 12 · Let’s Go Home"
+    pt-BR: "Capítulo 12 · Vamos Para Casa"
+  moment: "begaritt-return-to-the-ruins"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 12 · The travelers cross from Rapan through Bazaar and reach the desert ruins on their way home."
+- id: "v12-13"
+  title:
+    en-US: "Chapter 13 · Return"
+    pt-BR: "Capítulo 13 · Retorno"
+  moment: "sharia-greyrat-homecoming"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 13 · Rudeus reaches home in the snow and finds Aisha and Sylphiette. Elinalise and Roxy follow him to the door."
+- id: "v12-14"
+  title:
+    en-US: "Chapter 14 · Report"
+    pt-BR: "Capítulo 14 · Relatório"
+  moment: "sharia-begaritt-report"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 14 · The family and the traveling party gather at the Greyrat house to hear what happened in Begaritt."
+- id: "v12-15"
+  title:
+    en-US: "Chapter 15 · Carnage"
+    pt-BR: "Capítulo 15 · Massacre"
+  moment: "sharia-family-conversation"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 15 · After the report, the family stays at the house to talk about Roxy joining their household."
+- id: "v12-16"
+  title:
+    en-US: "Chapter 16 · Before the Grave"
+    pt-BR: "Capítulo 16 · Diante do Túmulo Dele"
+  moment: "sharia-visit-to-pauls-grave"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 16 · The day after Lucy is born, Rudeus visits the cemetery on the outskirts of Sharia."

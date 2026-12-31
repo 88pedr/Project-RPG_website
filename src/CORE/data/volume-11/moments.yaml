@@ -1,0 +1,136 @@
+- id: "sharia-sisters-breakfast"
+  order: 1120
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 11, EPUB ch. 1 · Rudeus is in Sharia with his sisters after Ruijerd has left. The chronology places their settlement in K423."
+- id: "ranoa-norn-moves-in"
+  order: 1130
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 2 · The move follows the entrance test and takes place before the month mentioned in chapter 3."
+- id: "ranoa-ginger-rejoins-zanoba"
+  order: 1140
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB interlude «Master/Servant Relations» · The laboratory encounter follows Ginger’s arrival in Sharia. The opening flashback describes an earlier experiment before chapter 10 of volume 10."
+- id: "ranoa-dormitory-investigation"
+  order: 1150
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 3 · The special students gather about a month after Norn starts living in the dormitory."
+- id: "ranoa-norn-classroom-inquiry"
+  order: 1160
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 4 · The news reaches Rudeus a few days after the end of chapter 3."
+- id: "ranoa-norn-reconciliation"
+  order: 1170
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 5 · Norn recounts the same period and describes her reconciliation with Rudeus in the dormitory."
+- id: "sharia-aisha-market"
+  order: 1180
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 6 · A further month has passed and Rudeus says his second summer in Ranoa is beginning."
+- id: "sharia-decision-for-begaritt"
+  order: 1190
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 7 · The decision comes four days after Geese’s letter and two months after the news about Sylphiette’s pregnancy."
+- id: "ranoa-teleportation-map"
+  order: 1200
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 8 · Nanahoshi shares her map after Rudeus decides to go and before he leaves Sharia."
+- id: "sharia-southwest-ruins"
+  order: 1210
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 9 · Rudeus and Elinalise reach the forest after five days on the road from Sharia."
+- id: "begaritt-ruins-arrival"
+  order: 1220
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 10 · The travelers reach Begaritt directly from the ruins and rest there that night."
+- id: "begaritt-desert-traverse"
+  order: 1230
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 11 · They walk north from the desert ruins, starting the morning after their first night in Begaritt."
+- id: "begaritt-bazaar-in-sight"
+  order: 1240
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 12 · The two see Bazaar on their seventh day on the continent."
+- id: "bazar-galban-agreement"
+  order: 1250
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 13 · They enter Bazaar on their eighth day in Begaritt and make arrangements at the market the following morning."
+- id: "begaritt-galban-caravan"
+  order: 1260
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 14 · Galban’s caravan sets out east of Bazaar to join the northbound road, before the halfway oasis."
+- id: "sharia-norn-millis-church"
+  order: 1270
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB extra chapter «Norn and the Millis Church» · Norn discovers the church about a month after Rudeus leaves Sharia, before the roughly six-week journey to Rapan ends."
+- id: "rapan-caravan-arrival"
+  order: 1280
+  date:
+    kind: "year"
+    year: 423
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 14 · Rapan is about a month north of Bazaar. The caravan arrives two weeks after the halfway oasis."

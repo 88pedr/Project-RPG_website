@@ -1,0 +1,70 @@
+- place: "ranoa-academy"
+  description:
+    en-US: "Samson introduces Roxy as the special class’s assistant instructor. The university plans for her to take over the class the following year."
+    pt-BR: "Samson apresenta Roxy como professora assistente da Classe Especial. A universidade planeja que ela assuma a turma no ano seguinte."
+  from: "ranoa-roxy-special-class"
+  through: "sharia-royal-pilgrimage-meeting"
+  revealed: "v13-02"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
+    locator: "Vol. 13, EPUB ch. 2 · Samson explains the handover at the first special class of Rudeus’s third year."
+- place: "sharia-greyrat-house"
+  description:
+    en-US: "Aisha keeps a garden in the yard, where Zenith helps her tend the plants. Aisha’s young treant joins the household alongside Dillo."
+    pt-BR: "Aisha cuida de um jardim no quintal, onde Zenith a ajuda com as plantas. O ente jovem de Aisha passa a viver com a família, ao lado de Tu."
+  from: "sharia-aisha-adopts-treant"
+  through: "chaos-breaker-nanahoshi-recovery"
+  revealed: "v13-04"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
+    locator: "Vol. 13, EPUB ch. 4 · Rudeus sees Aisha’s garden, learns how Zenith helps, and allows the treant to stay."
+- place: "sharia-millis-church"
+  description:
+    en-US: "Sharia’s Millis church hosts weddings. Guests sit in rows before the sanctuary, with close relatives and prominent guests seated at the front."
+    pt-BR: "A igreja de Millis em Sharia celebra casamentos. Os convidados ficam em fileiras diante do santuário, com parentes próximos e convidados de destaque na frente."
+  from: "sharia-cliff-elinalise-wedding"
+  through: "sharia-summoning-celebration"
+  revealed: "v13-07"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
+    locator: "Vol. 13, EPUB ch. 7 · Rudeus describes the arrangement of the church and the wedding ceremony."
+- place: "sharia"
+  description:
+    en-US: "During the harvest season, traders crowd the streets of Sharia. Residents light fires outside and share stew and drinks."
+    pt-BR: "Na época da colheita, mercadores enchem as ruas de Sharia. Os moradores acendem fogueiras e compartilham ensopados e bebidas."
+  from: "sharia-harvest-market"
+  through: "sharia-sisters-birthday-party"
+  revealed: "v13-08"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
+    locator: "Vol. 13, EPUB ch. 8 · Rudeus describes the seasonal gathering during the shopping trip."
+- place: "ranoa-academy"
+  description:
+    en-US: "The university holds graduation indoors. Seventh-year graduates receive diplomas in the auditorium, and the student council has a reserved section."
+    pt-BR: "A universidade realiza a formatura em recinto fechado. Os formandos do sétimo ano recebem seus diplomas no auditório, e o conselho estudantil tem uma seção reservada."
+  from: "ranoa-linia-pursena-graduation"
+  through: "ranoa-linia-pursena-graduation"
+  revealed: "v13-11"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
+    locator: "Vol. 13, EPUB ch. 11 · The chapter describes the stage, the graduating class and the seating inside the auditorium."
+- place: "ranoa-academy"
+  description:
+    en-US: "In a university research room, Nanahoshi and her collaborators succeed in summoning a seedless watermelon from another world."
+    pt-BR: "Em uma sala de pesquisa da universidade, Nanahoshi e seus colaboradores conseguem invocar uma melancia sem sementes de outro mundo."
+  from: "ranoa-seedless-watermelon"
+  through: "sharia-summoning-celebration"
+  revealed: "v13-12"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
+    locator: "Vol. 13, EPUB ch. 12 · They run the test on campus and identify the fruit as seedless later that day."
+- place: "holy-land-of-swords"
+  description:
+    en-US: "The Sword Sanctuary has several training halls, with Gal Farion receiving visitors in the main hall. Practitioners of the Water God Style come here to train with his students."
+    pt-BR: "O Santuário da Espada tem várias salas de treinamento, e Gal Farion recebe visitantes no salão principal. Praticantes do Estilo Deus da Água vêm treinar com seus alunos."
+  from: "sword-sanctuary-reida-visit"
+  through: "sharia-summoning-celebration"
+  revealed: "v13-extra"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-13/"
+    locator: "Vol. 13, EPUB extra chapter «Sharpening the Mad Dog’s Sword» · Reida and Isolde pass through the training grounds and meet Gal Farion."

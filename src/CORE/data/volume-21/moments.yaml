@@ -1,0 +1,78 @@
+- id: "millishion-geese-tavern"
+  order: 2460
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-21/"
+    locator: "Vol. 21, EPUB ch. 1 · Rudeus and Aisha find Geese at a tavern in the Adventurers’ District. He says a Latria servant took Zenith."
+- id: "millishion-zenith-appeal"
+  order: 2470
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-21/"
+    locator: "Vol. 21, EPUB ch. 2 · Rudeus appeals to the Pope with Cliff present, then discusses the case with Therese and the Blessed Child at the church headquarters."
+- id: "millishion-temple-knights-inquisition"
+  order: 2480
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-21/"
+    locator: "Vol. 21, EPUB ch. 3 · Therese and the Guardians of Anastasia surround Rudeus in the church garden. The Blessed Child waits by the inner sanctuary."
+- id: "millishion-latria-negotiation-entry"
+  order: 2490
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-21/"
+    locator: "Vol. 21, EPUB ch. 4 · Carlisle escorts Rudeus and the Blessed Child to the council room. Rudeus finds Cliff, the Pope, Claire and Zenith waiting there."
+- id: "millishion-latria-council"
+  order: 2500
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-21/"
+    locator: "Vol. 21, EPUB ch. 5 · Cliff introduces the parties assembled at headquarters, including Cardinal Leblanc and the Cathedral Knights, before Zenith intervenes."
+- id: "millishion-latria-reconciliation"
+  order: 2510
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-21/"
+    locator: "Vol. 21, EPUB ch. 6 · After the account of Claire’s past, the scene returns to the council. Rudeus puts forward his terms and asks to rejoin the Latria family."
+- id: "millishion-zenith-memory-examination"
+  order: 2520
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-21/"
+    locator: "Vol. 21, EPUB ch. 7 · The Blessed Child examines Zenith’s memories at church headquarters after the parties reach an agreement."
+- id: "millishion-cliff-farewell"
+  order: 2530
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-21/"
+    locator: "Vol. 21, EPUB ch. 8 · About a month after the settlement, Rudeus leaves Millishion. He presents Eris to Claire, prepares to take Zenith back and says goodbye to Cliff."
+- id: "millishion-therese-matchmaking"
+  order: 2535
+  date:
+    kind: "unknown"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-21/"
+    locator: "Vol. 21, EPUB extra 2 · After the reconciliation, Claire introduces Therese to Dusklight Morchite, a knight Therese recognizes by his guard alias."
+- id: "northern-geese-snow-dragon-ravine"
+  order: 2538
+  date:
+    kind: "unknown"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-21/"
+    locator: "Vol. 21, EPUB extra 3 · Geese travels north past the first snow to a ravine where he speaks to a swordsman who has killed a Snow Dragon."

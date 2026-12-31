@@ -1,0 +1,49 @@
+- place: "ratakia"
+  description:
+    en-US: "Mercenaries gather in the tense capital as war approaches."
+    pt-BR: "Mercenários se concentram na capital com a aproximação da guerra."
+  from: "ratakia-zanoba-return"
+  through: "fort-karon-ginger-message"
+  revealed: "v19-03"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 3 · Rudeus notices the anxious crowds and hired soldiers on arrival."
+- place: "fort-karon"
+  description:
+    en-US: "A small garrison prepares to slow the Bista army."
+    pt-BR: "Uma pequena guarnição se prepara para atrasar o exército de Bista."
+  from: "fort-karon-zanoba-arrival"
+  through: "fort-karon-defenses"
+  revealed: "v19-05"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 5 · Garrick briefs Zanoba and the group organizes the defenses."
+- place: "fort-karon"
+  description:
+    en-US: "The garrison turns back the attack and Zanoba takes a royal hostage."
+    pt-BR: "A guarnição repele o ataque e Zanoba captura um refém da família real de Bista."
+  from: "fort-karon-battle"
+  through: "fort-karon-ginger-message"
+  revealed: "v19-07"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 7 · The mages defend the walls while Zanoba captures the enemy leader."
+- place: "ratakia"
+  description:
+    en-US: "Rebel troops surround the palace. Randolph guards the entrance to Pax’s chambers."
+    pt-BR: "Tropas rebeldes cercam o palácio. Randolph guarda a entrada dos aposentos de Pax."
+  from: "ratakia-palace-siege"
+  through: "ratakia-pax-final-confrontation"
+  revealed: "v19-09"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 9 · The group sees the rebel encampment from the palace."
+- place: "ratakia"
+  description:
+    en-US: "General Jade announces that his nephew should take the throne."
+    pt-BR: "O general Jade anuncia que seu sobrinho deve assumir o trono."
+  from: "ratakia-pax-aftermath"
+  revealed: "v19-11"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 11 · Rudeus hears the general’s declaration in the capital."

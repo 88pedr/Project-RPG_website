@@ -1,0 +1,95 @@
+- id: "sharia-biheiril-strategy"
+  order: 2790
+  date:
+    kind: "year"
+    year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB ch. 1 · Orsted, the Greyrats and Zanoba plan the Biheiril investigation. Sándor and Dohga bring equipment and orders from Ariel to the Sharia office."
+- id: "irel-rudeus-arrival"
+  order: 2800
+  date:
+    kind: "year"
+    year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB ch. 2 · Rudeus, Sándor and Dohga arrive in the Second City. In a tavern run by an ogre, they gather information and discover soy sauce."
+- id: "earthwyrm-ravine-superd-scout"
+  order: 2810
+  date:
+    kind: "year"
+    year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB ch. 3 · The three search west of Irel, cross the Earthwyrm Ravine and meet a Superd who offers to take them to Ruijerd."
+- id: "superd-village-ruijerd-reunion"
+  order: 2820
+  date:
+    kind: "year"
+    year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB ch. 4 · The scout guides the party to the village, where the chief receives them and Rudeus is reunited with Ruijerd."
+- id: "superd-village-vita-defeat"
+  order: 2830
+  date:
+    kind: "year"
+    year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB ch. 5 · Vita’s illusions end after Raxos’s ring takes effect. The confrontation happens while Rudeus and Ruijerd are at the Superd settlement."
+- id: "superd-village-cliff-arrives"
+  order: 2840
+  date:
+    kind: "year"
+    year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB ch. 6 · After the illness worsens, Cliff answers Rudeus’s summons and arrives with Norn. Dohga and Sándor help with the response at the settlement."
+- id: "superd-village-sokas-treatment"
+  order: 2850
+  date:
+    kind: "year"
+    year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB ch. 7 · Cliff treats the sick Superd with an infusion of Sokas leaves. Norn helps Ruijerd and Orsted discusses the results with Rudeus."
+- id: "sharia-norn-cliff-departure"
+  order: 2835
+  date:
+    kind: "year"
+    year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB interlude 1 · Before traveling to the Superd settlement, Cliff brings news of Ruijerd to Norn, who has been caring for Lucie in Sharia."
+- id: "divine-continent-vita-recruitment"
+  order: 2748
+  date:
+    kind: "unknown"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB interlude 2 · After Vita hides in the Hell Labyrinth on the Divine Continent, Geese enters the guardian’s chamber and recruits him for the Biheiril operation."
+- id: "biheiril-king-superd-audience"
+  order: 2880
+  date:
+    kind: "year"
+    year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB ch. 8 · Zanoba, Juliette and Ginger receive Rudeus in the capital. After hearing his appeal for the Superd, the king sends two soldiers to investigate."
+- id: "earthwyrm-ravine-rudeus-ambush"
+  order: 2890
+  date:
+    kind: "year"
+    year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB ch. 9 · On the road back from the Superd village, the two soldiers reveal themselves as Gall and Alexander and attack Rudeus on the bridge."
+- id: "sharia-biheiril-links-severed"
+  order: 2900
+  date:
+    kind: "year"
+    year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-24/"
+    locator: "Vol. 24, EPUB ch. 10 · An ogre destroys the Sharia office while Faria is on duty. Roxy and Eris discover the broken links near Heirul, and Zanoba’s team leaves from the capital."

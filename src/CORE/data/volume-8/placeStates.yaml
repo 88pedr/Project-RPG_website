@@ -1,0 +1,38 @@
+- place: "pipin"
+  description:
+    en-US: "An adventuring base in Basherant. Snow makes travel difficult in winter, and Rudeus waits for the thaw before leaving for Ranoa."
+    pt-BR: "Uma base de aventureiros em Basherant. A neve dificulta as viagens no inverno, e Rudeus espera o degelo para partir rumo a Ranoa."
+  from: "pipin-university-invitation"
+  revealed: "v8-01"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-8/"
+    locator: "Vol. 8, EPUB ch. 1 · Rudeus stays in the town through the winter after receiving the invitation"
+- place: "sharia"
+  description:
+    en-US: "The Mages’ Guild stands at the center of Ranoa’s magic city. The university, inns and workshops occupy distinct districts."
+    pt-BR: "A Guilda dos Magos fica no centro da cidade mágica de Ranoa. A universidade, as hospedarias e as oficinas ocupam distritos distintos."
+  from: "ranoa-entrance-exam"
+  through: "ranoa-magic-research-routine"
+  revealed: "v8-02"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-8/"
+    locator: "Vol. 8, EPUB ch. 2 · Rudeus surveys the city and its districts after arriving with Elinalise"
+- place: "ranoa-academy"
+  description:
+    en-US: "The campus has lecture and research buildings, a library and dormitories. Special students can choose which classes to attend and pursue their own research."
+    pt-BR: "O campus tem prédios de aulas e pesquisa, biblioteca e dormitórios. Alunos especiais podem escolher as aulas que frequentam e conduzir suas próprias pesquisas."
+  from: "ranoa-entrance-exam"
+  through: "ranoa-sylphiette-sees-couple"
+  revealed: "v8-02"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-8/"
+    locator: "Vol. 8, EPUB ch. 2 · Jenius explains the special student arrangement, and Rudeus explores the campus"
+- place: "ogre-island"
+  description:
+    en-US: "An island east of Biheiril where the Ogre God leads the local tribe. The villagers gather to bid a longtime guest farewell."
+    pt-BR: "Uma ilha a leste de Biheiril onde o Deus Ogro lidera a tribo local. Os moradores se reúnem para se despedir de um hóspede de longa data."
+  from: "ogre-island-departure"
+  revealed: "v8-epilogue"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-8/"
+    locator: "Vol. 8, EPUB epilogue · The epilogue describes the island and the tribe’s farewell to its guest"

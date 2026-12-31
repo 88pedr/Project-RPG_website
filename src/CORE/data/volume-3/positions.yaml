@@ -1,0 +1,688 @@
+- character: "rowin"
+  certainty: "estimated"
+  target: "area"
+  geometry: "migurd-surroundings"
+  from: "rikarisu-road"
+  through: "east-port-dragon-meat"
+  revealed: "v3-05"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, chs. 3–5 · Rowin lives in the Migurd village and stands watch with Rokkus, the village elder, when the party leaves
+  reason:
+    en-US: Rowin and Rokkus live and keep watch in the Migurd village. Their position after the group sets off is estimated from those duties.
+    pt-BR: Rowin e Rokkus moram na vila dos Migurd e ajudam na vigia. A rotina deles sustenta a estimativa depois que o grupo segue viagem.
+- character: "rokkus"
+  certainty: "estimated"
+  target: "area"
+  geometry: "migurd-surroundings"
+  from: "rikarisu-road"
+  through: "east-port-dragon-meat"
+  revealed: "v3-05"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, chs. 3–5 · Rowin lives in the Migurd village and stands watch with Rokkus, the village elder, when the party leaves
+  reason:
+    en-US: Rowin and Rokkus live and keep watch in the Migurd village. Their position after the group sets off is estimated from those duties.
+    pt-BR: Rowin e Rokkus moram na vila dos Migurd e ajudam na vigia. A rotina deles sustenta a estimativa depois que o grupo segue viagem.
+- character: "nokopara"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "rikarisu-guild"
+  revealed: "v3-07"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, ch. 7 · Nokopara confronts the new arrivals at the Rikarisu guild
+- character: "nokopara"
+  certainty: "estimated"
+  target: "area"
+  geometry: "rikarisu-surroundings"
+  from: "rikarisu-inn"
+  through: "east-port-dragon-meat"
+  revealed: "v3-07"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, ch. 7 · Nokopara is a regular at the Rikarisu guild
+  reason:
+    en-US: Nokopara is known at the Rikarisu guild. That is the basis for estimating his location in or near the city between encounters.
+    pt-BR: Nokopara frequenta a guilda de Rikarisu. Essa rotina sustenta a estimativa na região da cidade entre os encontros.
+- character: "meicel"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "pet-investigation"
+  revealed: "v3-09"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, ch. 9 · Meicel hires Dead End to find her pet from her home in Rikarisu
+- character: "meicel"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "pet-reward"
+  revealed: "v3-10"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, ch. 10 · Dead End returns the missing pet to Meicel at her house in Rikarisu
+- character: "meicel"
+  certainty: "estimated"
+  target: "area"
+  geometry: "rikarisu-surroundings"
+  from: "p-hunter-arrangement"
+  through: "east-port-dragon-meat"
+  revealed: "v3-09"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, ch. 9 · Meicel is a child who lives in Rikarisu
+  reason:
+    en-US: Meicel lives in Rikarisu. Her home supports an estimate in the city or its vicinity.
+    pt-BR: Meicel mora em Rikarisu. A moradia sustenta a estimativa na cidade ou nos arredores.
+- character: "nokopara"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "pet-reward"
+  revealed: "v3-10"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, ch. 10 · Nokopara speaks to Rudeus at the guild after the party turns in the pet job
+- character: "jalil"
+  certainty: "estimated"
+  target: "area"
+  geometry: "rikarisu-surroundings"
+  from: "petrified-forest-job"
+  revealed: "v3-12"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, chs. 11–13 · Jalil and Vizquel trade jobs with Dead End and carry them out in and around Rikarisu
+  reason:
+    en-US: Jalil and Vizquel work local guild jobs in and around Rikarisu. Their exact whereabouts while Dead End is away from the city are unknown.
+    pt-BR: Jalil e Vizquel fazem serviços da guilda em Rikarisu e nos arredores. A rotina sustenta a estimativa enquanto o outro grupo está fora da cidade.
+- character: "vizquel"
+  certainty: "estimated"
+  target: "area"
+  geometry: "rikarisu-surroundings"
+  from: "petrified-forest-job"
+  revealed: "v3-12"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, chs. 11–13 · Jalil and Vizquel trade jobs with Dead End and carry them out in and around Rikarisu
+  reason:
+    en-US: Jalil and Vizquel work local guild jobs in and around Rikarisu. Their exact whereabouts while Dead End is away from the city are unknown.
+    pt-BR: Jalil e Vizquel fazem serviços da guilda em Rikarisu e nos arredores. A rotina sustenta a estimativa enquanto o outro grupo está fora da cidade.
+- character: "jalil"
+  certainty: "estimated"
+  target: "area"
+  geometry: "rikarisu-surroundings"
+  from: "depart-rikarisu"
+  revealed: "v3-14"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, chs. 13–14 · Jalil and Vizquel last appear in Rikarisu; Dead End has been traveling for three days
+  reason:
+    en-US: Jalil and Vizquel were last seen working in Rikarisu shortly before Dead End left. Their local work is the basis for the estimate.
+    pt-BR: Jalil e Vizquel trabalhavam em Rikarisu pouco antes da partida do grupo de Rudeus. Os serviços na cidade sustentam a estimativa.
+- character: "vizquel"
+  certainty: "estimated"
+  target: "area"
+  geometry: "rikarisu-surroundings"
+  from: "depart-rikarisu"
+  revealed: "v3-14"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, chs. 13–14 · Jalil and Vizquel last appear in Rikarisu; Dead End has been traveling for three days
+  reason:
+    en-US: Jalil and Vizquel were last seen working in Rikarisu shortly before Dead End left. Their local work is the basis for the estimate.
+    pt-BR: Jalil e Vizquel trabalhavam em Rikarisu pouco antes da partida do grupo de Rudeus. Os serviços na cidade sustentam a estimativa.
+- character: "kurt"
+  certainty: "confirmed"
+  target: "area"
+  geometry: "petrified-forest"
+  from: "petrified-forest-job"
+  revealed: "v3-12"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, ch. 12 · Kurt leads his party on an egg-collection job at the Petrified Forest
+- character: "blaze"
+  certainty: "confirmed"
+  target: "area"
+  geometry: "petrified-forest"
+  from: "petrified-forest-job"
+  revealed: "v3-12"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, ch. 12 · Blaze leads his party to hunt white-fanged snakes at the Petrified Forest
+- character: "eris"
+  certainty: "estimated"
+  target: "area"
+  geometry: "demon-continent"
+  from: "calamity-landings"
+  revealed: "v3-01"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, ch. 1 · Rudeus is holding Eris during the flight, and learns where he landed
+  reason:
+    en-US: Rudeus holds Eris during the flight. The first chapter identifies the continent for Rudeus and suggests that Eris arrived with him.
+    pt-BR: Rudeus segura Eris durante o voo. O primeiro capítulo identifica o continente para Rudeus e sugere que Eris chegou com ele.
+- character: "eris"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "p-hunter-arrangement"
+  revealed: "v3-11"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, ch. 11 · All three members of Dead End enter the guild with Jalil and Vizquel before leaving through the city gate
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "area"
+  geometry: "demon-continent"
+  from: "calamity-landings"
+  revealed: "v3-01"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 1 · The Man-God tells Rudeus on which continent he landed
+- character: "eris"
+  certainty: "confirmed"
+  target: "area"
+  geometry: "biegoya"
+  from: "ruijerd-camp"
+  revealed: "v3-02"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 2 · Ruijerd confirms the party is in the northeast of the continent
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "area"
+  geometry: "biegoya"
+  from: "ruijerd-camp"
+  revealed: "v3-02"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 2 · Ruijerd confirms the party is in the northeast of the continent
+- character: "ruijerd"
+  certainty: "confirmed"
+  target: "area"
+  geometry: "biegoya"
+  from: "ruijerd-camp"
+  revealed: "v3-02"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 2 · Ruijerd confirms the party is in the northeast of the continent
+- character: "eris"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "migurd"
+  from: "migurd-arrival"
+  revealed: "v3-03"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 3 · The three are admitted to the Migurd village
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "migurd"
+  from: "migurd-arrival"
+  revealed: "v3-03"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 3 · The three are admitted to the Migurd village
+- character: "ruijerd"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "migurd"
+  from: "migurd-arrival"
+  revealed: "v3-03"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 3 · The three are admitted to the Migurd village
+- character: "eris"
+  certainty: "estimated"
+  target: "area"
+  geometry: "rikarisu-corridor"
+  from: "rikarisu-road"
+  revealed: "v3-05"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapters 5–6 · Three days of travel from the Migurd village to Rikarisu
+  reason:
+    en-US: The three travel from the Migurd village to Rikarisu in three days. The chapter gives no exact route.
+    pt-BR: O trio viaja da vila dos Migurd a Rikarisu em três dias. O capítulo não informa o trajeto exato.
+- character: "rudeus"
+  certainty: "estimated"
+  target: "area"
+  geometry: "rikarisu-corridor"
+  from: "rikarisu-road"
+  revealed: "v3-05"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapters 5–6 · Three days of travel from the Migurd village to Rikarisu
+  reason:
+    en-US: The three travel from the Migurd village to Rikarisu in three days. The chapter gives no exact route.
+    pt-BR: O trio viaja da vila dos Migurd a Rikarisu em três dias. O capítulo não informa o trajeto exato.
+- character: "ruijerd"
+  certainty: "estimated"
+  target: "area"
+  geometry: "rikarisu-corridor"
+  from: "rikarisu-road"
+  revealed: "v3-05"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapters 5–6 · Three days of travel from the Migurd village to Rikarisu
+  reason:
+    en-US: The three travel from the Migurd village to Rikarisu in three days. The chapter gives no exact route.
+    pt-BR: O trio viaja da vila dos Migurd a Rikarisu em três dias. O capítulo não informa o trajeto exato.
+- character: "eris"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "rikarisu-arrival"
+  revealed: "v3-06"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 6 · The party enters the city and buys supplies
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "rikarisu-arrival"
+  revealed: "v3-06"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 6 · The party enters the city and buys supplies
+- character: "ruijerd"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "rikarisu-arrival"
+  revealed: "v3-06"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 6 · The party enters the city and buys supplies
+- character: "eris"
+  certainty: "confirmed"
+  target: "area"
+  geometry: "demon-continent"
+  from: "calamity-landings"
+  revealed: "v3-02"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 2 · Ruijerd identifies the continent on which he found Eris and Rudeus
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "migurd"
+  from: "migurd-agreement"
+  revealed: "v3-04"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 4 · The travellers meet with the Migurd village elder
+- character: "eris"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "migurd"
+  from: "migurd-agreement"
+  revealed: "v3-04"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 4 · The travellers meet with the Migurd village elder
+- character: "ruijerd"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "migurd"
+  from: "migurd-agreement"
+  revealed: "v3-04"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 4 · The travellers meet with the Migurd village elder
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "rikarisu-guild"
+  revealed: "v3-07"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 7 · The group registers with the guild in Rikarisu
+- character: "eris"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "rikarisu-guild"
+  revealed: "v3-07"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 7 · The group registers with the guild in Rikarisu
+- character: "ruijerd"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "rikarisu-guild"
+  revealed: "v3-07"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 7 · The group registers with the guild in Rikarisu
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "rikarisu-inn"
+  revealed: "v3-08"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 8 · The group spends the night at an inn in Rikarisu
+- character: "eris"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "rikarisu-inn"
+  revealed: "v3-08"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 8 · The group spends the night at an inn in Rikarisu
+- character: "ruijerd"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "rikarisu-inn"
+  revealed: "v3-08"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 8 · The group spends the night at an inn in Rikarisu
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "pet-investigation"
+  revealed: "v3-09"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 9 · The group investigates the missing pets in Rikarisu
+- character: "eris"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "pet-investigation"
+  revealed: "v3-09"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 9 · The group investigates the missing pets in Rikarisu
+- character: "ruijerd"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "pet-investigation"
+  revealed: "v3-09"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 9 · The group investigates the missing pets in Rikarisu
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "pet-reward"
+  revealed: "v3-10"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 10 · The group reports the completed job at the Rikarisu guild
+- character: "eris"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "pet-reward"
+  revealed: "v3-10"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 10 · The group reports the completed job at the Rikarisu guild
+- character: "ruijerd"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "pet-reward"
+  revealed: "v3-10"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 10 · The group reports the completed job at the Rikarisu guild
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "p-hunter-arrangement"
+  revealed: "v3-11"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 11 · Rudeus meets Vizquel and Jalil to trade guild jobs
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "area"
+  geometry: "petrified-forest"
+  from: "petrified-forest-job"
+  revealed: "v3-12"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 12 · The group takes a job in the Petrified Forest
+- character: "eris"
+  certainty: "confirmed"
+  target: "area"
+  geometry: "petrified-forest"
+  from: "petrified-forest-job"
+  revealed: "v3-12"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 12 · The group takes a job in the Petrified Forest
+- character: "ruijerd"
+  certainty: "confirmed"
+  target: "area"
+  geometry: "petrified-forest"
+  from: "petrified-forest-job"
+  revealed: "v3-12"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 12 · The group takes a job in the Petrified Forest
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "rikarisu-confrontation"
+  revealed: "v3-13"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 13 · The group is confronted at the Rikarisu guild
+- character: "eris"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "rikarisu-confrontation"
+  revealed: "v3-13"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 13 · The group is confronted at the Rikarisu guild
+- character: "ruijerd"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "rikarisu-confrontation"
+  revealed: "v3-13"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 13 · The group is confronted at the Rikarisu guild
+- character: "rudeus"
+  certainty: "estimated"
+  target: "area"
+  geometry: "biegoya-outbound"
+  from: "depart-rikarisu"
+  revealed: "v3-14"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 14 · The party sets its direction from Rikarisu toward Wind Port
+  reason:
+    en-US: The group has just left Rikarisu and plans to reach Wind Port. The passage gives a direction of travel and leaves the exact route open.
+    pt-BR: O grupo acaba de sair de Rikarisu e pretende chegar ao Porto do Vento. O trecho indica a direção da viagem e deixa o trajeto exato em aberto.
+- character: "eris"
+  certainty: "estimated"
+  target: "area"
+  geometry: "biegoya-outbound"
+  from: "depart-rikarisu"
+  revealed: "v3-14"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 14 · The party sets its direction from Rikarisu toward Wind Port
+  reason:
+    en-US: The group has just left Rikarisu and plans to reach Wind Port. The passage gives a direction of travel and leaves the exact route open.
+    pt-BR: O grupo acaba de sair de Rikarisu e pretende chegar ao Porto do Vento. O trecho indica a direção da viagem e deixa o trajeto exato em aberto.
+- character: "ruijerd"
+  certainty: "estimated"
+  target: "area"
+  geometry: "biegoya-outbound"
+  from: "depart-rikarisu"
+  revealed: "v3-14"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Chapter 14 · The party sets its direction from Rikarisu toward Wind Port
+  reason:
+    en-US: The group has just left Rikarisu and plans to reach Wind Port. The passage gives a direction of travel and leaves the exact route open.
+    pt-BR: O grupo acaba de sair de Rikarisu e pretende chegar ao Porto do Vento. O trecho indica a direção da viagem e deixa o trajeto exato em aberto.
+- character: "ariel"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "ars"
+  from: "calamity-landings"
+  revealed: "v3-extra"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+    locator: Extra chapter · Ariel is in the royal garden during the displacement
+- character: "rowin"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "migurd"
+  from: "migurd-arrival"
+  revealed: "v3-03"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, ch. 3 · Rowin calls the elder Rokkus to speak with the travelers at the village
+- character: "rokkus"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "migurd"
+  from: "migurd-arrival"
+  revealed: "v3-03"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, ch. 3 · Rowin calls the elder Rokkus to speak with the travelers at the village
+- character: "rowin"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "migurd"
+  from: "migurd-agreement"
+  revealed: "v3-04"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, ch. 4 · Rowin and Rokkus are in the village when the party is received
+- character: "rokkus"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "migurd"
+  from: "migurd-agreement"
+  revealed: "v3-04"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, ch. 4 · Rowin and Rokkus are in the village when the party is received
+- character: "ruijerd"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "p-hunter-arrangement"
+  revealed: "v3-11"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, ch. 11 · Jalil, Vizquel and Nokopara speak with the group before Rudeus consults Jalil and Ruijerd about jobs
+- character: "jalil"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "p-hunter-arrangement"
+  revealed: "v3-11"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, ch. 11 · Jalil, Vizquel and Nokopara speak with the group before Rudeus consults Jalil and Ruijerd about jobs
+- character: "vizquel"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "p-hunter-arrangement"
+  revealed: "v3-11"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, ch. 11 · Jalil, Vizquel and Nokopara speak with the group before Rudeus consults Jalil and Ruijerd about jobs
+- character: "nokopara"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "p-hunter-arrangement"
+  revealed: "v3-11"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, ch. 11 · Jalil, Vizquel and Nokopara speak with the group before Rudeus consults Jalil and Ruijerd about jobs
+- character: "jalil"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "rikarisu-confrontation"
+  revealed: "v3-13"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, ch. 13 · Nokopara confronts the party and its associates inside the city’s guild
+- character: "vizquel"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "rikarisu-confrontation"
+  revealed: "v3-13"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, ch. 13 · Nokopara confronts the party and its associates inside the city’s guild
+- character: "nokopara"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "rikarisu-confrontation"
+  revealed: "v3-13"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, ch. 13 · Nokopara confronts the party and its associates inside the city’s guild
+- character: "jalil"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "pet-reward"
+  revealed: "v3-10"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, ch. 10 · Rudeus comes to an arrangement with Jalil and Vizquel in the city before returning the pet
+- character: "vizquel"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "rikarisu"
+  from: "pet-reward"
+  revealed: "v3-10"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, ch. 10 · Rudeus comes to an arrangement with Jalil and Vizquel in the city before returning the pet
+- character: "luke"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "ars"
+  from: "calamity-landings"
+  revealed: "v3-extra"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, extra chapter · Luke and Derrick are with Ariel in the royal gardens during the disturbance
+- character: "derrick"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "ars"
+  from: "calamity-landings"
+  revealed: "v3-extra"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-3/
+    locator: EPUB, extra chapter · Luke and Derrick are with Ariel in the royal gardens during the disturbance

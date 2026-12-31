@@ -1,0 +1,88 @@
+- id: "v21-01"
+  title:
+    en-US: "Playing Dumb"
+    pt-BR: "Fingindo-se de Bobo"
+  moment: "millishion-geese-tavern"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-21/"
+    locator: "Vol. 21, EPUB ch. 1 · Contents and chapter heading."
+- id: "v21-02"
+  title:
+    en-US: "A Chess Problem"
+    pt-BR: "Um Problema de Xadrez"
+  moment: "millishion-zenith-appeal"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-21/"
+    locator: "Vol. 21, EPUB ch. 2 · Contents and chapter heading."
+- id: "v21-03"
+  title:
+    en-US: "Flip the Board and Take the King"
+    pt-BR: "Vire o Tabuleiro e Capture o Rei"
+  moment: "millishion-temple-knights-inquisition"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-21/"
+    locator: "Vol. 21, EPUB ch. 3 · Contents and chapter heading."
+- id: "v21-04"
+  title:
+    en-US: "Hardball Negotiations"
+    pt-BR: "Negociações Difíceis"
+  moment: "millishion-latria-negotiation-entry"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-21/"
+    locator: "Vol. 21, EPUB ch. 4 · Contents and chapter heading."
+- id: "v21-05"
+  title:
+    en-US: "What’s Stopping You?"
+    pt-BR: "O Que Está Impedindo Você?"
+  moment: "millishion-latria-council"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-21/"
+    locator: "Vol. 21, EPUB ch. 5 · Contents and chapter heading."
+- id: "v21-06"
+  title:
+    en-US: "For the Good of My Daughter and My Family"
+    pt-BR: "Para o Bem de Minha Filha e de Minha Família"
+  moment: "millishion-latria-reconciliation"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-21/"
+    locator: "Vol. 21, EPUB ch. 6 · Contents and chapter heading."
+- id: "v21-07"
+  title:
+    en-US: "What Is Owed"
+    pt-BR: "O Que É Devido"
+  moment: "millishion-zenith-memory-examination"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-21/"
+    locator: "Vol. 21, EPUB ch. 7 · Contents and chapter heading."
+- id: "v21-08"
+  title:
+    en-US: "The Traitor Gets Away"
+    pt-BR: "O Traidor Foge"
+  moment: "millishion-cliff-farewell"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-21/"
+    locator: "Vol. 21, EPUB ch. 8 · Contents and chapter heading."
+- id: "v21-extra-1"
+  title:
+    en-US: "The Berserker Sword King and the Blessed Child"
+    pt-BR: "A Rei da Espada Berserker e a Criança Abençoada"
+  moment: "millishion-cliff-farewell"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-21/"
+    locator: "Vol. 21, EPUB extra 1 · Contents and chapter heading."
+- id: "v21-extra-2"
+  title:
+    en-US: "Therese Looks for a Husband"
+    pt-BR: "Therese Procura um Marido"
+  moment: "millishion-therese-matchmaking"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-21/"
+    locator: "Vol. 21, EPUB extra 2 · Contents and chapter heading."
+- id: "v21-extra-3"
+  title:
+    en-US: "The Monkey and the Wolf"
+    pt-BR: "O Macaco e o Lobo"
+  moment: "northern-geese-snow-dragon-ravine"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-21/"
+    locator: "Vol. 21, EPUB extra 3 · Contents and chapter heading."

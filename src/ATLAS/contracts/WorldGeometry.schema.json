@@ -1,0 +1,43 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "geometry_id": {
+      "const": "world-v1",
+      "default": "world-v1",
+      "title": "Geometry Id",
+      "type": "string"
+    },
+    "width": {
+      "const": 1500,
+      "default": 1500,
+      "title": "Width",
+      "type": "integer"
+    },
+    "height": {
+      "const": 1020,
+      "default": 1020,
+      "title": "Height",
+      "type": "integer"
+    },
+    "origin": {
+      "const": "top-left",
+      "default": "top-left",
+      "title": "Origin",
+      "type": "string"
+    },
+    "coordinates": {
+      "const": "normalized",
+      "default": "normalized",
+      "title": "Coordinates",
+      "type": "string"
+    }
+  },
+  "title": "WorldGeometry",
+  "type": "object"
+}

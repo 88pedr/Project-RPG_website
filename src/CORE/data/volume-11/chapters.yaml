@@ -1,0 +1,128 @@
+- id: "v11-01"
+  title:
+    en-US: "Chapter 1 · Coping with the Greyrat Sisters"
+    pt-BR: "Capítulo 1 · Lidando com as Irmãs Greyrat"
+  moment: "sharia-sisters-breakfast"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 1 · Rudeus talks with Norn and Aisha over breakfast in the Greyrat house after their arrival."
+- id: "v11-02"
+  title:
+    en-US: "Chapter 2 · The Live-In Maid and Boarding School Student"
+    pt-BR: "Capítulo 2 · A Criada em Tempo Integral e a Estudante Interna"
+  moment: "ranoa-norn-moves-in"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 2 · Norn prepares to move into the university dormitory, where Marissa is assigned as her roommate. Aisha elects to work at home."
+- id: "v11-interlude"
+  title:
+    en-US: "Interlude · Master/Servant Relations"
+    pt-BR: "Interlúdio · Relações Mestre/Servo"
+  moment: "ranoa-ginger-rejoins-zanoba"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB interlude «Master/Servant Relations» · In the scene after the opening flashback, Rudeus finds Ginger, Zanoba and Juliette in Zanoba’s laboratory."
+- id: "v11-03"
+  title:
+    en-US: "Chapter 3 · The Boss and His Flunkies"
+    pt-BR: "Capítulo 3 · O Chefe e Seus Lacaios"
+  moment: "ranoa-dormitory-investigation"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 3 · Rudeus speaks to the special students before Ariel, Luke and Sylphiette call him to the student council room."
+- id: "v11-04"
+  title:
+    en-US: "Chapter 4 · A Brother’s Feelings"
+    pt-BR: "Capítulo 4 · Os Sentimentos do Irmão"
+  moment: "ranoa-norn-classroom-inquiry"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 4 · After Linia and Pursena report that Norn has locked herself in, Rudeus questions her teacher and classmates."
+- id: "v11-05"
+  title:
+    en-US: "Chapter 5 · Norn Greyrat"
+    pt-BR: "Capítulo 5 · Norn Greyrat"
+  moment: "ranoa-norn-reconciliation"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 5 · Norn tells her side of the story and reconciles with Rudeus in the dormitory."
+- id: "v11-06"
+  title:
+    en-US: "Chapter 6 · Life with the Greyrat Sisters"
+    pt-BR: "Capítulo 6 · A Vida com as Irmãs Greyrat"
+  moment: "sharia-aisha-market"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 6 · After the family agrees on a salary for Aisha, she and Rudeus spend a day shopping in Sharia."
+- id: "v11-07"
+  title:
+    en-US: "Chapter 7 · The Third Turning Point"
+    pt-BR: "Capítulo 7 · O Terceiro Ponto de Virada"
+  moment: "sharia-decision-for-begaritt"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 7 · After receiving Geese’s letter, Rudeus finds Norn at the door and decides to help in Begaritt."
+- id: "v11-08"
+  title:
+    en-US: "Chapter 8 · Farewells"
+    pt-BR: "Capítulo 8 · Despedidas"
+  moment: "ranoa-teleportation-map"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 8 · During the farewells, Nanahoshi gives Rudeus a map of the ruins and explains the shortcut to Begaritt."
+- id: "v11-09"
+  title:
+    en-US: "Chapter 9 · To Begaritt"
+    pt-BR: "Capítulo 9 · Para Begaritt"
+  moment: "sharia-southwest-ruins"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 9 · Rudeus and Elinalise enter the ruins in the forest southwest of Sharia and reach the teleportation circle."
+- id: "v11-10"
+  title:
+    en-US: "Chapter 10 · Natural Predator"
+    pt-BR: "Capítulo 10 · Predador Natural"
+  moment: "begaritt-ruins-arrival"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 10 · The two emerge in stone ruins in Begaritt and spend the first night there."
+- id: "v11-11"
+  title:
+    en-US: "Chapter 11 · The Desert Ecosystem"
+    pt-BR: "Capítulo 11 · O Ecossistema Desértico"
+  moment: "begaritt-desert-traverse"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 11 · The travelers head north from the ruins across the dunes toward Bazaar."
+- id: "v11-12"
+  title:
+    en-US: "Chapter 12 · Traversing the Sands"
+    pt-BR: "Capítulo 12 · Atravessando as Dunas"
+  moment: "begaritt-bazaar-in-sight"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 12 · The two reach a rocky plateau and spot Bazaar on their seventh day in Begaritt."
+- id: "v11-13"
+  title:
+    en-US: "Chapter 13 · Bazaar"
+    pt-BR: "Capítulo 13 · Bazaar"
+  moment: "bazar-galban-agreement"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 13 · Rudeus and Elinalise find Galban and Carmelita at the market and make a deal to escort the caravan."
+- id: "v11-14"
+  title:
+    en-US: "Chapter 14 · Warriors of the Desert"
+    pt-BR: "Capítulo 14 · Os Guerreiros do Deserto"
+  moment: "rapan-caravan-arrival"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB ch. 14 · The caravan reaches Rapan following its stop at a halfway oasis."
+- id: "v11-extra"
+  title:
+    en-US: "Extra Chapter · Norn and the Millis Church"
+    pt-BR: "Capítulo Extra · Norn e a Igreja Millis"
+  moment: "sharia-norn-millis-church"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-11/"
+    locator: "Vol. 11, EPUB extra chapter «Norn and the Millis Church» · About a month after Rudeus leaves, Norn visits a church in Sharia and speaks with Cliff."

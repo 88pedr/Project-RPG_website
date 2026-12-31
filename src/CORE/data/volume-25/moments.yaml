@@ -1,0 +1,88 @@
+- id: "earthwyrm-ravine-ruijerd-search"
+  order: 2910
+  date:
+    kind: "year"
+    year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-25/"
+    locator: "Vol. 25, EPUB ch. 1 · After the communication stone goes dark in Irel, Sándor gathers Ruijerd, Norn and a group of Superd. They find evidence of an attack at the ravine."
+- id: "earthwyrm-ravine-dohga-rescue"
+  order: 2920
+  date:
+    kind: "year"
+    year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-25/"
+    locator: "Vol. 25, EPUB ch. 2 · Rudeus wakes in a shelter in the lower ravine. Dohga explains that he followed Rudeus down and guides him out."
+- id: "earthwyrm-ravine-hunting-party"
+  order: 2930
+  date:
+    kind: "year"
+    year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-25/"
+    locator: "Vol. 25, EPUB ch. 3 · The hunting party reaches the ravine. Rudeus and his allies face Gall, Alexander and Ogre God Marta at the crossing."
+- id: "biheiril-forest-gall-duel"
+  order: 2940
+  date:
+    kind: "year"
+    year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-25/"
+    locator: "Vol. 25, EPUB ch. 4 · Gall leads Eris away from the ravine into a forest clearing. Ruijerd joins her, and Gall falls in the fight."
+- id: "biheiril-forest-kalman-duel"
+  order: 2950
+  date:
+    kind: "year"
+    year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-25/"
+    locator: "Vol. 25, EPUB ch. 5 · Rudeus and Sándor fight Alexander in the forest. Eris and Ruijerd arrive, and Elinalise is present where Roxy’s summoning circle brings the armor."
+- id: "biheiril-forest-atofe-arrival"
+  order: 2960
+  date:
+    kind: "year"
+    year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-25/"
+    locator: "Vol. 25, EPUB ch. 6 · Dohga and Zanoba reach the fight with Marta. Atofe arrives to support the Greyrats, and Alexander retreats toward the ravine."
+- id: "earthwyrm-ravine-alexander-defeat"
+  order: 2970
+  date:
+    kind: "year"
+    year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-25/"
+    locator: "Vol. 25, EPUB ch. 7 · Rudeus follows Alexander into the ravine and defeats him. He brings the captured sword to Orsted after returning to the village."
+- id: "superd-village-biheiril-recovery"
+  order: 2980
+  date:
+    kind: "year"
+    year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-25/"
+    locator: "Vol. 25, EPUB ch. 8 · The settlement recovers in the days after the battle. Zanoba repairs the armor, Ruijerd spends time with Norn, and Atofe trains the villagers."
+- id: "heirul-marta-truce-and-landing"
+  order: 2990
+  date:
+    kind: "year"
+    year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-25/"
+    locator: "Vol. 25, EPUB ch. 9 · Marta meets Rudeus in Heirul. After the agreement, Geese and Badigadi come ashore near the celebration and Sándor challenges Badigadi."
+- id: "ringus-sea-fighting-god-armor-recovery"
+  order: 2985
+  date:
+    kind: "year"
+    year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-25/"
+    locator: "Vol. 25, EPUB interlude 1 · Before landing in Biheiril, Geese and Badigadi retrieve the armor from a sunken labyrinth in the Ringus Sea."
+- id: "earthwyrm-ravine-alexander-buried"
+  order: 2975
+  date:
+    kind: "year"
+    year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-25/"
+    locator: "Vol. 25, EPUB interlude 2 · Alexander reflects on his defeat while conscious underground after the fight with Rudeus in the ravine."

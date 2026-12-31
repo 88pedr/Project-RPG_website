@@ -1,0 +1,111 @@
+- id: "ranoa-zanoba-recall"
+  order: 2200
+  date:
+    kind: "year"
+    year: 427
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 1 · Zanoba gathers his friends in his university laboratory and explains his royal summons to Shirone."
+- id: "chaos-breaker-zanoba-farewell"
+  order: 2210
+  date:
+    kind: "year"
+    year: 427
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 2 · Sylvaril receives Zanoba and Rudeus before Zanoba bids farewell to Perugius aboard the floating fortress."
+- id: "ratakia-zanoba-return"
+  order: 2220
+  date:
+    kind: "year"
+    year: 427
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 3 · After using a teleportation circle and traveling overland, the party enters the capital and goes to the inn Ginger arranged."
+- id: "ratakia-pax-audience"
+  order: 2230
+  date:
+    kind: "year"
+    year: 427
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 4 · Zanoba and Rudeus appear before Pax, who introduces Benedikte and speaks with Randolph at the palace."
+- id: "fort-karon-zanoba-arrival"
+  order: 2240
+  date:
+    kind: "year"
+    year: 427
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 5 · After nine days of travel from the capital, the three visitors meet the garrison commander in the fort’s war room."
+- id: "fort-karon-defenses"
+  order: 2250
+  date:
+    kind: "year"
+    year: 427
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 6 · Zanoba and Garrick reorganize the garrison while Rudeus joins Roxy as she prepares a magic circle on the fort wall."
+- id: "fort-karon-battle"
+  order: 2260
+  date:
+    kind: "year"
+    year: 427
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 7 · Rudeus and Roxy defend the walls. Zanoba returns from the field with a captive from Bista’s royal family."
+- id: "fort-karon-ginger-message"
+  order: 2270
+  date:
+    kind: "year"
+    year: 427
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 8 · Ten days after the battle, Ginger reaches the fort with news of the rebellion. Rudeus and Roxy support Zanoba’s return to the capital."
+- id: "ratakia-palace-siege"
+  order: 2280
+  date:
+    kind: "year"
+    year: 427
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 9 · Rudeus, Zanoba and Roxy reach the besieged palace. Randolph stops them outside Pax’s rooms."
+- id: "ratakia-pax-final-confrontation"
+  order: 2290
+  date:
+    kind: "year"
+    year: 427
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 10 · After fighting Randolph, the group finds Benedikte in the royal rooms and confronts Pax above the city."
+- id: "ratakia-pax-aftermath"
+  order: 2300
+  date:
+    kind: "year"
+    year: 427
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 11 · Randolph carries Benedikte out of the palace and parts from the group. General Jade announces his claim in the city after Pax’s death."
+- id: "sharia-shirone-debrief"
+  order: 2310
+  date:
+    kind: "year"
+    year: 427
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 12 · After returning to Sharia, Rudeus and Zanoba report to Orsted in his office. Roxy heads home to tell the family they returned."
+- id: "sharia-ars-first-meeting"
+  order: 2320
+  date:
+    kind: "year"
+    year: 427
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 13 · Rudeus discovers that Eris has given birth. Inside the family house, Aisha and Norn hand him his son Ars."
+- id: "king-dragon-pax-randolph-stew"
+  order: 2075
+  date:
+    kind: "unknown"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB extra · Before taking the Shirone throne, Pax and Benedikte share a meal prepared by Randolph during Pax’s exile."

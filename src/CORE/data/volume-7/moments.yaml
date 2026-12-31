@@ -1,0 +1,67 @@
+- id: "rosenburg-arrival"
+  order: 670
+  date:
+    kind: "year"
+    year: 420
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-7/"
+    locator: "Vol. 7, EPUB ch. 1 · Rudeus arrives after two months of travel from Asura’s border, about three years after the displacement"
+- id: "cucuru-grizzlies"
+  order: 680
+  date:
+    kind: "year"
+    year: 420
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-7/"
+    locator: "Vol. 7, EPUB ch. 2 · The group leaves Rosenburg after meeting at the guild and reaches the area north of the city after three days"
+- id: "galgau-expedition"
+  order: 690
+  date:
+    kind: "year"
+    year: 420
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-7/"
+    locator: "Vol. 7, EPUB ch. 3 · Rudeus has been based in Rosenburg for several months before leaving with Counter Arrow for Galgau"
+- id: "trier-rescue"
+  order: 700
+  date:
+    kind: "year"
+    year: 420
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-7/"
+    locator: "Vol. 7, EPUB ch. 4 · Several months after Galgau, winter storms reach Rosenburg and separate the hunters in Trier Forest"
+- id: "rosenburg-sara-outing"
+  order: 710
+  date:
+    kind: "year"
+    year: 421
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-7/"
+    locator: "Vol. 7, EPUB ch. 5 · Spring and summer pass, and Rudeus marks about a year in Rosenburg"
+- id: "rosenburg-soldat-departure"
+  order: 720
+  date:
+    kind: "year"
+    year: 421
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-7/"
+    locator: "Vol. 7, EPUB ch. 6 · On the morning after Sara and Rudeus meet, Soldat invites him to leave with Stepped Leader"
+- id: "elinalise-reports-of-quagmire"
+  order: 730
+  date:
+    kind: "year"
+    year: 422
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 7, EPUB epilogue · Elinalise hears the report after Rudeus spends about a year traveling with Soldat, including the expedition against a wandering Red Wyrm"
+- id: "ranoa-ariel-recruitment"
+  order: 740
+  date:
+    kind: "range"
+    from:
+      year: 421
+    to:
+      year: 422
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-7/"
+    locator: "Vol. 7, EPUB extra chapter · Ariel is in her third year and has already spent about a year as president after enrolling in K419"

@@ -1,0 +1,96 @@
+- id: "ars-guardian-fitz"
+  order: 300
+  date:
+    kind: "year"
+    year: 418
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
+    locator: "Vol. 4, EPUB extra chapter · Darius describes about a year of watching Ariel’s faction after Fitz appeared following the K417 displacement"
+- id: "wind-port-arrival"
+  order: 310
+  date:
+    kind: "year"
+    year: 418
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
+    locator: "Vol. 4, EPUB ch. 1 · Rudeus reaches Wind Port about one year after the K417 displacement"
+- id: "wind-port-kishirika"
+  order: 320
+  date:
+    kind: "year"
+    year: 418
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
+    locator: "Vol. 4, EPUB ch. 2 · The meeting follows the party’s arrival by a day"
+- id: "wind-port-training"
+  order: 330
+  date:
+    kind: "year"
+    year: 418
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
+    locator: "Vol. 4, EPUB chs. 3 and 3.5 · Eris disarms Ruijerd during the week of training recounted in chapter 3"
+- id: "wind-port-agreement"
+  order: 340
+  date:
+    kind: "year"
+    year: 418
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
+    locator: "Vol. 4, EPUB ch. 3 · Rudeus spends a week learning to use his eye before taking the job"
+- id: "wind-zant-voyage"
+  order: 350
+  date:
+    kind: "year"
+    year: 418
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
+    locator: "Vol. 4, EPUB ch. 4 · The crossing follows about fifteen days of waiting for Gallus’s contact"
+- id: "zant-smugglers-hideout"
+  order: 360
+  date:
+    kind: "year"
+    year: 418
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
+    locator: "Vol. 4, EPUB ch. 5 · Rudeus goes to the hideout the night he and Eris arrive in Zant Port"
+- id: "zant-beastfolk-rescue"
+  order: 370
+  date:
+    kind: "year"
+    year: 418
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
+    locator: "Vol. 4, EPUB ch. 6 · The rescue and the Dedoldia warriors’ arrival follow the entry into the hideout"
+- id: "dedoldia-captivity"
+  order: 380
+  date:
+    kind: "year"
+    year: 418
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
+    locator: "Vol. 4, EPUB ch. 7 · Geese joins Rudeus after several days in the Dedoldia jail"
+- id: "dedoldia-raid"
+  order: 390
+  date:
+    kind: "year"
+    year: 418
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
+    locator: "Vol. 4, EPUB ch. 8 · The raid occurs just before the rainy season, about a week into Rudeus’s captivity"
+- id: "dedoldia-rainy-season"
+  order: 400
+  date:
+    kind: "year"
+    year: 418
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-4/"
+    locator: "Vol. 4, EPUB ch. 9 · The villagers host Dead End for three months after the raid"
+- id: "holy-sword-highway-journey"
+  order: 410
+  date:
+    kind: "year"
+    year: 418
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "K418 · Rudeus reunites with Paul in Millis; volume 4, ch. 10 places the highway journey after the rainy season and before the reunion"

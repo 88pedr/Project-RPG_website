@@ -253,3 +253,71 @@ O `Dockerfile` monta a wheel Rust, instala dependências Python e serve
 a aplicação como UID/GID `10001`. A pasta `reference/` e o ambiente
 local ficam fora do contexto de build. Consulte [mvp.md](mvp.md) antes de
 executar contra um volume existente.
+
+
+## Atlas · BE-01
+
+GET /app/atlas retorna somente WorldGeometry. Com o frontend instalado,
+GET /app/atlas/ serve a interface. Os sete contratos públicos ficam em
+`/src/ATLAS/contracts/<Modelo>.schema.json`. MapViewport usa center.x e
+center.y normalizados e zoom entre 0.25 e 25. Regras entre registros,
+como isolamento por campaign_id, são verificadas no backend.
+Regenerar na raiz com `PYTHONPATH=src python3 -m ATLAS.backend.models`.
+Verificar com `PYTHONPATH=src/CORE/python python3 -B -m unittest discover -s src/CORE/python/tests -p test_atlas.py -v`.
+
+
+## Atlas · Catálogo
+
+Dados MIT de Gabriel Alves em https://github.com/ynixt/mushoku-tensei-world-atlas/tree/01528b5bb957630a11500d0f3089af559c9df64f/data
+com licença e manifesto de blobs em src/CORE/data. Na raiz, com PyYAML 6.0.4 disponível apenas para importação, execute
+`PYTHONPATH=src python3 -m ATLAS.backend.services.import_catalog`.
+O importador valida os 105 arquivos e gera records.json e index.json em storage/atlas/catalog.
+Reinicie a API após importar. GET /app/atlas/catalog aceita q, categoria, continente, limit e offset.
+Sem limite retorna todas as localidades ativas para FE-04. A paginação retorna total, limit e offset.
+A ilha ogre-island fica fora dos cinco polígonos e tem continente nulo.
+O carregador migra índices v0 em memória. A imagem de produção inclui apenas o índice gerado.
+Teste com `PYTHONPATH=src/CORE/python python3 -m unittest discover -s src/CORE/python/tests -p 'test_atlas*.py'`.
+
+
+## Atlas · Campanhas
+
+Em /app/atlas, POST /campaigns cria uma campanha para a sessão atual.
+GET /campaigns/{uuid} retorna role. O mestre adiciona uma conta existente com POST /campaigns/{uuid}/players (email).
+PUT /campaigns/{uuid}/notes/{id} recebe text e DELETE remove a nota.
+GET /catalog/{id}?campaign_id={uuid} inclui master_notes somente para o mestre.
+O volume atlas_campaigns guarda JSON e backup anterior em storage/atlas/campaigns.
+Use disco Linux local com flock. SHA-256 detecta corrupção acidental.
+Para testar, use MySQL descartável em 127.0.0.1, configure DB_* e execute
+`MUSHOKO_TEST_MYSQL=1 PYTHONPATH=src/CORE/python python3 -m unittest discover -s src/CORE/python/tests -p 'test_atlas*.py'`.
+
+
+## Atlas · Localidades e grupo
+
+Sob /app/atlas/campaigns/{uuid}, GET e POST /locations listam e criam localidades.
+Envie name, continent_id e point com x e y normalizados. GET /locations/{id} consulta.
+PUT e DELETE exigem ?version=N e retornam 409 para versão antiga.
+POST /party/move aceita location_id ou point. GET /party retorna a posição atual.
+GET /party/history inclui a posição atual. A resposta da campanha separa party das posições anteriores em history.
+O movimento preserva nome e coordenadas daquele instante mesmo após edições. Para excluir a localidade atual, mova o grupo primeiro.
+Somente o mestre pode alterar dados e consultar mover_id.
+Verifique com a suíte Atlas e MySQL descartável descritos em Campanhas.
+
+
+## Atlas · Pins e backups
+
+Sob /app/atlas, use campaign_id na consulta de /pins, /backup e /restore.
+GET /pins aceita categoria, continente, visibilidade, limit e offset. POST cria.
+GET, PUT e DELETE usam /pins/{id}. A variante /campaigns/{uuid}/pins também está disponível.
+Use title, point, category, continent_id, markdown e visibility (mestre, publico ou jogador).
+Para jogador, envie owner_id de um participante. Com um único jogador o servidor pode inferir o destinatário.
+Somente participantes veem pins públicos. Apenas o mestre altera pins.
+POST /backup retorna id e SHA-256. GET /backup/{id}/download exporta o arquivo.
+POST /restore recebe o JSON baixado na mesma campanha ativa, preserva participantes atuais e incrementa a revisão.
+SHA-256 verifica corrupção acidental. Guarde o arquivo fora do volume e proteja as notas privadas.
+A recuperação pela API exige campanha legível para autenticar o mestre.
+Verifique com a suíte Atlas usando MySQL descartável descrita na seção Campanhas.
+
+
+## Atlas · BE-10
+
+CSP e limite por conta no processo único. Consulte src/ATLAS/tests/BE10.md para operação e carga.

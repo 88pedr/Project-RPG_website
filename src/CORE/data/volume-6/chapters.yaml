@@ -1,0 +1,120 @@
+- id: "v6-01"
+  title:
+    en-US: "Chapter 1 · Route Selection"
+    pt-BR: "Capítulo 1 · Seleção de Rota"
+  moment: "east-port-route-planning"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB ch. 1 · Dead End studies the routes from East Port at an inn"
+- id: "v6-02"
+  title:
+    en-US: "Chapter 2 · Rice"
+    pt-BR: "Capítulo 2 · Arroz"
+  moment: "wyvern-rice"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB ch. 2 · The group stops in Wyvern to repair its carriage and Rudeus cooks rice at the inn"
+- id: "v6-03"
+  title:
+    en-US: "Chapter 3 · The Shirone Kingdom"
+    pt-BR: "Capítulo 3 · O Reino Shirone"
+  moment: "ratakia-aisha-escape"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB ch. 3 · Rudeus finds Aisha in an alley while palace guards try to take her back"
+- id: "v6-04"
+  title:
+    en-US: "Chapter 4 · There Is No God"
+    pt-BR: "Capítulo 4 · Deus Não Está Aqui"
+  moment: "ratakia-palace-trap"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB ch. 4 · Ginger escorts Rudeus to the royal palace, where Pax traps him"
+- id: "v6-05"
+  title:
+    en-US: "Chapter 5 · The Third Prince"
+    pt-BR: "Capítulo 5 · O Terceiro Príncipe"
+  moment: "ratakia-zanoba-visit"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB ch. 5 · Zanoba visits Rudeus beneath the royal palace"
+- id: "v6-06"
+  title:
+    en-US: "Chapter 6 · A Speedy Resolution"
+    pt-BR: "Capítulo 6 · Uma Resolução Rápida"
+  moment: "ratakia-prisoners-released"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB ch. 6 · Zanoba returns with Pax and brings the confinement to an end"
+- id: "v6-07"
+  title:
+    en-US: "Chapter 7 · The Birth of My Little Sister, the Maid"
+    pt-BR: "Capítulo 7 · O Nascimento da Minha Irmãzinha, a Empregada"
+  moment: "shirone-farewell"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB ch. 7 · Dead End parts ways with Lilia and Aisha at a road junction in Shirone"
+- id: "v6-08"
+  title:
+    en-US: "Chapter 8 · An Adult"
+    pt-BR: "Capítulo 8 · Uma Adulta"
+  moment: "lower-jaw-approach"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB ch. 8 · Ruijerd acknowledges Eris’s progress as they camp on the road toward the Lower Jaw"
+- id: "v6-09"
+  title:
+    en-US: "Chapter 9 · The Second Turning Point"
+    pt-BR: "Capítulo 9 · O Segundo Ponto de Virada"
+  moment: "lower-jaw-encounter"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB ch. 9 · Dead End meets Orsted and his masked traveling companion in the Lower Jaw"
+- id: "v6-10"
+  title:
+    en-US: "Chapter 10 · The Wide, Gaping Hole in My Chest"
+    pt-BR: "Capítulo 10 · O Grande Buraco Aberto em Meu Peito"
+  moment: "lower-jaw-recovery"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB ch. 10 · Rudeus wakes beside Eris and Ruijerd in the pass"
+- id: "v6-11"
+  title:
+    en-US: "Chapter 11 · Journey’s End"
+    pt-BR: "Capítulo 11 · Fim da Jornada"
+  moment: "fittoa-ruijerd-farewell"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB ch. 11 · Ruijerd leaves Dead End before Rudeus and Eris enter the refugee camp"
+- id: "v6-12"
+  title:
+    en-US: "Chapter 12 · The Reality of the Calamity"
+    pt-BR: "Capítulo 12 · A Realidade da Calamidade"
+  moment: "roa-refugee-camp"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB ch. 12 · Rudeus and Eris meet Ghislaine and Alphonse at the refugee camp"
+- id: "v6-13"
+  title:
+    en-US: "Chapter 13 · The Young Miss’s Resolution"
+    pt-BR: "Capítulo 13 · A Resolução da Jovem Senhorita"
+  moment: "roa-eris-departure"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB ch. 13 · Rudeus wakes at the camp and learns from Alphonse that Eris and Ghislaine have left"
+- id: "v6-interlude"
+  title:
+    en-US: "Interlude · The Two She Encountered"
+    pt-BR: "Interlúdio · Os Dois Que Ela Encontrou"
+  moment: "kurasuma-kishirika"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB interlude «The Two She Encountered» · Roxy meets Kishirika in Kurasuma and asks her about the Greyrat family"
+- id: "v6-extra"
+  title:
+    en-US: "Extra Chapter · Distorted, But Unchanged"
+    pt-BR: "Capítulo Extra · Distorcido, Porém Inalterado"
+  moment: "sanakia-escort"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB extra chapter · Lilia, Aisha and Ginger pass through the rice fields of Sanakia on the way to Millis"

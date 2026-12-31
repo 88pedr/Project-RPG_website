@@ -1,0 +1,120 @@
+- id: "east-port-route-planning"
+  order: 520
+  date:
+    kind: "year"
+    year: 419
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB ch. 1 · Rudeus is twelve in East Port, about two years after the K417 displacement"
+- id: "wyvern-rice"
+  order: 530
+  date:
+    kind: "year"
+    year: 419
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB ch. 2 · The carriage repair keeps the travelers in Wyvern for a week after their departure from East Port"
+- id: "ratakia-aisha-escape"
+  order: 540
+  date:
+    kind: "year"
+    year: 419
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB ch. 3 · Rudeus sends a letter the day after reaching the capital and finds Aisha in Ratakia"
+- id: "ratakia-palace-trap"
+  order: 550
+  date:
+    kind: "year"
+    year: 419
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB ch. 4 · After Aisha’s escape, Ginger comes to the inn with a summons to the palace"
+- id: "ratakia-zanoba-visit"
+  order: 560
+  date:
+    kind: "year"
+    year: 419
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB ch. 5 · Zanoba visits after Rudeus spends a day trying to escape the barrier"
+- id: "ratakia-prisoners-released"
+  order: 570
+  date:
+    kind: "year"
+    year: 419
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB ch. 6 · Zanoba confronts Pax several hours after promising to intervene"
+- id: "shirone-farewell"
+  order: 580
+  date:
+    kind: "year"
+    year: 419
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB ch. 7 · The travelers split up after the palace releases Lilia and provides her with an escort"
+- id: "sanakia-escort"
+  order: 590
+  date:
+    kind: "year"
+    year: 419
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB extra chapter · The escort travels after the parting in Shirone and before the family is seen together in Millishion"
+- id: "lower-jaw-approach"
+  order: 600
+  date:
+    kind: "year"
+    year: 419
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB ch. 8 · The training scene is a few days before the party reaches the pass, about four months after leaving Shirone"
+- id: "lower-jaw-encounter"
+  order: 610
+  date:
+    kind: "year"
+    year: 419
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 6, EPUB ch. 9 · The encounter with Orsted in the Red Wyrm Mountains is dated K419"
+- id: "lower-jaw-recovery"
+  order: 620
+  date:
+    kind: "year"
+    year: 419
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB ch. 10 · Rudeus wakes at the roadside camp after the encounter with Orsted"
+- id: "fittoa-ruijerd-farewell"
+  order: 630
+  date:
+    kind: "year"
+    year: 420
+  source:
+    url: "https://mushokutensei.fandom.com/wiki/Timeline"
+    locator: "Vol. 6, EPUB ch. 11 · Dead End returns to Fittoa about a month after the encounter in the pass"
+- id: "roa-refugee-camp"
+  order: 640
+  date:
+    kind: "year"
+    year: 420
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB ch. 12 · The conversation follows Ruijerd’s farewell outside the camp"
+- id: "roa-eris-departure"
+  order: 650
+  date:
+    kind: "year"
+    year: 420
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB ch. 13 · Alphonse tells Rudeus of their departure the morning after Rudeus and Eris speak at the camp"
+- id: "kurasuma-kishirika"
+  order: 660
+  date:
+    kind: "year"
+    year: 420
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB interlude «The Two She Encountered» · Roxy says three years have passed since the K417 displacement, and Kishirika sees Rudeus in the north after his departure from Fittoa"

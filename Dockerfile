@@ -18,6 +18,10 @@ COPY --from=rust /wheels/ /wheels/
 RUN python -m pip install --no-cache-dir -r requirements.txt /wheels/*.whl
 COPY src/CORE/python/main.py ./
 COPY src/CORE/python/db.py src/CORE/python/recuperacao.py src/CORE/python/catalogo.py src/CORE/python/sessao.py src/CORE/python/ficha.py src/CORE/python/foto.py ./
+COPY src/ATLAS/ /site/src/ATLAS/
+COPY storage/atlas/catalog/index.json /site/storage/atlas/catalog/index.json
+COPY storage/atlas/catalog/records.json /site/storage/atlas/catalog/records.json
+RUN install -d -m 700 -o 10001 -g 10001 /site/storage/atlas/campaigns
 COPY src/APP/ /site/src/APP/
 COPY images/ /site/images/
 

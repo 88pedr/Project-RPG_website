@@ -38,3 +38,33 @@ decisão mudar, registre a revisão em uma entrada nova.
 - A exposição pública depende de decisões de mídia, ambiente e proteção dos dados. O MVP foi validado localmente.
 - A suíte HTTP versionada e a validação de acessibilidade ainda precisam avançar. O [backlog](task.md) guarda os critérios.
 - O estado de publicação deve ser consultado pelo Git. Na revisão de 28/12, `main` e a referência local `origin/main` apareciam alinhadas. Essa observação não determina quando ocorreu a atualização do remoto.
+
+
+## 30/12/2026 · Atlas BE-01
+
+Pydantic gera os sete schemas em `src/ATLAS/contracts`. A rota de geometria é independente do frontend. Testes em `src/CORE/python/tests/test_atlas.py`.
+
+
+## 30/12/2026 · BE-02/03
+
+3.312 registros de origem incluem 55 localidades. Chromium confirmou a busca Shária no FE-04 com FastAPI real. Sete testes Atlas passaram.
+
+
+## 30/12/2026 · BE-04/05
+
+Dez testes Atlas passaram. Chromium confirmou a nota de Sharia apenas para o mestre após reload de duas sessões MySQL 8.4.
+
+
+## 30/12/2026 · BE-06/07
+
+Dez testes Atlas passaram com MySQL. Chromium exibiu a rota Buena–Sharia após reload e desvio zero do marcador na troca de base.
+
+
+## 30/12/2026 · BE-08/09
+
+Dez testes Atlas passaram com MySQL incluindo isolamento entre três contas. Chromium confirmou o pin secreto, revelação e recarga em duas sessões.
+
+
+## 30/12/2026 · BE-10
+
+No-Go por latência. Resultados k6 e Docker em src/ATLAS/tests/BE10.md.

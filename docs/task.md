@@ -121,3 +121,21 @@ A revisão atual não identificou P0 confirmado para o funcionamento local.
   oficiais. **Aceite** · leitura inicial, regras, arquitetura, PRD,
   design, tarefas e memória interligados. **Validação** · checagem local
   de arquivos, links e escopo da alteração. Entrega de 28/12/2026.
+
+
+- [x] BE-01 · Sete contratos, estrutura modular e rota pública de geometria. Cobertura em `test_atlas.py`.
+
+
+- [x] BE-02/03 · Importar, validar e consultar o catálogo com paginação e filtros.
+
+
+- [x] BE-04/05 · Persistência, perfis por campanha e notas privadas.
+
+
+- [x] BE-06/07 · Localidades versionadas, movimentação e histórico do grupo.
+
+
+- [x] BE-08/09 · Visibilidade de pins, exportação e restauração validadas.
+
+
+- [ ] BE-10 · Reduzir p95 de catálogo e pins antes da publicação.

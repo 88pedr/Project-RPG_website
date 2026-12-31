@@ -1,0 +1,10 @@
+- place: "buena"
+  description:
+    en-US: The Greyrat family lives in this farming village in Fittoa.
+    pt-BR: A família Greyrat vive nesta vila agrícola de Fittoa.
+  from: "rudeus-born"
+  through: "rudeus-birthday"
+  revealed: "v1-01"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Chapter 1 · Rudeus’s new family lives in Buena

@@ -1,0 +1,20 @@
+- place: "roa"
+  description:
+    en-US: The fortified seat of Fittoa disappears during the mana calamity.
+    pt-BR: A sede fortificada de Fittoa desaparece durante a calamidade de mana.
+  from: "fittoa-displacement"
+  through: "fittoa-ruijerd-farewell"
+  revealed: "v2-08"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 8 · The light engulfs Fittoa, and its settlements vanish
+- place: "buena"
+  description:
+    en-US: The village is gone after the calamity that emptied Fittoa.
+    pt-BR: A vila desapareceu após a calamidade que esvaziou Fittoa.
+  from: "fittoa-displacement"
+  through: "kurasuma-kishirika"
+  revealed: "v2-08"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 8 · The light engulfs Fittoa, and its settlements vanish

@@ -1,0 +1,90 @@
+- place: "sharia-greyrat-house"
+  description:
+    en-US: "A century-old mansion in Sharia’s residential district. Its doors and windows need repairs, and reports of attacks at night have kept buyers away."
+    pt-BR: "Uma mansão centenária no distrito residencial de Sharia. As portas e janelas precisam de reparos, e relatos de ataques à noite afastaram compradores."
+  from: "sharia-mansion-inspection"
+  through: "sharia-mansion-inspection"
+  revealed: "v10-02"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 2 · The agent explains the house’s reputation and Rudeus inspects its condition."
+- place: "sharia-greyrat-house"
+  description:
+    en-US: "A hidden room below the basement contains the former owner’s workshop. Rudeus completes the purchase after discovering what was moving through the mansion at night."
+    pt-BR: "Uma sala oculta sob o porão guarda a oficina do antigo proprietário. Rudeus conclui a compra depois de descobrir o que se movia pela mansão à noite."
+  from: "sharia-mansion-automaton"
+  through: "sharia-mansion-automaton"
+  revealed: "v10-03"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 3 · The three trace the disturbance to the old workshop and Rudeus buys the house."
+- place: "sharia-greyrat-house"
+  description:
+    en-US: "Balda inspects the mansion and begins a two-week renovation with his crew. They work on the doors, rooms and hidden basement."
+    pt-BR: "Balda inspeciona a mansão e inicia uma reforma de duas semanas com sua equipe. Eles trabalham nas portas, nos cômodos e no porão oculto."
+  from: "sharia-mansion-renovation"
+  through: "sharia-mansion-renovation"
+  revealed: "v10-04"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 4 · Balda directs the work over two weeks and the couple tours the renovated property."
+- place: "sharia-greyrat-house"
+  description:
+    en-US: "Rudeus and Sylphiette have moved into the renovated mansion. Its dining room can accommodate their wedding reception."
+    pt-BR: "Rudeus e Sylphiette se mudaram para a mansão reformada. A sala de jantar tem espaço para receber os convidados do casamento."
+  from: "sharia-wedding-preparations"
+  through: "sharia-newlywed-routine"
+  revealed: "v10-05"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 5 · The couple plans to host their reception a week after the renovations are complete."
+- place: "sharia-greyrat-house"
+  description:
+    en-US: "Rudeus and Sylphiette set aside bedrooms for Norn and Aisha. The house remains within walking distance of the university."
+    pt-BR: "Rudeus e Sylphiette reservam quartos para Norn e Aisha. A casa fica a uma caminhada da universidade."
+  from: "sharia-paul-letter-arrives"
+  through: "sharia-sisters-arrive"
+  revealed: "v10-09"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 9 · The couple discuss where the girls will stay when Paul’s letter arrives."
+- place: "sharia-greyrat-house"
+  description:
+    en-US: "Norn and Aisha join Rudeus and Sylphiette’s household after Ruijerd escorts them to Sharia."
+    pt-BR: "Norn e Aisha passam a morar com Rudeus e Sylphiette depois que Ruijerd as escolta até Sharia."
+  from: "sharia-ruijerd-farewell"
+  through: "sharia-ruijerd-farewell"
+  revealed: "v10-12"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 12 · The sisters stay in the house after their arrival and remain with Rudeus and Sylphiette when Ruijerd leaves."
+- place: "ranoa-academy"
+  description:
+    en-US: "The campus has a student council room on the top floor of the main building, as well as classrooms, a library, research rooms and dormitories. Special students attend a monthly class together."
+    pt-BR: "O campus tem uma sala do conselho estudantil no último andar do prédio principal, além de salas de aula, biblioteca, salas de pesquisa e dormitórios. Os alunos especiais têm uma aula mensal em conjunto."
+  from: "ranoa-engagement"
+  through: "sharia-nanahoshi-guest"
+  revealed: "v10-01"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 1 · Rudeus attends the monthly class and then goes to the top floor to meet with the council."
+- place: "ranoa-academy"
+  description:
+    en-US: "The university’s research rooms give students space to test new magic. Nanahoshi and her collaborators successfully use layered circles for a summoning experiment."
+    pt-BR: "As salas de pesquisa da universidade dão aos alunos espaço para testar novas magias. Nanahoshi e seus colaboradores usam círculos em camadas em um experimento de invocação bem-sucedido."
+  from: "ranoa-summoning-breakthrough"
+  through: "sharia-sisters-breakfast"
+  revealed: "v10-11"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB ch. 11 · The research group completes and tests a redesigned summoning circle."
+- place: "east-port"
+  description:
+    en-US: "East Port receives ships from Millis and is also a point of departure for Begaritt. Paul’s party looks for a ship and a guide here."
+    pt-BR: "Porto Leste recebe navios de Millis e também serve como ponto de partida para Begaritt. O grupo de Paul procura um navio e um guia aqui."
+  from: "east-port-paul-escort"
+  through: "east-port-paul-escort"
+  revealed: "v10-extra"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-10/"
+    locator: "Vol. 10, EPUB extra chapter «The Master Babysitter» · The opening explains the sea route and describes Paul making travel arrangements."

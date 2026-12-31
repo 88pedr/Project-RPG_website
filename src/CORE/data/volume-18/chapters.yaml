@@ -1,0 +1,104 @@
+- id: "v18-prologue"
+  title:
+    en-US: "Prologue · Rudeus’s Diary"
+    pt-BR: "Prólogo · Diário do Rudeus"
+  moment: "sharia-lara-birth"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-18/"
+    locator: "Vol. 18, EPUB prologue «Rudeus’s Diary» · Rudeus recalls returning to the Greyrat house during a blizzard for Lara’s birth."
+- id: "v18-01"
+  title:
+    en-US: "Chapter 1 · One Job Among Many"
+    pt-BR: "Capítulo 1 · Um Trabalho Dentre Muitos"
+  moment: "western-king-dragon-pham-rescue"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-18/"
+    locator: "Vol. 18, EPUB ch. 1 · Rudeus helps Angie and Pham in the forest near their village on the western edge of the King Dragon Realm."
+- id: "v18-02"
+  title:
+    en-US: "Chapter 2 · The Borrowed Cat"
+    pt-BR: "Capítulo 2 · Gato Emprestado"
+  moment: "sharia-linia-arrival"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-18/"
+    locator: "Vol. 18, EPUB ch. 2 · Rudeus finds Linia at the Greyrat house after Eris brings her there from the city."
+- id: "v18-03"
+  title:
+    en-US: "Chapter 3 · The Entrance Ceremony and the Student Council President"
+    pt-BR: "Capítulo 3 · A Cerimônia de Admissão e a Presidente do Conselho Estudantil"
+  moment: "ranoa-norn-entrance-ceremony"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-18/"
+    locator: "Vol. 18, EPUB ch. 3 · Norn addresses the incoming class at the university, where Rudeus meets three new special students."
+- id: "v18-04"
+  title:
+    en-US: "Chapter 4 · Research Progress"
+    pt-BR: "Capítulo 4 · Progresso da Pesquisa"
+  moment: "sharia-orsted-research-test"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-18/"
+    locator: "Vol. 18, EPUB ch. 4 · Rudeus and Cliff take new prototypes to Orsted at the renovated office outside Sharia."
+- id: "v18-05"
+  title:
+    en-US: "Chapter 5 · Signs of a Family Falling Apart"
+    pt-BR: "Capítulo 5 · Sinais de Uma Família Caindo aos Pedaços"
+  moment: "sharia-linia-household-tensions"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-18/"
+    locator: "Vol. 18, EPUB ch. 5 · Rudeus returns to the Greyrat house after training and sees how Linia’s arrival has affected the household."
+- id: "v18-06"
+  title:
+    en-US: "Chapter 6 · Starting a Business"
+    pt-BR: "Capítulo 6 · Começando um Negócio"
+  moment: "sharia-mercenary-office-setup"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-18/"
+    locator: "Vol. 18, EPUB ch. 6 · Rudeus and Linia acquire a small building for the new business, and Aisha agrees to help run it."
+- id: "v18-07"
+  title:
+    en-US: "Chapter 7 · A Company Venture"
+    pt-BR: "Capítulo 7 · Capital de Risco"
+  moment: "sharia-ruquag-office-visit"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-18/"
+    locator: "Vol. 18, EPUB ch. 7 · Rudeus visits the mercenary band’s office in Sharia and finds Linia and Aisha running it."
+- id: "v18-08"
+  title:
+    en-US: "Chapter 8 · Revisiting the Doldia Village"
+    pt-BR: "Capítulo 8 · Revisitando a Aldeia Doldia"
+  moment: "doldia-leo-return-visit"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-18/"
+    locator: "Vol. 18, EPUB ch. 8 · Rudeus and Linia bring Leo to the Doldia village and speak with Gyes after Minitona and Tersena greet them."
+- id: "v18-09"
+  title:
+    en-US: "Chapter 9 · The Case of the Jerky Thief"
+    pt-BR: "Capítulo 9 · O Caso do Ladrão de Carne Seca"
+  moment: "doldia-pursena-case-resolved"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-18/"
+    locator: "Vol. 18, EPUB ch. 9 · Rudeus questions Pursena in the Doldia village, then discusses her future with Gyes and Linia."
+- id: "v18-10"
+  title:
+    en-US: "Chapter 10 · The Other Slave (Part 1)"
+    pt-BR: "Capítulo 10 · A Outra Escrava (Parte 1)"
+  moment: "sharia-belfried-workshop-visit"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-18/"
+    locator: "Vol. 18, EPUB ch. 10 · Zanoba takes Rudeus to Belfried’s workshop in Sharia, where he makes display boxes."
+- id: "v18-11"
+  title:
+    en-US: "Chapter 11 · The Other Slave (Part 2)"
+    pt-BR: "Capítulo 11 · A Outra Escrava (Parte 2)"
+  moment: "ranoa-juliette-misunderstanding-resolved"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-18/"
+    locator: "Vol. 18, EPUB ch. 11 · Juliette, Zanoba, Rudeus and Belfried resolve a misunderstanding in Zanoba’s room at the university."
+- id: "v18-12"
+  title:
+    en-US: "Chapter 12 · The Next Battle"
+    pt-BR: "Capítulo 12 · A Próxima Batalha"
+  moment: "ranoa-zanoba-royal-summons"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-18/"
+    locator: "Vol. 18, EPUB ch. 12 · Rudeus finds Zanoba and his friends at the university, where Zanoba explains why he has been summoned back to Shirone."

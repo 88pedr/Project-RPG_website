@@ -2,6 +2,9 @@
 import os
 import re
 import secrets
+from threading import BoundedSemaphore
+
+SESSION_READS = BoundedSemaphore(8)
 from hashlib import sha256
 
 from fastapi import APIRouter, HTTPException, Request, Response
@@ -51,9 +54,11 @@ def iniciar_sessao(connection, request: Request, response: Response, user_id: in
 
 
 def usuario_autenticado(request: Request) -> int:
+    if hasattr(request.state, "atlas_user"):
+        return request.state.atlas_user
     chave = chave_sessao(request)
     if chave is not None:
-        with get_db_connection() as connection, connection.cursor() as cursor:
+        with SESSION_READS, get_db_connection(session_read=True) as connection, connection.cursor() as cursor:
             cursor.execute("""
                 SELECT user_id FROM sessoes_jogador
                 WHERE token = %s AND expira_em > UTC_TIMESTAMP()

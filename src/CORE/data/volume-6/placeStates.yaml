@@ -1,0 +1,57 @@
+- place: "wyvern"
+  description:
+    en-US: "The highway from East Port passes through the capital before going around the King Dragon Mountains. Rice is sold in the city’s market."
+    pt-BR: "A estrada de Porto Leste passa pela capital antes de contornar as Montanhas do Rei Dragão. O mercado da cidade vende arroz."
+  from: "wyvern-rice"
+  revealed: "v6-02"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB ch. 2 · Rudeus explores Wyvern while the party’s carriage is repaired and finds rice for sale"
+- place: "ratakia"
+  description:
+    en-US: "Shirone’s unwalled capital is home to the royal palace, an adventurers’ guild and a market connected by narrow alleys."
+    pt-BR: "A capital de Shirone, sem muralhas, abriga o palácio real, uma guilda de aventureiros e um mercado, ligados por becos estreitos."
+  from: "ratakia-aisha-escape"
+  through: "shirone-farewell"
+  revealed: "v6-03"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB ch. 3 · The party lodges in the unwalled city, and Rudeus visits the guild and passes through the alleys"
+- place: "red-dragon-lower-jaw"
+  description:
+    en-US: "A ravine cuts through the Red Wyrm Mountains, connecting the south of the Central Continent to Asura without crossing the peaks."
+    pt-BR: "Uma ravina corta as Montanhas do Dragão Vermelho e liga o sul do Continente Central a Asura por um caminho que evita os picos."
+  from: "lower-jaw-encounter"
+  through: "lower-jaw-recovery"
+  revealed: "v6-09"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB ch. 9 · Rudeus describes the road through the ravine as the group crosses the mountains"
+- place: "roa"
+  description:
+    en-US: "A refugee camp stands at the site of the former citadel. Its headquarters posts lists of people who are missing, dead or accounted for."
+    pt-BR: "Um campo de refugiados ocupa o local da antiga cidadela. A sede publica listas de desaparecidos, mortos e pessoas localizadas."
+  from: "roa-refugee-camp"
+  through: "kurasuma-kishirika"
+  revealed: "v6-12"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB ch. 12 · Eris and Rudeus read the notices posted at the camp headquarters and speak with Alphonse"
+- place: "kurasuma"
+  description:
+    en-US: "A port in the northwest of the Demon Continent, called Krasma in this translation. The city trades with the sea folk, whose sweet liquor is sold in local taverns."
+    pt-BR: "Um porto no noroeste do Continente Demoníaco, chamado Krasma no EPUB. A cidade comercia com o povo do mar, cujo licor doce é vendido nas tavernas locais."
+  from: "kurasuma-kishirika"
+  revealed: "v6-interlude"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB interlude «The Two She Encountered» · Roxy’s party stays in the prosperous northern port and samples liquor from the sea folk"
+- place: "sanakia"
+  description:
+    en-US: "A kingdom of irrigated rice fields on the road from Shirone toward the sea crossing to Millis."
+    pt-BR: "Um reino de arrozais irrigados no caminho de Shirone para a travessia marítima até Millis."
+  from: "sanakia-escort"
+  revealed: "v6-extra"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-6/"
+    locator: "Vol. 6, EPUB extra chapter · Ginger accompanies Lilia and Aisha through Sanakia’s rice fields after leaving Shirone"

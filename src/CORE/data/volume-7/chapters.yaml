@@ -1,0 +1,64 @@
+- id: "v7-01"
+  title:
+    en-US: "Chapter 1 · The Brokenhearted Magician"
+    pt-BR: "Capítulo 1 · O Mago de Coração Partido"
+  moment: "rosenburg-arrival"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-7/"
+    locator: "Vol. 7, EPUB ch. 1 · Rudeus arrives in Rosenburg after traveling north with Bruno’s caravan and Counter Arrow"
+- id: "v7-02"
+  title:
+    en-US: "Chapter 2 · Luster Grizzlies"
+    pt-BR: "Capítulo 2 · Os Ursos Esplendorosos"
+  moment: "cucuru-grizzlies"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-7/"
+    locator: "Vol. 7, EPUB ch. 2 · Rudeus and Counter Arrow encounter the bears near Lake Cucuru"
+- id: "v7-03"
+  title:
+    en-US: "Chapter 3 · Quagmire Rudeus"
+    pt-BR: "Capítulo 3 · Rudeus Atoleiro"
+  moment: "galgau-expedition"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-7/"
+    locator: "Vol. 7, EPUB ch. 3 · Counter Arrow and Stepped Leader encounter each other at the Galgau Ruins"
+- id: "v7-04"
+  title:
+    en-US: "Chapter 4 · Forest at Night"
+    pt-BR: "Capítulo 4 · A Floresta à Noite"
+  moment: "trier-rescue"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-7/"
+    locator: "Vol. 7, EPUB ch. 4 · Rudeus searches for Sara in Trier Forest after Counter Arrow returns to Rosenburg"
+- id: "v7-05"
+  title:
+    en-US: "Chapter 5 · Abrupt Approach"
+    pt-BR: "Capítulo 5 · Aproximação Abrupta"
+  moment: "rosenburg-sara-outing"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-7/"
+    locator: "Vol. 7, EPUB ch. 5 · Rudeus and Sara shop together in Rosenburg"
+- id: "v7-06"
+  title:
+    en-US: "Chapter 6 · Impotent Magician"
+    pt-BR: "Capítulo 6 · O Mago Impotente"
+  moment: "rosenburg-soldat-departure"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-7/"
+    locator: "Vol. 7, EPUB ch. 6 · Sara and Suzanne encounter Rudeus and Soldat just before he leaves town"
+- id: "v7-epilogue"
+  title:
+    en-US: "Epilogue"
+    pt-BR: "Epílogo"
+  moment: "elinalise-reports-of-quagmire"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-7/"
+    locator: "Vol. 7, EPUB epilogue · Elinalise hears that Rudeus was last seen in Pipin and sets out to find him"
+- id: "v7-extra"
+  title:
+    en-US: "Extra Chapter · Ruler of the Ranoa University of Magic"
+    pt-BR: "Capítulo Extra · A Governante da Universidade de Magia de Ranoa"
+  moment: "ranoa-ariel-recruitment"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-7/"
+    locator: "Vol. 7, EPUB extra chapter · Ariel’s inner circle considers possible recruits at the university"

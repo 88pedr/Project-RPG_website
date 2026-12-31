@@ -1,0 +1,96 @@
+- id: "v8-01"
+  title:
+    en-US: "Chapter 1 · Letter of Invitation"
+    pt-BR: "Capítulo 1 · Carta-Convite"
+  moment: "pipin-university-invitation"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-8/"
+    locator: "Vol. 8, EPUB ch. 1 · The prologue places Rudeus and his meeting with Elinalise in Pipin in K422; chapter 1 continues at the same inn"
+- id: "v8-02"
+  title:
+    en-US: "Chapter 2 · Entrance Exam"
+    pt-BR: "Capítulo 2 · Exame de Admissão"
+  moment: "ranoa-entrance-exam"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-8/"
+    locator: "Vol. 8, EPUB ch. 2 · The travelers reach Sharia after setting out when the snow begins to melt; the chronology places enrollment in K422"
+- id: "v8-03"
+  title:
+    en-US: "Chapter 3 · First Day of School"
+    pt-BR: "Capítulo 3 · Primeiro Dia de Escola"
+  moment: "ranoa-first-day"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-8/"
+    locator: "Vol. 8, EPUB ch. 3 · The ceremony and homeroom mark the start of Rudeus’s first term"
+- id: "v8-sylphiette-1"
+  title:
+    en-US: "Interlude · Sylphiette (Part 1)"
+    pt-BR: "História Paralela · Sylphiette (Parte 1)"
+  moment: "sharia-sylphiette-routine"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-8/"
+    locator: "Vol. 8, EPUB interlude «Sylphiette (Part 1)» · Sylphiette describes her morning routine, classes and a shopping trip during the cold part of the school term"
+- id: "v8-04"
+  title:
+    en-US: "Chapter 4 · The Beginning of My School Life"
+    pt-BR: "Capítulo 4 · O Começo da Minha Vida Escolar"
+  moment: "ranoa-teleportation-research"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-8/"
+    locator: "Vol. 8, EPUB ch. 4 · Rudeus says about a month has passed since he enrolled"
+- id: "v8-05"
+  title:
+    en-US: "Chapter 5 · An Unreachable Power (Part 1)"
+    pt-BR: "Capítulo 5 · Um Poder Inacessível (Parte 1)"
+  moment: "ranoa-figure-making"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-8/"
+    locator: "Vol. 8, EPUB ch. 5 · The lessons begin after Rudeus and Fitz start working together on teleportation"
+- id: "v8-06"
+  title:
+    en-US: "Chapter 6 · An Unreachable Power (Part 2)"
+    pt-BR: "Capítulo 6 · Um Poder Inacessível (Parte 2)"
+  moment: "sharia-juliette"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-8/"
+    locator: "Vol. 8, EPUB ch. 6 · The three visit the market after deciding to look for someone who can learn to make figurines"
+- id: "v8-07"
+  title:
+    en-US: "Chapter 7 · The Kidnapping and Confinement of Beast Girls (Part 1)"
+    pt-BR: "Capítulo 7 · O Sequestro e o Confinamento das Garotas Feras (Parte 1)"
+  moment: "ranoa-broken-figurine"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-8/"
+    locator: "Vol. 8, EPUB ch. 7 · Zanoba says about a month has passed since Juliette became Rudeus’s apprentice"
+- id: "v8-08"
+  title:
+    en-US: "Chapter 8 · The Kidnapping and Confinement of Beast Girls (Part 2)"
+    pt-BR: "Capítulo 8 · O Sequestro e o Confinamento das Garotas Feras (Parte 2)"
+  moment: "ranoa-dormitory-resolution"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-8/"
+    locator: "Vol. 8, EPUB ch. 8 · The dormitory confrontation follows chapter 7 and the dispute is resolved the next day"
+- id: "v8-sylphiette-2"
+  title:
+    en-US: "Interlude · Sylphiette (Part 2)"
+    pt-BR: "História Paralela · Sylphiette (Parte 2)"
+  moment: "ranoa-sylphiette-observes"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-8/"
+    locator: "Vol. 8, EPUB interlude «Sylphiette (Part 2)» · Linia and Pursena are already calling Rudeus their boss, which follows the dormitory dispute"
+- id: "v8-epilogue"
+  title:
+    en-US: "Epilogue"
+    pt-BR: "Epílogo"
+  moment: "ogre-island-departure"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-8/"
+    locator: "Vol. 8, EPUB epilogue · The island scene takes place during Rudeus’s early school life, before Badigadi reaches Sharia"
+- id: "v8-extra"
+  title:
+    en-US: "Extra Chapter · Juliette and Manners"
+    pt-BR: "Capítulo Extra · Juliette e Boas-Maneiras"
+  moment: "ranoa-juliette-lunch"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-8/"
+    locator: "Vol. 8, EPUB extra chapter · Juliette is apprenticed to Rudeus and Linia and Pursena already call him their boss"

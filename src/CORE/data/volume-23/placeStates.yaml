@@ -1,0 +1,47 @@
+- place: "aluce"
+  description:
+    en-US: "The Skyfolk welcome the travelers after hearing Perugius’s name."
+    pt-BR: "O Povo do Céu recebe os viajantes ao ouvir o nome de Perugius."
+  from: "aluce-greyrat-arrival"
+  revealed: "v23-03"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-23/"
+    locator: "Vol. 23, EPUB ch. 3 · The travelers enter the settlement and stay overnight."
+- place: "mount-aluce"
+  description:
+    en-US: "Perugius uses the old sanctuary’s font to christen Sieghart."
+    pt-BR: "Perugius usa a fonte do antigo santuário para batizar Sieghart."
+  from: "mount-aluce-saladin-christening"
+  revealed: "v23-04"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-23/"
+    locator: "Vol. 23, EPUB ch. 4 · Sylvaril carries the baby to the font in the shrine."
+- place: "chaos-breaker"
+  description:
+    en-US: "Nanahoshi and Perugius prepare an experimental teleportation apparatus in the fortress’s lower levels."
+    pt-BR: "Nanahoshi e Perugius preparam um dispositivo experimental de teletransporte nos andares inferiores da fortaleza."
+  from: "chaos-breaker-nanahoshi-test"
+  through: "chaos-breaker-nanahoshi-test"
+  revealed: "v23-05"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-23/"
+    locator: "Vol. 23, EPUB ch. 5 · The group gathers beside the circle to test it."
+- place: "chaos-breaker"
+  description:
+    en-US: "Nanahoshi enters stasis in her quarters while Perugius continues work on the device."
+    pt-BR: "Nanahoshi entra em estase em seus aposentos, enquanto Perugius segue trabalhando no dispositivo."
+  from: "chaos-breaker-nanahoshi-stasis"
+  through: "fort-necross-kishirika-search"
+  revealed: "v23-06"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-23/"
+    locator: "Vol. 23, EPUB ch. 6 · Perugius agrees to help Nanahoshi and vows to continue the work."
+- place: "holy-land-of-swords"
+  description:
+    en-US: "Jino has replaced Gall as Sword God, and challengers flock to the training hall."
+    pt-BR: "Jino assume o título de Deus da Espada no lugar de Gall, e desafiantes se reúnem na sala de treino."
+  from: "sword-sanctuary-eris-return"
+  revealed: "v23-07"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-23/"
+    locator: "Vol. 23, EPUB ch. 7 · Nina tells Eris and Rudeus about the change in leadership."

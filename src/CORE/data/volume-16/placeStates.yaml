@@ -1,0 +1,50 @@
+- place: "sharia-workshop-cabin"
+  description:
+    en-US: "Orsted uses the workshop cabin outside Sharia as a place to meet with Rudeus. Zanoba brings the remains of the armor here."
+    pt-BR: "Orsted usa a cabana da oficina fora de Sharia para se reunir com Rudeus. Zanoba traz para lá os restos da armadura."
+  from: "sharia-cabin-first-mission"
+  through: "sharia-asura-party-departure"
+  revealed: "v16-01"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-16/"
+    locator: "Vol. 16, EPUB ch. 1 · Rudeus finds Zanoba by the remains of the armor outside the cabin and goes inside with Orsted."
+- place: "sharia-greyrat-house"
+  description:
+    en-US: "The Greyrats gather in the garden for the summoning. Leo, the sacred beast Rudeus met in the Great Forest, joins the household as its guardian."
+    pt-BR: "Os Greyrat se reúnem no jardim para a invocação. Léo, a fera sagrada que Rudeus conheceu na Grande Floresta, passa a proteger a família."
+  from: "sharia-leo-summoning"
+  through: "sharia-leo-summoning"
+  revealed: "v16-02"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-16/"
+    locator: "Vol. 16, EPUB ch. 2 · Eris recognizes the beast from the Doldia village, and Rudeus names him Leo."
+- place: "sharia-greyrat-house"
+  description:
+    en-US: "Leo guards the entrance and makes rounds of the Greyrat house. The family gives him a collar and builds him a large doghouse."
+    pt-BR: "Léo guarda a entrada e faz rondas pela casa dos Greyrat. A família lhe dá uma coleira e constrói uma casinha para ele."
+  from: "sharia-luke-asks-for-help"
+  through: "sharia-asura-party-departure"
+  revealed: "v16-03"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-16/"
+    locator: "Vol. 16, EPUB ch. 3 · Rudeus describes Leo’s routine at the house two days after the summoning."
+- place: "chaos-breaker"
+  description:
+    en-US: "Sylvaril serves tea in the garden while Ariel and her companions discuss how to win Perugius’s support. The map shows the mobile fortress schematically."
+    pt-BR: "Sylvaril serve chá no jardim enquanto Ariel e seus companheiros discutem como conquistar o apoio de Perugius. O mapa representa a fortaleza móvel de forma esquemática."
+  from: "chaos-breaker-ariel-tea"
+  through: "hyleth-library-labyrinth-visit"
+  revealed: "v16-05"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-16/"
+    locator: "Vol. 16, EPUB ch. 5 · Rudeus finds Ariel and Nanahoshi at tea, with Sylphiette and Luke nearby."
+- place: "chaos-breaker"
+  description:
+    en-US: "Perugius receives Ariel in the audience chamber and agrees to lend his support after hearing her answer. The map shows the mobile fortress schematically."
+    pt-BR: "Perugius recebe Ariel na sala de audiências e concorda em apoiá-la depois de ouvir sua resposta. O mapa representa a fortaleza móvel de forma esquemática."
+  from: "chaos-breaker-ariel-audience"
+  through: "sharia-asura-party-departure"
+  revealed: "v16-08"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-16/"
+    locator: "Vol. 16, EPUB ch. 8 · Ariel answers Perugius’s question in the audience chamber, with his followers and her companions in attendance."

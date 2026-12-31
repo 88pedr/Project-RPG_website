@@ -1,0 +1,112 @@
+- id: "v19-01"
+  title:
+    en-US: "Zanoba’s Decision"
+    pt-BR: "A Decisão de Zanoba"
+  moment: "ranoa-zanoba-recall"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 1 · Contents and chapter heading."
+- id: "v19-02"
+  title:
+    en-US: "Bad Omens"
+    pt-BR: "Maus Presságios"
+  moment: "chaos-breaker-zanoba-farewell"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 2 · Contents and chapter heading."
+- id: "v19-03"
+  title:
+    en-US: "The Return to Shirone"
+    pt-BR: "O Retorno a Shirone"
+  moment: "ratakia-zanoba-return"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 3 · Contents and chapter heading."
+- id: "v19-04"
+  title:
+    en-US: "King Pax"
+    pt-BR: "Rei Pax"
+  moment: "ratakia-pax-audience"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 4 · Contents and chapter heading."
+- id: "v19-05"
+  title:
+    en-US: "Fort Karon"
+    pt-BR: "Forte Karon"
+  moment: "fort-karon-zanoba-arrival"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 5 · Contents and chapter heading."
+- id: "v19-06"
+  title:
+    en-US: "Preparations for War"
+    pt-BR: "Preparativos para a Guerra"
+  moment: "fort-karon-defenses"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 6 · Contents and chapter heading."
+- id: "v19-07"
+  title:
+    en-US: "The Battle"
+    pt-BR: "A Batalha"
+  moment: "fort-karon-battle"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 7 · Contents and chapter heading."
+- id: "v19-08"
+  title:
+    en-US: "An Urgent Message, and Zanoba’s True Feelings"
+    pt-BR: "Uma Mensagem Urgente e os Verdadeiros Sentimentos de Zanoba"
+  moment: "fort-karon-ginger-message"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 8 · Contents and chapter heading."
+- id: "v19-09"
+  title:
+    en-US: "To Pax’s Side"
+    pt-BR: "Do Lado de Pax"
+  moment: "ratakia-palace-siege"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 9 · Contents and chapter heading."
+- id: "v19-10"
+  title:
+    en-US: "Wasted Effort All Around"
+    pt-BR: "Esforços Feitos em Pedaços"
+  moment: "ratakia-pax-final-confrontation"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 10 · Contents and chapter heading."
+- id: "v19-11"
+  title:
+    en-US: "Aftermath"
+    pt-BR: "Consequências"
+  moment: "ratakia-pax-aftermath"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 11 · Contents and chapter heading."
+- id: "v19-12"
+  title:
+    en-US: "Zanoba’s Chosen Path"
+    pt-BR: "O Caminho Que Zanoba Escolheu"
+  moment: "sharia-shirone-debrief"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 12 · Contents and chapter heading."
+- id: "v19-13"
+  title:
+    en-US: "It’s All Right to Be Happy"
+    pt-BR: "Tudo Bem Ser Feliz"
+  moment: "sharia-ars-first-meeting"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB ch. 13 · Contents and chapter heading."
+- id: "v19-extra"
+  title:
+    en-US: "The Death God and the Gluttonous Prince"
+    pt-BR: "O Deus da Morte e o Príncipe Glutão"
+  moment: "king-dragon-pax-randolph-stew"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-19/"
+    locator: "Vol. 19, EPUB extra · Contents and chapter heading."

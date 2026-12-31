@@ -1,0 +1,40 @@
+- place: "sharia"
+  description:
+    en-US: "The first Zanoba Store opens in the workshop district to sell figures."
+    pt-BR: "A primeira Loja Zanoba abre no distrito de oficinas para vender estatuetas."
+  from: "sharia-zanoba-store"
+  through: "ranoa-rudeus-graduation"
+  revealed: "v20-02"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-20/"
+    locator: "Vol. 20, EPUB ch. 2 · Rudeus establishes the business with Zanoba and Juliette."
+- place: "millishion"
+  description:
+    en-US: "The group reaches the capital, where the Millis church and the noble households have their own districts."
+    pt-BR: "O grupo chega à capital, onde a Igreja de Millis e as famílias nobres ocupam distritos próprios."
+  from: "millishion-greyrat-party-arrival"
+  through: "millishion-cliff-homecoming"
+  revealed: "v20-06"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-20/"
+    locator: "Vol. 20, EPUB ch. 6 · The party arrives at Millishion and Cliff guides it toward his residence."
+- place: "millishion"
+  description:
+    en-US: "The Latria household receives Zenith. Claire has her examined by the family physician."
+    pt-BR: "A família Latria recebe Zenith. Claire pede ao médico da família que a examine."
+  from: "millishion-latria-visit"
+  through: "millishion-latria-visit"
+  revealed: "v20-08"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-20/"
+    locator: "Vol. 20, EPUB ch. 8 · The reunion takes place at the Latria residence."
+- place: "millishion"
+  description:
+    en-US: "The inner precinct of the Millis church houses the papal court. The Temple Knights escort the Blessed Child."
+    pt-BR: "A área interna da Igreja de Millis abriga a corte papal. Os Cavaleiros do Templo escoltam a Criança Abençoada."
+  from: "millishion-blessed-child-encounter"
+  through: "millishion-pope-audience"
+  revealed: "v20-09"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-20/"
+    locator: "Vol. 20, EPUB ch. 9 · Cliff guides Rudeus through the church headquarters."

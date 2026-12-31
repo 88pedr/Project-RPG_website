@@ -1,0 +1,120 @@
+- place: "rapan"
+  description:
+    en-US: "Twelve pale pillars surround the labyrinth city. Shops and adventurer lodgings serve visitors, and the adventurers’ guild occupies a building carved from stone near the center."
+    pt-BR: "Doze pilares claros cercam a cidade dos labirintos. Lojas e pousadas atendem os visitantes, e a Guilda dos Aventureiros ocupa um prédio talhado na pedra perto do centro."
+  from: "rapan-reunion-at-the-inn"
+  through: "sharia-visit-to-pauls-grave"
+  revealed: "v12-01"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 1 · Rudeus describes Rapan and visits the guild before Geese takes him to the inn."
+- place: "teleportation-labyrinth"
+  description:
+    en-US: "The expedition studies a guide to the labyrinth. Teleportation circles connect its passages, and the party prepares a map before returning to search deeper."
+    pt-BR: "A expedição estuda um guia do labirinto. Círculos de teletransporte ligam as passagens, e o grupo prepara um mapa antes de avançar nas buscas."
+  from: "rapan-labyrinth-planning"
+  through: "rapan-labyrinth-planning"
+  revealed: "v12-02"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 2 · Paul’s group consults the guidebook and marks the route it already knows."
+- place: "teleportation-labyrinth"
+  description:
+    en-US: "The entrance resembles an ordinary cave. Inside, spiderwebs cover the upper passages, and circles connect chambers and floors. Some circles send anyone who steps on them to an unmapped spot."
+    pt-BR: "A entrada parece uma caverna comum. No interior, teias cobrem as passagens superiores e círculos ligam câmaras e andares. Alguns círculos levam quem pisa neles a pontos ainda não mapeados."
+  from: "teleportation-labyrinth-first-descent"
+  through: "rapan-roxy-recovers"
+  revealed: "v12-03"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 3 · The expedition enters the cave and follows a known route through the first three floors."
+- place: "teleportation-labyrinth"
+  description:
+    en-US: "Below the upper tunnels, the fourth floor has corridors of worked stone. The expedition maps the lower levels and prepares for the creatures that guard them."
+    pt-BR: "Abaixo dos túneis superiores, o quarto piso tem corredores de pedra trabalhada. A expedição mapeia os níveis inferiores e se prepara para as criaturas que os guardam."
+  from: "teleportation-labyrinth-deeper-floors"
+  through: "teleportation-labyrinth-deeper-floors"
+  revealed: "v12-06"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 6 · The party maps the third floor, then recognizes the stonework of the fourth floor."
+- place: "teleportation-labyrinth"
+  description:
+    en-US: "The circles on the sixth floor can send travelers to different destinations. The expedition looks for a route beyond the apparent dead end."
+    pt-BR: "Os círculos do sexto piso podem levar os viajantes a destinos diferentes. A expedição procura uma passagem além do aparente fim do caminho."
+  from: "teleportation-labyrinth-sixth-floor"
+  through: "teleportation-labyrinth-sixth-floor"
+  revealed: "v12-07"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 7 · The group compares the sixth-floor circles with the guidebook and looks for another route."
+- place: "teleportation-labyrinth"
+  description:
+    en-US: "A hidden route leads to a pillared chamber. A nine-headed hydra guards the crystal holding Zenith."
+    pt-BR: "Uma passagem oculta leva a uma câmara com pilares. Uma hidra de nove cabeças guarda o cristal que aprisiona Zenith."
+  from: "teleportation-labyrinth-guardian"
+  through: "teleportation-labyrinth-final-battle"
+  revealed: "v12-08"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 8 · The expedition reaches the pillared chamber and recognizes Zenith in the crystal."
+- place: "teleportation-labyrinth"
+  description:
+    en-US: "The expedition leaves the deepest chamber after freeing Zenith and returns to Rapan."
+    pt-BR: "A expedição sai da câmara mais profunda após libertar Zenith e retorna a Rapan."
+  from: "rapan-zenith-awakens"
+  through: "sharia-visit-to-pauls-grave"
+  revealed: "v12-10"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 10 · The survivors carry Zenith to the surface and travel back to the city."
+- place: "sharia-greyrat-house"
+  description:
+    en-US: "The garden has more pots and trees than before the travelers left. Aisha has kept the house while Sylphiette awaits the baby."
+    pt-BR: "O jardim tem mais vasos e árvores do que antes da partida. Aisha cuidou da casa enquanto Sylphiette aguarda o bebê."
+  from: "sharia-greyrat-homecoming"
+  through: "sharia-begaritt-report"
+  revealed: "v12-13"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 13 · Rudeus notices the changes in the garden and is greeted by Aisha and Sylphiette."
+- place: "sharia-greyrat-house"
+  description:
+    en-US: "The Greyrat house now accommodates the family members who returned from Begaritt. Lilia helps care for Zenith, and Dillo rests by the hearth."
+    pt-BR: "A casa dos Greyrat acolhe os familiares que voltaram de Begaritt. Lilia ajuda a cuidar de Zenith, e Tu descansa junto à lareira."
+  from: "sharia-family-conversation"
+  through: "sharia-family-conversation"
+  revealed: "v12-15"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 15 · The family prepares quarters in the house for Lilia and Zenith and lets the armadillo stay indoors."
+- place: "sharia-greyrat-house"
+  description:
+    en-US: "Zenith and Roxy have their own rooms, and Lucy is born at home during a snowfall."
+    pt-BR: "Zenith e Roxy têm seus próprios quartos, e Lucy nasce em casa durante uma nevasca."
+  from: "sharia-lucy-birth"
+  through: "ranoa-norn-sword-training"
+  revealed: "v12-16"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 16 · The chapter describes the new living arrangements and Lucy’s birth at home."
+- place: "sharia"
+  description:
+    en-US: "A cemetery for nobles stands on a low hill outside Sharia. Paul’s grave is marked by a rounded headstone in the Ranoa style."
+    pt-BR: "Um cemitério para nobres fica numa colina baixa nos arredores de Sharia. O túmulo de Paul tem uma lápide arredondada no estilo de Ranoa."
+  from: "sharia-visit-to-pauls-grave"
+  through: "sharia-visit-to-pauls-grave"
+  revealed: "v12-16"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 16 · Rudeus goes to the low hill outside the city and visits Paul’s grave the day after Lucy’s birth."
+- place: "ranoa-academy"
+  description:
+    en-US: "The university houses students in shared dormitory rooms. Roxy joins its teaching staff after returning from Begaritt."
+    pt-BR: "A universidade aloja os alunos em quartos compartilhados. Roxy passa a dar aulas na instituição depois de voltar de Begaritt."
+  from: "sharia-lucy-birth"
+  through: "sharia-visit-to-pauls-grave"
+  revealed: "v12-16"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-12/"
+    locator: "Vol. 12, EPUB ch. 16 · Rudeus mentions that Roxy has become a teacher at the university before describing Lucy’s birth."

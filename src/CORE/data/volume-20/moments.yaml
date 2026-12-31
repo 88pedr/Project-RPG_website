@@ -1,0 +1,105 @@
+- id: "sharia-cliff-millis-plans"
+  order: 2340
+  date:
+    kind: "range"
+    from:
+      year: 427
+    to:
+      year: 428
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-20/"
+    locator: "Vol. 20, EPUB ch. 1 · A month after the Shirone expedition, Rudeus visits Cliff’s apartment to discuss Cliff’s plans for Millis. Elinalise is there with their baby."
+- id: "sharia-zanoba-store"
+  order: 2350
+  date:
+    kind: "range"
+    from:
+      year: 427
+    to:
+      year: 428
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-20/"
+    locator: "Vol. 20, EPUB ch. 2 · Rudeus visits Zanoba’s new home and workshop. Zanoba and Juliette work on the figures, with Ginger there when they discuss the project."
+- id: "ranoa-cliff-student-council"
+  order: 2360
+  date:
+    kind: "range"
+    from:
+      year: 427
+    to:
+      year: 428
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-20/"
+    locator: "Vol. 20, EPUB ch. 3 · After presenting his research, Cliff helps Norn and the student council respond to reports of a ghost on campus."
+- id: "ranoa-cliff-zanoba-graduation"
+  order: 2370
+  date:
+    kind: "year"
+    year: 428
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-20/"
+    locator: "Vol. 20, EPUB ch. 4 · Cliff and Zanoba graduate in the university auditorium. Ginger and Juliette greet Zanoba afterward, while Norn leads the student council and Roxy attends as a teacher."
+- id: "ars-nina-isolde-visit"
+  order: 2380
+  date:
+    kind: "year"
+    year: 428
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-20/"
+    locator: "Vol. 20, EPUB interlude 1 · Nina spots Eris with Lucie during the summer festivities in Ars. The narrator identifies their other companions, and Nina visits Isolde’s school."
+- id: "sharia-aisha-norn-coming-of-age"
+  order: 2390
+  date:
+    kind: "year"
+    year: 428
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-20/"
+    locator: "Vol. 20, EPUB interlude 2 · The Greyrats host a joint fifteenth birthday celebration. Linia and Pursena bring members of the mercenary band to congratulate Aisha."
+- id: "ranoa-rudeus-graduation"
+  order: 2400
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-20/"
+    locator: "Vol. 20, EPUB ch. 5 · A year after Cliff and Zanoba’s graduation, Rudeus attends his own ceremony at the university."
+- id: "millishion-greyrat-party-arrival"
+  order: 2410
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-20/"
+    locator: "Vol. 20, EPUB ch. 6 · After crossing by teleportation and traveling through the forest and along the highway, Rudeus, Cliff, Zenith and Aisha reach Millishion."
+- id: "millishion-cliff-homecoming"
+  order: 2420
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-20/"
+    locator: "Vol. 20, EPUB ch. 7 · Cliff brings the three guests to the residence assigned to his grandfather in the Divine District."
+- id: "millishion-latria-visit"
+  order: 2430
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-20/"
+    locator: "Vol. 20, EPUB ch. 8 · Rudeus and Aisha accompany Zenith to the Latria mansion. Claire asks her physician Ander Berkeley to examine Zenith."
+- id: "millishion-blessed-child-encounter"
+  order: 2440
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-20/"
+    locator: "Vol. 20, EPUB ch. 9 · Cliff takes Rudeus to the church headquarters, where Rudeus meets the Blessed Child and her escort led by Therese."
+- id: "millishion-pope-audience"
+  order: 2450
+  date:
+    kind: "year"
+    year: 429
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-20/"
+    locator: "Vol. 20, EPUB ch. 10 · Cliff introduces Rudeus to Pope Harry Grimor. Later that day, Wendy tells Rudeus and Aisha that Geese came to the residence and went out with Zenith."

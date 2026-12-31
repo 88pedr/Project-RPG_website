@@ -1,0 +1,729 @@
+- character: "roxy"
+  certainty: "estimated"
+  target: "area"
+  geometry: "central-continent"
+  from: "ruijerd-camp"
+  through: "depart-rikarisu"
+  revealed: "v2-epilogue"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 8 · Roxy leaves Shirone; epilogue · she reaches Fittoa six months after the incident via the Central Continent’s main highway
+  reason:
+    en-US: Roxy leaves Shirone and later reaches Fittoa via the main highway. The journey supports an estimate on the Central Continent, with her progress along the route unknown.
+    pt-BR: Roxy sai de Shirone e chega a Fittoa pela rodovia principal. A viagem sustenta a estimativa no Continente Central, com o ponto exato do trajeto em aberto.
+- character: "ghislaine"
+  certainty: "estimated"
+  target: "area"
+  geometry: "ejin"
+  from: "ruijerd-camp"
+  revealed: "v2-extra"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, extra chapter · Ghislaine lands in the Ejin Forest and searches there for her companions
+  reason:
+    en-US: Ghislaine lands in Ejin and spends time searching for the others. She is likely around the forest during the first hours after the displacement.
+    pt-BR: Ghislaine chega à Floresta de Ejin e passa um tempo procurando os outros. É provável que esteja na região nas primeiras horas após a dispersão.
+- character: "paul"
+  certainty: "estimated"
+  target: "area"
+  geometry: "buena-surroundings"
+  from: "roa-arrival"
+  through: "demon-language"
+  revealed: "v2-01"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, vol. 1, chs. 6 and 10–11 · Paul is assigned to Buena; the household lives there at Rudeus’s departure
+  reason:
+    en-US: Paul is stationed in Buena. Zenith and Lilia live there with the family, so their residence and Paul’s duties support an estimate around the village.
+    pt-BR: Paul trabalha em Buena. Zenith e Lilia moram lá com a família, então a moradia e o trabalho sustentam uma estimativa na região da vila.
+- character: "zenith"
+  certainty: "estimated"
+  target: "area"
+  geometry: "buena-surroundings"
+  from: "roa-arrival"
+  through: "demon-language"
+  revealed: "v2-01"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, vol. 1, chs. 6 and 10–11 · Paul is assigned to Buena; the household lives there at Rudeus’s departure
+  reason:
+    en-US: Paul is stationed in Buena. Zenith and Lilia live there with the family, so their residence and Paul’s duties support an estimate around the village.
+    pt-BR: Paul trabalha em Buena. Zenith e Lilia moram lá com a família, então a moradia e o trabalho sustentam uma estimativa na região da vila.
+- character: "lilia"
+  certainty: "estimated"
+  target: "area"
+  geometry: "buena-surroundings"
+  from: "roa-arrival"
+  through: "demon-language"
+  revealed: "v2-01"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, vol. 1, chs. 6 and 10–11 · Paul is assigned to Buena; the household lives there at Rudeus’s departure
+  reason:
+    en-US: Paul is stationed in Buena. Zenith and Lilia live there with the family, so their residence and Paul’s duties support an estimate around the village.
+    pt-BR: Paul trabalha em Buena. Zenith e Lilia moram lá com a família, então a moradia e o trabalho sustentam uma estimativa na região da vila.
+- character: "norn"
+  certainty: "estimated"
+  target: "area"
+  geometry: "buena-surroundings"
+  from: "roa-arrival"
+  through: "demon-language"
+  revealed: "v2-01"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, vol. 1, chs. 9–10 · Norn and Aisha are born and live at the Greyrat home in Buena
+  reason:
+    en-US: Norn and Aisha are still young and live with their family in Buena. The family home is the basis for their estimated location.
+    pt-BR: Norn e Aisha são pequenas e moram com a família em Buena. A moradia da família sustenta a estimativa da posição das duas.
+- character: "aisha"
+  certainty: "estimated"
+  target: "area"
+  geometry: "buena-surroundings"
+  from: "roa-arrival"
+  through: "demon-language"
+  revealed: "v2-01"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, vol. 1, chs. 9–10 · Norn and Aisha are born and live at the Greyrat home in Buena
+  reason:
+    en-US: Norn and Aisha are still young and live with their family in Buena. The family home is the basis for their estimated location.
+    pt-BR: Norn e Aisha são pequenas e moram com a família em Buena. A moradia da família sustenta a estimativa da posição das duas.
+- character: "sylphiette"
+  certainty: "estimated"
+  target: "area"
+  geometry: "buena-surroundings"
+  from: "roa-arrival"
+  through: "fittoa-displacement"
+  revealed: "v2-01"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 1 · Rudeus tells Philip he left Sylphy in Buena; vol. 1, ch. 7 · her father works locally
+  reason:
+    en-US: Rudeus left Sylphy in Buena, where her father lives and works. Her family’s home is the basis for the regional estimate.
+    pt-BR: Rudeus deixou Sylphy em Buena, onde o pai dela mora e trabalha. A moradia da família sustenta a estimativa na região da vila.
+- character: "paul"
+  certainty: "estimated"
+  target: "area"
+  geometry: "buena-surroundings"
+  from: "rudeus-birthday"
+  through: "fittoa-displacement"
+  revealed: "v2-07"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 7 · Eris reports that Paul has duties involving the nearby woods and that Zenith stayed with the sick girls
+  reason:
+    en-US: Eris says Paul was kept away by increased monster activity and Zenith stayed with both sick girls. Rudeus expects Lilia to be helping at home in Buena.
+    pt-BR: Eris diz que Paul ficou ocupado com os monstros e que Zenith ficou com as duas meninas doentes. Rudeus supõe que Lilia esteja ajudando em casa, em Buena.
+- character: "zenith"
+  certainty: "estimated"
+  target: "area"
+  geometry: "buena-surroundings"
+  from: "rudeus-birthday"
+  through: "fittoa-displacement"
+  revealed: "v2-07"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 7 · Eris reports that Paul has duties involving the nearby woods and that Zenith stayed with the sick girls
+  reason:
+    en-US: Eris says Paul was kept away by increased monster activity and Zenith stayed with both sick girls. Rudeus expects Lilia to be helping at home in Buena.
+    pt-BR: Eris diz que Paul ficou ocupado com os monstros e que Zenith ficou com as duas meninas doentes. Rudeus supõe que Lilia esteja ajudando em casa, em Buena.
+- character: "lilia"
+  certainty: "estimated"
+  target: "area"
+  geometry: "buena-surroundings"
+  from: "rudeus-birthday"
+  through: "fittoa-displacement"
+  revealed: "v2-07"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 7 · Eris reports that Paul has duties involving the nearby woods and that Zenith stayed with the sick girls
+  reason:
+    en-US: Eris says Paul was kept away by increased monster activity and Zenith stayed with both sick girls. Rudeus expects Lilia to be helping at home in Buena.
+    pt-BR: Eris diz que Paul ficou ocupado com os monstros e que Zenith ficou com as duas meninas doentes. Rudeus supõe que Lilia esteja ajudando em casa, em Buena.
+- character: "norn"
+  certainty: "estimated"
+  target: "area"
+  geometry: "buena-surroundings"
+  from: "rudeus-birthday"
+  through: "fittoa-displacement"
+  revealed: "v2-07"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 7 · Eris reports that Paul has duties involving the nearby woods and that Zenith stayed with the sick girls
+  reason:
+    en-US: Eris says Paul was kept away by increased monster activity and Zenith stayed with both sick girls. Rudeus expects Lilia to be helping at home in Buena.
+    pt-BR: Eris diz que Paul ficou ocupado com os monstros e que Zenith ficou com as duas meninas doentes. Rudeus supõe que Lilia esteja ajudando em casa, em Buena.
+- character: "aisha"
+  certainty: "estimated"
+  target: "area"
+  geometry: "buena-surroundings"
+  from: "rudeus-birthday"
+  through: "fittoa-displacement"
+  revealed: "v2-07"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 7 · Eris reports that Paul has duties involving the nearby woods and that Zenith stayed with the sick girls
+  reason:
+    en-US: Eris says Paul was kept away by increased monster activity and Zenith stayed with both sick girls. Rudeus expects Lilia to be helping at home in Buena.
+    pt-BR: Eris diz que Paul ficou ocupado com os monstros e que Zenith ficou com as duas meninas doentes. Rudeus supõe que Lilia esteja ajudando em casa, em Buena.
+- character: "philip"
+  certainty: "estimated"
+  target: "area"
+  geometry: "roa-surroundings"
+  from: "roa-rescue"
+  through: "fittoa-displacement"
+  revealed: "v2-01"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 1 · Philip and Sauros receive Rudeus at the Boreas manor in Roa
+  reason:
+    en-US: The Boreas household is based in Roa, where Philip and Sauros receive Rudeus. Their duties make the city and its vicinity the likely area between appearances.
+    pt-BR: A família Boreas vive em Roa, onde Philip e Sauros recebem Rudeus. As funções dos dois sustentam a estimativa na cidade e nos arredores entre suas aparições.
+- character: "sauros"
+  certainty: "estimated"
+  target: "area"
+  geometry: "roa-surroundings"
+  from: "roa-rescue"
+  through: "fittoa-displacement"
+  revealed: "v2-01"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 1 · Philip and Sauros receive Rudeus at the Boreas manor in Roa
+  reason:
+    en-US: The Boreas household is based in Roa, where Philip and Sauros receive Rudeus. Their duties make the city and its vicinity the likely area between appearances.
+    pt-BR: A família Boreas vive em Roa, onde Philip e Sauros recebem Rudeus. As funções dos dois sustentam a estimativa na cidade e nos arredores entre suas aparições.
+- character: "edna"
+  certainty: "estimated"
+  target: "area"
+  geometry: "roa-surroundings"
+  from: "roa-arrival"
+  through: "roa-lessons"
+  revealed: "v2-01"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 1 · Philip identifies Edna as Eris’s etiquette tutor
+  reason:
+    en-US: Edna teaches etiquette at the Boreas manor. That role suggests she is in or near Roa.
+    pt-BR: Edna ensina etiqueta na mansão Boreas. O trabalho dela sustenta a estimativa em Roa e arredores.
+- character: "ghislaine"
+  certainty: "estimated"
+  target: "area"
+  geometry: "roa-surroundings"
+  from: "roa-greeting"
+  revealed: "v2-side"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, side story · Ghislaine works for the Boreas household and praises Rudeus’s efforts after the reception
+  reason:
+    en-US: Ghislaine watches over Eris for the Boreas household and talks with Rudeus after the reception. She is likely in or near Roa during it.
+    pt-BR: Ghislaine protege Eris a serviço dos Boreas e fala com Rudeus após a recepção. É provável que esteja em Roa ou nos arredores durante a recepção.
+- character: "alphonse"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "roa-greeting"
+  revealed: "v2-side"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, side story · Alphonse shuts the reception-room door and speaks with Rudeus
+- character: "alphonse"
+  certainty: "estimated"
+  target: "area"
+  geometry: "roa-surroundings"
+  from: "roa-lessons"
+  through: "fittoa-displacement"
+  revealed: "v2-side"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, side story · Alphonse serves as a butler in the Boreas manor
+  reason:
+    en-US: Alphonse is a Boreas butler in Roa. His work supports an estimate in the city or its vicinity when he is offstage.
+    pt-BR: Alphonse trabalha como mordomo dos Boreas em Roa. O emprego sustenta a estimativa na cidade ou nos arredores quando ele está fora de cena.
+- character: "philip"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "roa-lessons"
+  revealed: "v2-03"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 3 · Philip discusses Eris’s lessons and meets Rudeus in the manor library
+- character: "hilda"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "roa-lessons"
+  revealed: "v2-03"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 3 · Rudeus and Eris pass Hilda inside the manor
+- character: "hilda"
+  certainty: "estimated"
+  target: "area"
+  geometry: "roa-surroundings"
+  from: "roa-market"
+  through: "fittoa-displacement"
+  revealed: "v2-03"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 3 · Hilda is introduced at the Boreas manor in Roa
+  reason:
+    en-US: Hilda lives with the Boreas household in Roa. Her residence is the basis for her estimated location.
+    pt-BR: Hilda mora com os Boreas em Roa. A residência dela sustenta a estimativa na região da cidade.
+- character: "philip"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "eris-birthday"
+  revealed: "v2-05"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 5 · Philip and Hilda welcome guests at the birthday party
+- character: "hilda"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "eris-birthday"
+  revealed: "v2-05"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 5 · Philip and Hilda welcome guests at the birthday party
+- character: "edna"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "eris-birthday"
+  revealed: "v2-05"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 5 · Edna talks to Rudeus at the party after he dances with Eris
+- character: "alphonse"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "rudeus-birthday"
+  revealed: "v2-07"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 7 · Alphonse presents the staff at Rudeus’s birthday party
+- character: "pax"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "shirone"
+  from: "fittoa-displacement"
+  revealed: "v2-08"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 8 · Pax approaches Roxy in the Shirone palace as she sees the sky change
+- character: "roxy"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "shirone"
+  from: "fittoa-displacement"
+  revealed: "v2-08"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 8 · Roxy looks out from the Shirone palace when the sky changes over Fittoa
+- character: "kishirika"
+  certainty: "confirmed"
+  target: "area"
+  geometry: "demon-continent"
+  from: "fittoa-displacement"
+  revealed: "v2-08"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 8 · the Demon Empress watches the disturbance from somewhere on the Demon Continent
+- character: "orsted"
+  certainty: "confirmed"
+  target: "area"
+  geometry: "red-dragon-mountains"
+  from: "fittoa-displacement"
+  revealed: "v2-08"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 8 · Orsted sees the disturbance from the Red Wyrm Mountains
+- character: "roxy"
+  certainty: "estimated"
+  target: "area"
+  geometry: "shirone-region"
+  from: "demon-language"
+  through: "rudeus-birthday"
+  revealed: "v2-06"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 6 · Roxy’s reply says she is still tutoring the king’s son and sending a dictionary from the palace
+  reason:
+    en-US: Roxy says in her reply that she is still teaching at the Shirone court. Her ongoing appointment is the basis for the regional estimate.
+    pt-BR: Na resposta, Roxy conta que ainda dá aulas na corte de Shirone. O trabalho sustenta a estimativa de que ela continua na região.
+- character: "paul"
+  certainty: "estimated"
+  target: "area"
+  geometry: "millis-continent"
+  from: "roxy-returns"
+  through: "holy-sword-highway-journey"
+  revealed: "v2-epilogue"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, epilogue · Paul’s posted note says Norn is in his care and gives Millishion as the search party’s contact
+  reason:
+    en-US: Paul leaves for Millis with Norn and gives the search party’s address in Millishion. Roxy infers they headed there from the note.
+    pt-BR: Paul parte para Millis com Norn e deixa o endereço da equipe de busca em Millishion. Roxy deduz pelo bilhete que eles seguiram para lá.
+- character: "norn"
+  certainty: "estimated"
+  target: "area"
+  geometry: "millis-continent"
+  from: "roxy-returns"
+  through: "millishion-arrival"
+  revealed: "v2-epilogue"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, epilogue · Paul’s posted note says Norn is in his care and gives Millishion as the search party’s contact
+  reason:
+    en-US: Paul leaves for Millis with Norn and gives the search party’s address in Millishion. Roxy infers they headed there from the note.
+    pt-BR: Paul parte para Millis com Norn e deixa o endereço da equipe de busca em Millishion. Roxy deduz pelo bilhete que eles seguiram para lá.
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "rudeus-birthday"
+  revealed: "v2-07"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 7 · The birthday gathering at the Boreas manor
+- character: "eris"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "rudeus-birthday"
+  revealed: "v2-07"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 7 · The birthday gathering at the Boreas manor
+- character: "ghislaine"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "rudeus-birthday"
+  revealed: "v2-07"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 7 · The birthday gathering at the Boreas manor
+- character: "roxy"
+  certainty: "confirmed"
+  target: "area"
+  geometry: "fittoa"
+  from: "roxy-returns"
+  revealed: "v2-epilogue"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Epilogue · Roxy visits the displaced region
+- character: "ghislaine"
+  certainty: "confirmed"
+  target: "area"
+  geometry: "ejin"
+  from: "calamity-landings"
+  revealed: "v2-extra"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Extra chapter · Ghislaine is displaced to Ejin Forest
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "roa-arrival"
+  revealed: "v2-01"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 1 · Rudeus meets Eris at the Boreas manor
+- character: "eris"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "roa-arrival"
+  revealed: "v2-01"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 1 · Rudeus meets Eris at the Boreas manor
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "roa-rescue"
+  revealed: "v2-02"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 2 · Ghislaine rescues Eris and Rudeus after they return to Roa
+- character: "eris"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "roa-rescue"
+  revealed: "v2-02"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 2 · Ghislaine rescues Eris and Rudeus after they return to Roa
+- character: "ghislaine"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "roa-rescue"
+  revealed: "v2-02"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 2 · Ghislaine rescues Eris and Rudeus after they return to Roa
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "roa-greeting"
+  revealed: "v2-side"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Side story · Eris asks her tutor for a favour at the Boreas manor
+- character: "eris"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "roa-greeting"
+  revealed: "v2-side"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Side story · Eris asks her tutor for a favour at the Boreas manor
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "roa-lessons"
+  revealed: "v2-03"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 3 · Rudeus tutors Eris and Ghislaine at the Boreas household
+- character: "eris"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "roa-lessons"
+  revealed: "v2-03"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 3 · Rudeus tutors Eris and Ghislaine at the Boreas household
+- character: "ghislaine"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "roa-lessons"
+  revealed: "v2-03"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 3 · Rudeus tutors Eris and Ghislaine at the Boreas household
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "roa-market"
+  revealed: "v2-04"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 4 · The two spend their day off at the merchants’ district
+- character: "eris"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "roa-market"
+  revealed: "v2-04"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 4 · The two spend their day off at the merchants’ district
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "eris-birthday"
+  revealed: "v2-05"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 5 · The three attend Eris’s party in Roa
+- character: "eris"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "eris-birthday"
+  revealed: "v2-05"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 5 · The three attend Eris’s party in Roa
+- character: "ghislaine"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "eris-birthday"
+  revealed: "v2-05"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 5 · The three attend Eris’s party in Roa
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "demon-language"
+  revealed: "v2-06"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 6 · Rudeus learns the Beast God language with Ghislaine during his time in Roa
+- character: "ghislaine"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "roa-arrival"
+  revealed: "v2-01"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 1 · Ghislaine accompanies Rudeus into Roa and stands in the reception room
+- character: "sauros"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "roa-arrival"
+  revealed: "v2-01"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 1 · Sauros and Philip meet Rudeus at the Boreas manor
+- character: "philip"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "roa-arrival"
+  revealed: "v2-01"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 1 · Sauros and Philip meet Rudeus at the Boreas manor
+- character: "sauros"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "roa-greeting"
+  revealed: "v2-side"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, side story · Philip speaks to Rudeus and Sauros enters the reception room
+- character: "philip"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "roa-greeting"
+  revealed: "v2-side"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, side story · Philip speaks to Rudeus and Sauros enters the reception room
+- character: "ghislaine"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "roa-market"
+  revealed: "v2-04"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 4 · Ghislaine meets Rudeus and Eris at the manor exit for the outing
+- character: "edna"
+  certainty: "estimated"
+  target: "area"
+  geometry: "roa-surroundings"
+  from: "roa-market"
+  through: "fittoa-displacement"
+  revealed: "v2-04"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 4 · Rudeus notes that Edna lives in town when he invites her to the scheduling meeting
+  reason:
+    en-US: Edna lives in Roa and continues teaching etiquette at the manor. Her home and work support the estimate around the city.
+    pt-BR: Edna mora em Roa e continua a dar aulas de etiqueta na mansão. A moradia e o trabalho sustentam a estimativa em Roa e arredores.
+- character: "sauros"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "eris-birthday"
+  revealed: "v2-05"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 5 · Sauros joins Eris and Rudeus on the floor after their dance at the manor
+- character: "eris"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "demon-language"
+  revealed: "v2-06"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 6 · Eris continues her lessons at the manor; Ghislaine describes teaching and learning there with her
+- character: "sauros"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "rudeus-birthday"
+  revealed: "v2-07"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 7 · Rudeus recognizes Sauros, Philip and Hilda among the guests at his surprise party
+- character: "philip"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "rudeus-birthday"
+  revealed: "v2-07"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 7 · Rudeus recognizes Sauros, Philip and Hilda among the guests at his surprise party
+- character: "hilda"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "rudeus-birthday"
+  revealed: "v2-07"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 7 · Rudeus recognizes Sauros, Philip and Hilda among the guests at his surprise party
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "area"
+  geometry: "fittoa"
+  from: "fittoa-displacement"
+  revealed: "v2-08"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 8 · Rudeus, Eris and Ghislaine are out in Fittoa; Almanfi confronts them as the disturbance intensifies
+- character: "eris"
+  certainty: "confirmed"
+  target: "area"
+  geometry: "fittoa"
+  from: "fittoa-displacement"
+  revealed: "v2-08"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 8 · Rudeus, Eris and Ghislaine are out in Fittoa; Almanfi confronts them as the disturbance intensifies
+- character: "ghislaine"
+  certainty: "confirmed"
+  target: "area"
+  geometry: "fittoa"
+  from: "fittoa-displacement"
+  revealed: "v2-08"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 8 · Rudeus, Eris and Ghislaine are out in Fittoa; Almanfi confronts them as the disturbance intensifies
+- character: "almanfi"
+  certainty: "confirmed"
+  target: "area"
+  geometry: "fittoa"
+  from: "fittoa-displacement"
+  revealed: "v2-08"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-2/
+    locator: EPUB, ch. 8 · Rudeus, Eris and Ghislaine are out in Fittoa; Almanfi confronts them as the disturbance intensifies
+- character: "ghislaine"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "roa"
+  from: "demon-language"
+  revealed: "v2-06"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_2/Summary
+    locator: Chapter 6 · Rudeus learns the Beast God language with Ghislaine during his time in Roa

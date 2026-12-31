@@ -1,0 +1,638 @@
+- character: "lilia"
+  certainty: "estimated"
+  target: "area"
+  geometry: "buena-surroundings"
+  from: "rudeus-born"
+  revealed: "v1-01"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 1 · Rudeus describes the maid who works in the family home
+  reason:
+    en-US: Rudeus describes a maid working at the family home. Her work suggests she is in or around Buena during his first days.
+    pt-BR: Rudeus descreve a empregada da casa. O trabalho dela indica que provavelmente está em Buena ou nos arredores nos primeiros dias dele.
+- character: "laws"
+  certainty: "estimated"
+  target: "area"
+  geometry: "buena-surroundings"
+  from: "sylphiette-meeting"
+  through: "fittoa-displacement"
+  revealed: "v1-07"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 7 · Laws hunts locally and takes a turn at the watchtower on the edge of the woods
+  reason:
+    en-US: Laws lives in Buena and works in the surrounding woods and watchtower. That routine is the basis for his estimated location.
+    pt-BR: Laws mora em Buena e trabalha na mata e na torre de vigia dos arredores. Essa rotina sustenta a estimativa da posição dele.
+- character: "paul"
+  certainty: "estimated"
+  target: "area"
+  geometry: "buena-surroundings"
+  from: "zenith-family"
+  revealed: "v1-extra"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, extra chapter · Zenith recalls Paul’s life with the family and describes caring for the girls at home
+  reason:
+    en-US: Paul lives with the family and works in Buena and the surrounding woods. His location during the feeding scene is estimated from that routine.
+    pt-BR: Paul mora com a família e trabalha em Buena e na mata dos arredores. A rotina sustenta a estimativa durante a cena em que Zenith alimenta as meninas.
+- character: "laws"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "leave-buena"
+  revealed: "v1-11"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 11 · Laws and his daughter are by the Greyrat home when Paul loads the carriage
+- character: "lilia"
+  certainty: "estimated"
+  target: "area"
+  geometry: "buena-surroundings"
+  from: "roxy-farewell"
+  revealed: "v1-06"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 4 · Lilia works in the Greyrat home; ch. 6 · the family sees Roxy off in Buena
+  reason:
+    en-US: The Greyrat household is based in Buena at this point. This scene leaves her exact whereabouts open.
+    pt-BR: A família Greyrat mora em Buena nessa época. A cena deixa em aberto a posição exata dela.
+- character: "lilia"
+  certainty: "estimated"
+  target: "area"
+  geometry: "buena-surroundings"
+  from: "sylphiette-meeting"
+  revealed: "v1-07"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, chs. 4 and 6–7 · Lilia works at the family home, which Rudeus leaves for his outing in Buena
+  reason:
+    en-US: The Greyrat household is based in Buena at this point. This scene leaves her exact whereabouts open.
+    pt-BR: A família Greyrat mora em Buena nessa época. A cena deixa em aberto a posição exata dela.
+- character: "zenith"
+  certainty: "estimated"
+  target: "area"
+  geometry: "buena-surroundings"
+  from: "sylphiette-meeting"
+  revealed: "v1-07"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, chs. 6–7 · Zenith sees Roxy off in Buena before Rudeus explores the village
+  reason:
+    en-US: The Greyrat household is based in Buena at this point. This scene leaves her exact whereabouts open.
+    pt-BR: A família Greyrat mora em Buena nessa época. A cena deixa em aberto a posição exata dela.
+- character: "zenith"
+  certainty: "estimated"
+  target: "area"
+  geometry: "buena-surroundings"
+  from: "sylphiette-rain"
+  revealed: "v1-08"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, chs. 7–8 · The Greyrat home is still in Buena; Zenith’s whereabouts are unspecified when the children come in from the rain
+  reason:
+    en-US: The Greyrat household is based in Buena at this point. This scene leaves her exact whereabouts open.
+    pt-BR: A família Greyrat mora em Buena nessa época. A cena deixa em aberto a posição exata dela.
+- character: "zenith"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "roxy-letter"
+  revealed: "v1-10"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 10 · Zenith and Lilia are at dinner with Rudeus and Paul on the day he reads the letter
+- character: "lilia"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "roxy-letter"
+  revealed: "v1-10"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 10 · Zenith and Lilia are at dinner with Rudeus and Paul on the day he reads the letter
+- character: "zenith"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "leave-buena"
+  revealed: "v1-11"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 11 · Paul describes Zenith and Lilia as the carriage sets off from Buena
+- character: "lilia"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "leave-buena"
+  revealed: "v1-11"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 11 · Paul describes Zenith and Lilia as the carriage sets off from Buena
+- character: "aisha"
+  certainty: "estimated"
+  target: "area"
+  geometry: "buena-surroundings"
+  from: "leave-buena"
+  revealed: "v1-11"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 10 · The household lives together in Buena; ch. 11 · Ghislaine plans to send a letter to Zenith from the road
+  reason:
+    en-US: The family is still based in Buena when Rudeus is sent away. The departure scene leaves their exact whereabouts open.
+    pt-BR: A família ainda mora em Buena quando Rudeus parte. A cena da partida deixa em aberto a posição exata de cada um.
+- character: "norn"
+  certainty: "estimated"
+  target: "area"
+  geometry: "buena-surroundings"
+  from: "leave-buena"
+  revealed: "v1-11"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 10 · The household lives together in Buena; ch. 11 · Ghislaine plans to send a letter to Zenith from the road
+  reason:
+    en-US: The family is still based in Buena when Rudeus is sent away. The departure scene leaves their exact whereabouts open.
+    pt-BR: A família ainda mora em Buena quando Rudeus parte. A cena da partida deixa em aberto a posição exata de cada um.
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "rudeus-born"
+  revealed: "v1-01"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Chapter 1 · Rudeus wakes up with his parents in the Greyrat home
+- character: "paul"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "rudeus-born"
+  revealed: "v1-01"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Chapter 1 · Rudeus wakes up with his parents in the Greyrat home
+- character: "zenith"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "rudeus-born"
+  revealed: "v1-01"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Chapter 1 · Rudeus wakes up with his parents in the Greyrat home
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "lilia-nursery"
+  revealed: "v1-02"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Chapter 2 · Lilia is hired at the Greyrat home and looks after Rudeus
+- character: "lilia"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "lilia-nursery"
+  revealed: "v1-02"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Chapter 2 · Lilia is hired at the Greyrat home and looks after Rudeus
+- character: "paul"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "lilia-nursery"
+  revealed: "v1-02"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Chapter 2 · Paul employs Lilia at his family home in Buena
+- character: "zenith"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "lilia-nursery"
+  revealed: "v1-02"
+  source:
+    url: https://www.webnovel.com/book/mushoku-tensei-ln_35774483200020705/chapter-2-the-creeped-out-maid_96043004527175227
+    locator: Chapter 2 · Lilia describes Zenith’s pregnancy and life with the newborn Rudeus at their Buena home
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "first-spell"
+  revealed: "v1-03"
+  source:
+    url: https://fliphtml5.com/mymwk/zwyx/Mushoku_Tensei:_Jobless_Reincarnation_Vol._1/43/
+    locator: Chapter 3 · Rudeus wakes up at home after practicing Waterball
+- character: "zenith"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "first-spell"
+  revealed: "v1-03"
+  source:
+    url: https://fliphtml5.com/mymwk/zwyx/Mushoku_Tensei:_Jobless_Reincarnation_Vol._1/43/
+    locator: Chapter 3 · Zenith speaks to Rudeus when he wakes up
+- character: "paul"
+  certainty: "estimated"
+  target: "area"
+  geometry: "buena-surroundings"
+  from: "first-spell"
+  revealed: "v1-03"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Greyrat_House
+    locator: Paul lives in Buena during Rudeus’s childhood
+  reason:
+    en-US: Paul lives in Buena with his family. His whereabouts during Rudeus’s first spell practice are unspecified.
+    pt-BR: Paul mora em Buena com a família. O texto deixa em aberto onde ele estava durante os primeiros treinos de magia de Rudeus.
+- character: "lilia"
+  certainty: "estimated"
+  target: "area"
+  geometry: "buena-surroundings"
+  from: "first-spell"
+  revealed: "v1-03"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, chs. 2–3 · Lilia works in the Greyrat home in Buena, and Rudeus recalls her holding him when he was a baby
+  reason:
+    en-US: Lilia works for the Greyrats in Buena, and Rudeus recalls being held by her earlier in the chapter. Her whereabouts during his first spell practice are unspecified.
+    pt-BR: Lilia trabalha na casa dos Greyrat em Buena. No início do capítulo, Rudeus lembra de quando ela o pegava no colo. A cena dos primeiros feitiços deixa em aberto onde ela estava.
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "roxy-lesson"
+  revealed: "v1-04"
+  source:
+    url: https://fliphtml5.com/mymwk/zwyx/Mushoku_Tensei:_Jobless_Reincarnation_Vol._1/56/
+    locator: Chapter 4 · Rudeus is introduced to Roxy at home
+- character: "roxy"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "roxy-lesson"
+  revealed: "v1-04"
+  source:
+    url: https://fliphtml5.com/mymwk/zwyx/Mushoku_Tensei:_Jobless_Reincarnation_Vol._1/56/
+    locator: Chapter 4 · Roxy introduces herself to the Greyrats
+- character: "paul"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "roxy-lesson"
+  revealed: "v1-04"
+  source:
+    url: https://fliphtml5.com/mymwk/zwyx/Mushoku_Tensei:_Jobless_Reincarnation_Vol._1/56/
+    locator: Chapter 4 · Paul greets Roxy at the Greyrat home
+- character: "zenith"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "roxy-lesson"
+  revealed: "v1-04"
+  source:
+    url: https://fliphtml5.com/mymwk/zwyx/Mushoku_Tensei:_Jobless_Reincarnation_Vol._1/56/
+    locator: Chapter 4 · Zenith introduces Rudeus to Roxy at the Greyrat home
+- character: "lilia"
+  certainty: "estimated"
+  target: "area"
+  geometry: "buena-surroundings"
+  from: "roxy-lesson"
+  revealed: "v1-04"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 4 · Lilia cleans up at the Greyrat home after Rudeus damages a wall, before Roxy arrives
+  reason:
+    en-US: Lilia is at the Greyrat home earlier in the chapter. Her whereabouts when Roxy arrives are unspecified.
+    pt-BR: Lilia está na casa dos Greyrat numa cena anterior do capítulo. O texto deixa em aberto onde ela estava quando Roxy chegou.
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "fifth-birthday"
+  revealed: "v1-05"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Chapter 5 · Rudeus receives gifts at the family home
+- character: "paul"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "fifth-birthday"
+  revealed: "v1-05"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Chapter 5 · Rudeus receives gifts at the family home
+- character: "zenith"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "fifth-birthday"
+  revealed: "v1-05"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Chapter 5 · Rudeus receives gifts at the family home
+- character: "roxy"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "fifth-birthday"
+  revealed: "v1-05"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Chapter 5 · Rudeus receives gifts at the family home
+- character: "lilia"
+  certainty: "estimated"
+  target: "area"
+  geometry: "buena-surroundings"
+  from: "fifth-birthday"
+  revealed: "v1-05"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, chs. 4–5 · Lilia works at the Greyrat home in Buena, where Rudeus later celebrates his birthday
+  reason:
+    en-US: Lilia works at the Greyrat home in Buena. The birthday scene leaves her whereabouts open.
+    pt-BR: Lilia trabalha na casa dos Greyrat em Buena. A cena do aniversário deixa em aberto onde ela estava.
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "area"
+  geometry: "buena-surroundings"
+  from: "sylphiette-meeting"
+  revealed: "v1-07"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 7 · Rudeus meets Sylph while exploring the countryside near Buena
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "sylphiette-rain"
+  revealed: "v1-08"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Chapter 8 · Rudeus and Sylphiette shelter at the Greyrat home
+- character: "sylphiette"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "sylphiette-rain"
+  revealed: "v1-08"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Chapter 8 · Rudeus and Sylphiette shelter at the Greyrat home
+- character: "sylphiette"
+  certainty: "estimated"
+  target: "area"
+  geometry: "buena-surroundings"
+  from: "sisters-born"
+  through: "roxy-letter"
+  revealed: "v1-09"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 9 · Rudeus describes playing with Sylphy daily, and she visits the house earlier in the chapter
+  reason:
+    en-US: Sylphy lives near Buena and regularly visits Rudeus there. Her exact whereabouts during the family scenes are unknown.
+    pt-BR: Sylphy mora na região de Buena e costuma visitar Rudeus. Essa rotina sustenta a estimativa durante as cenas da família Greyrat.
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "sisters-born"
+  revealed: "v1-09"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 9 · Rudeus helps the midwife and Paul at the Greyrat house
+- character: "paul"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "sisters-born"
+  revealed: "v1-09"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 9 · Paul carries Lilia into Rudeus’s room at the midwife’s instruction
+- character: "zenith"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "sisters-born"
+  revealed: "v1-09"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 9 · Zenith gives birth to Norn in the Greyrat house
+- character: "lilia"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "sisters-born"
+  revealed: "v1-09"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 9 · Lilia gives birth to Aisha in the Greyrat house
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "zenith-family"
+  revealed: "v1-extra"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Extra chapter · Zenith watches Rudeus with his sisters at home
+- character: "zenith"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "zenith-family"
+  revealed: "v1-extra"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Extra chapter · Zenith watches Rudeus with his sisters at home
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "roxy-letter"
+  revealed: "v1-10"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Chapter 10 · Rudeus receives Roxy’s letter while he lives in Buena
+- character: "rudeus"
+  certainty: "estimated"
+  target: "area"
+  geometry: "fittoa-road"
+  from: "leave-buena"
+  revealed: "v1-11"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Chapter 11 · Ghislaine escorts Rudeus from Buena toward his new post in Roa
+  reason:
+    en-US: The letter names Roa as the destination of the carriage from Buena. Its exact location on the journey is unknown.
+    pt-BR: A carta informa que a carruagem que saiu de Buena segue para Roa. O ponto exato da viagem é desconhecido.
+- character: "rudeus"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "roxy-farewell"
+  revealed: "v1-06"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 6 · Paul, Zenith and Rudeus see Roxy off at the entrance to their home on the day after the exam
+- character: "roxy"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "roxy-farewell"
+  revealed: "v1-06"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 6 · Paul, Zenith and Rudeus see Roxy off at the entrance to their home on the day after the exam
+- character: "paul"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "roxy-farewell"
+  revealed: "v1-06"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 6 · Paul, Zenith and Rudeus see Roxy off at the entrance to their home on the day after the exam
+- character: "zenith"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "roxy-farewell"
+  revealed: "v1-06"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 6 · Paul, Zenith and Rudeus see Roxy off at the entrance to their home on the day after the exam
+- character: "sylphiette"
+  certainty: "confirmed"
+  target: "area"
+  geometry: "buena-surroundings"
+  from: "sylphiette-meeting"
+  revealed: "v1-07"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 7 · Rudeus intervenes when local children confront Sylph near Buena
+- character: "paul"
+  certainty: "estimated"
+  target: "area"
+  geometry: "buena-surroundings"
+  from: "sylphiette-meeting"
+  revealed: "v1-07"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 7 · Paul gives Rudeus permission to go out; ch. 6 describes his patrol and time at home
+  reason:
+    en-US: Paul gives Rudeus permission to go outside. His duties and usual routine suggest he stays in or near Buena during the outing.
+    pt-BR: Paul deixa Rudeus sair. Seu trabalho e sua rotina sugerem que continua em Buena ou nos arredores durante o passeio.
+- character: "lilia"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "sylphiette-rain"
+  revealed: "v1-08"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 8 · Lilia meets the children at the door with a towel; Paul returns and finds them inside
+- character: "paul"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "sylphiette-rain"
+  revealed: "v1-08"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 8 · Lilia meets the children at the door with a towel; Paul returns and finds them inside
+- character: "paul"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "roxy-letter"
+  revealed: "v1-10"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 10 · Sylphiette joins Paul and Rudeus at the house before Rudeus receives Roxy’s letter
+- character: "sylphiette"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "roxy-letter"
+  revealed: "v1-10"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 10 · Sylphiette joins Paul and Rudeus at the house before Rudeus receives Roxy’s letter
+- character: "roxy"
+  certainty: "estimated"
+  target: "area"
+  geometry: "shirone-region"
+  from: "roxy-letter"
+  through: "eris-birthday"
+  revealed: "v1-10"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 10 · Roxy describes her ongoing work as court tutor in Shirone in her letter
+  reason:
+    en-US: Roxy writes that she is working as a tutor at the Shirone court. Her ongoing appointment is the basis for the regional estimate.
+    pt-BR: Roxy escreve que dá aulas na corte de Shirone. O trabalho na corte sustenta a estimativa da região onde ela está.
+- character: "paul"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "leave-buena"
+  revealed: "v1-11"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 11 · In Paul’s account of the departure, he hands over the letter and watches the carriage leave Buena
+- character: "sylphiette"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "leave-buena"
+  revealed: "v1-11"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 11 · Laws brings Sylphy as Paul prepares to put Rudeus in the carriage
+- character: "aisha"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "sisters-born"
+  through: "roxy-letter"
+  revealed: "v1-09"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 9 · Aisha and Norn are born at home; ch. 10 · Rudeus describes his young sisters still in the household
+- character: "norn"
+  certainty: "confirmed"
+  target: "place"
+  geometry: "buena"
+  from: "sisters-born"
+  through: "roxy-letter"
+  revealed: "v1-09"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, ch. 9 · Aisha and Norn are born at home; ch. 10 · Rudeus describes his young sisters still in the household
+- character: "lilia"
+  certainty: "estimated"
+  target: "area"
+  geometry: "buena-surroundings"
+  from: "zenith-family"
+  revealed: "v1-extra"
+  source:
+    url: https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-1/
+    locator: EPUB, extra chapter · Zenith explains that Lilia is out shopping while she watches the children
+  reason:
+    en-US: Zenith says Lilia is out shopping. The scene gives no shop or exact position, so the estimate covers Buena and vicinity.
+    pt-BR: Zenith diz que Lilia saiu para fazer compras. A cena não indica a loja, então a estimativa cobre Buena e arredores.
+- character: "ghislaine"
+  certainty: "estimated"
+  target: "area"
+  geometry: "fittoa-road"
+  from: "leave-buena"
+  revealed: "v1-11"
+  source:
+    url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_1/Summary
+    locator: Chapter 11 · Ghislaine escorts Rudeus from Buena toward his new post in Roa
+  reason:
+    en-US: The letter names Roa as the destination of the carriage from Buena. Its exact location on the journey is unknown.
+    pt-BR: A carta informa que a carruagem que saiu de Buena segue para Roa. O ponto exato da viagem é desconhecido.

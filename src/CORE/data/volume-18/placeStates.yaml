@@ -1,0 +1,80 @@
+- place: "sharia-greyrat-house"
+  description:
+    en-US: "Lilia and Aisha help with Lara’s birth at the Greyrat house during a blizzard."
+    pt-BR: "Lilia e Aisha ajudam no nascimento de Lara na casa dos Greyrat durante uma nevasca."
+  from: "sharia-lara-birth"
+  through: "sharia-lara-birth"
+  revealed: "v18-prologue"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-18/"
+    locator: "Vol. 18, EPUB prologue «Rudeus’s Diary» · Rudeus recalls coming home in the snow and describes who helped Roxy."
+- place: "sharia-greyrat-house"
+  description:
+    en-US: "Eris brings Linia to the Greyrat house. Linia stays with the family and works there to pay her debt."
+    pt-BR: "Eris leva Linia à casa dos Greyrat. Linia fica com a família e trabalha ali para pagar sua dívida."
+  from: "sharia-linia-arrival"
+  through: "sharia-linia-household-tensions"
+  revealed: "v18-02"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-18/"
+    locator: "Vol. 18, EPUB ch. 2 · The household agrees to take Linia in after Rudeus settles her debt."
+- place: "sharia-workshop-cabin"
+  description:
+    en-US: "Orsted’s renovated office has space for meetings and research. There is a separate armory nearby and a set of teleportation circles beneath the building."
+    pt-BR: "O escritório reformado de Orsted tem espaço para reuniões e pesquisa. Há um arsenal separado nas proximidades e círculos de teletransporte abaixo do prédio."
+  from: "sharia-orsted-research-test"
+  through: "ranoa-zanoba-royal-summons"
+  revealed: "v18-04"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-18/"
+    locator: "Vol. 18, EPUB ch. 4 · The diary describes the renovations, and Rudeus brings Cliff to the office to test his prototypes."
+- place: "ranoa-academy"
+  description:
+    en-US: "The university opens the school year in the courtyard. Norn addresses the incoming students as president of the student council."
+    pt-BR: "A universidade abre o ano letivo no pátio. Norn fala aos novos alunos como presidente do conselho estudantil."
+  from: "ranoa-norn-entrance-ceremony"
+  through: "ranoa-norn-entrance-ceremony"
+  revealed: "v18-03"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-18/"
+    locator: "Vol. 18, EPUB ch. 3 · The principal introduces Norn after his opening speech."
+- place: "sharia-ruquag-office"
+  description:
+    en-US: "Rudeus and Linia acquire a small office to launch the business."
+    pt-BR: "Rudeus e Linia compram um pequeno escritório para iniciar o negócio."
+  from: "sharia-mercenary-office-setup"
+  through: "sharia-mercenary-office-setup"
+  revealed: "v18-06"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-18/"
+    locator: "Vol. 18, EPUB ch. 6 · They use a real estate agent to buy a building and take it as their base."
+- place: "sharia-ruquag-office"
+  description:
+    en-US: "The mercenary band operates from a two-story building in Sharia’s adventurer district. Linia leads the company, and Aisha handles its administration."
+    pt-BR: "O bando mercenário opera em um prédio de dois andares no bairro dos aventureiros de Sharia. Linia lidera a companhia, e Aisha cuida da administração."
+  from: "sharia-ruquag-office-visit"
+  through: "ranoa-zanoba-royal-summons"
+  revealed: "v18-07"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-18/"
+    locator: "Vol. 18, EPUB ch. 7 · Rudeus visits the office and speaks with Linia and Aisha about how they organized the company."
+- place: "dedoldia"
+  description:
+    en-US: "The village is home to the Dedoldia and Adoldia tribes. Gyes leads it after Gustav’s retirement, and the villagers gather to see the returning sacred beast."
+    pt-BR: "A aldeia abriga as tribos Dedoldia e Adoldia. Gyes assume a liderança após a aposentadoria de Gustav, e os moradores se reúnem para ver a volta da fera sagrada."
+  from: "doldia-leo-return-visit"
+  through: "ranoa-zanoba-royal-summons"
+  revealed: "v18-08"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-18/"
+    locator: "Vol. 18, EPUB ch. 8 · The visitors meet Gyes and the village warriors. Chapters 8 and 9 describe the succession and the two tribes."
+- place: "sharia-belfried-workshop"
+  description:
+    en-US: "Belfried makes and displays boxes for dolls and figurines in his workshop in the artisan district."
+    pt-BR: "Belfried fabrica e expõe caixas para bonecas e estatuetas em sua oficina no bairro dos artesãos."
+  from: "sharia-belfried-workshop-visit"
+  through: "ranoa-zanoba-royal-summons"
+  revealed: "v18-10"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-18/"
+    locator: "Vol. 18, EPUB ch. 10 · Zanoba introduces Rudeus to Belfried and shows him the cases in the shop."

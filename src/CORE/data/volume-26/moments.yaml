@@ -1,0 +1,82 @@
+- id: "heirul-badigadi-first-battle"
+  order: 3020
+  date:
+    kind: "year"
+    year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-26/"
+    locator: "Vol. 26, EPUB ch. 1 · Sándor and the others meet Badigadi and Geese on the shore at Heirul. The survivors draw back toward the Superd village and Rudeus reports to Orsted."
+- id: "earthwyrm-ravine-fighting-god-defense"
+  order: 3030
+  date:
+    kind: "year"
+    year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-26/"
+    locator: "Vol. 26, EPUB ch. 2 · The defenders draw Badigadi and Geese to the ravine. Sylphiette, Ghislaine and Isolde join them, and Roxy brings the new armor to the settlement."
+- id: "biheiril-forest-final-battle"
+  order: 3040
+  date:
+    kind: "year"
+    year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-26/"
+    locator: "Vol. 26, EPUB ch. 3 · Rudeus defeats Badigadi. Ruijerd, Ghislaine and the others find Geese in the burned forest, and Orsted confronts Alexander when he returns in the armor."
+- id: "superd-new-settlement-reconstruction"
+  order: 3050
+  date:
+    kind: "year"
+    year: 430
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-26/"
+    locator: "Vol. 26, EPUB ch. 4 · One month after the battle, Aisha and the mercenaries help the Superd rebuild. Cliff and Asura’s knights make their farewells, and Badigadi remains sealed below the ravine."
+- id: "sharia-rudeus-deathbed"
+  order: 3090
+  date:
+    kind: "year"
+    year: 481
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-26/"
+    locator: "Vol. 26, EPUB story 1 · In the deathbed scene, Sylphiette, Roxy, Orsted and Rudeus’s descendants gather around him. Feris and Roland are named in the room. The dossier dates his death to K481."
+- id: "sharia-rudeus-visit-to-graves"
+  order: 3070
+  date:
+    kind: "range"
+    from:
+      year: 440
+    to:
+      year: 441
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-26/"
+    locator: "Vol. 26, EPUB story 2 · About a decade after the battle, Rudeus visits the graves of Paul and Geese outside the city. He is about to turn thirty-four."
+- id: "rudeus-final-afterlife-conversation"
+  order: 3100
+  date:
+    kind: "year"
+    year: 481
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-26/"
+    locator: "Vol. 26, EPUB story 3 · After his death at age seventy-four, Rudeus speaks with the Man-God in the white space. The dossier dates Rudeus’s death to K481."
+- id: "asura-royal-archives-rudeus-dossier"
+  order: 3110
+  date:
+    kind: "year"
+    year: 485
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-26/"
+    locator: "Vol. 26, EPUB appendix · The Royal Archives of Asura compile biographical records about Rudeus. The introduction is signed by Jed Bluewolf in K485 and the dossier is credited to Clule Elrond."
+- id: "rudeus-diary-final-address"
+  order: 3080
+  date:
+    kind: "unknown"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-26/"
+    locator: "Vol. 26, EPUB afterword · In an undated diary entry, Rudeus addresses future readers and reflects on the life he built."
+- id: "roa-lyria-timeline-rift"
+  order: 5
+  date:
+    kind: "year"
+    year: 400
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-26/"
+    locator: "Vol. 26, EPUB epilogue · The epilogue traces Lyria’s act back to K400, when a rift opened above the citadel of Roa in Fittoa."

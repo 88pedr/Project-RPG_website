@@ -1,0 +1,3500 @@
+places:
+  - id: buena
+    name:
+      en-US: Buena Village
+      pt-BR: Vila Buena
+    description:
+      en-US: A farming village in Fittoa on the edge of a wooded area.
+      pt-BR: Uma vila agrícola de Fittoa à beira de uma área arborizada.
+    point:
+      - 0.15933
+      - 0.28922
+    kind: city
+    wiki: https://mushokutensei.fandom.com/wiki/Buena_Village
+  - id: roa
+    name:
+      en-US: Roa
+      pt-BR: Roa
+    description:
+      en-US: The fortified seat of the Fittoa region in the Kingdom of Asura.
+      pt-BR: A sede fortificada da região de Fittoa, no Reino de Asura.
+    point:
+      - 0.172
+      - 0.26863
+    kind: city
+    wiki: https://mushokutensei.fandom.com/wiki/Citadel_of_Roa
+  - id: migurd
+    name:
+      en-US: Migurd Village
+      pt-BR: Vila dos Migurd
+    description:
+      en-US: A small Migurd settlement in the Biegoya region of the Demon Continent.
+      pt-BR: Um pequeno povoado dos Migurd na região de Biegoya, no Continente Demoníaco.
+    point:
+      - 0.87867
+      - 0.13235
+    kind: city
+    wiki: https://mushokutensei.fandom.com/wiki/Demon_Continent#Migurd_Village
+  - id: rikarisu
+    name:
+      en-US: Rikarisu
+      pt-BR: Rikarisu
+    description:
+      en-US: A major settlement built within a crater in the Biegoya region.
+      pt-BR: Um dos principais centros urbanos de Biegoya, construído dentro de uma cratera.
+    point:
+      - 0.92133
+      - 0.1598
+    kind: city
+    wiki: https://mushokutensei.fandom.com/wiki/Rikarisu_City
+  - id: "ars"
+    name:
+      en-US: Ars
+      pt-BR: Ars
+    description:
+      en-US: The capital of the Kingdom of Asura and the seat of the royal court.
+      pt-BR: A capital do Reino de Asura e sede da corte real.
+    point:
+      - 0.11333
+      - 0.3402
+    kind: city
+    wiki: "https://mushokutensei.fandom.com/wiki/Asura_Kingdom#King.27s_Region"
+  - id: "wind-port"
+    name:
+      en-US: Wind Port
+      pt-BR: Porto do Vento
+    description:
+      en-US: A port at the southern tip of the Demon Continent with a sea route to Millis.
+      pt-BR: Um porto no extremo sul do Continente Demoníaco com uma rota marítima até Millis.
+    point:
+      - 0.894
+      - 0.54608
+    kind: port
+    wiki: "https://mushokutensei.fandom.com/wiki/Demon_Continent#Wind_Port"
+  - id: sharia
+    name:
+      en-US: Sharia
+      pt-BR: Sharia
+    description:
+      en-US: A large city in Ranoa and the home of its magic university.
+      pt-BR: Uma das maiores cidades de Ranoa e sede da universidade de magia.
+    point:
+      - 0.16333
+      - 0.13922
+    kind: city
+    wiki: "https://mushokutensei.fandom.com/wiki/Sharia"
+  - id: ranoa-academy
+    name:
+      en-US: Ranoa University of Magic
+      pt-BR: Universidade de Magia de Ranoa
+    description:
+      en-US: A school in Sharia for the study and practice of magic.
+      pt-BR: Uma universidade em Sharia dedicada ao estudo e à prática da magia.
+    point:
+      - 0.15133
+      - 0.15392
+    kind: landmark
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Ranoa_Magic_Academy"
+  - id: "sharia-greyrat-house"
+    name:
+      en-US: "Old Mansion in Sharia"
+      pt-BR: "Mansão Antiga de Sharia"
+    description:
+      en-US: "A mansion in Sharia’s residential district, within walking distance of the university."
+      pt-BR: "Uma mansão no distrito residencial de Sharia, a uma caminhada da universidade."
+    point:
+      - 0.158
+      - 0.148
+    kind: "landmark"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Greyrat_House"
+  - id: "sharia-millis-church"
+    name:
+      en-US: "Millis Church in Sharia"
+      pt-BR: "Igreja de Millis em Sharia"
+    description:
+      en-US: "A branch of the Millis Church in Sharia."
+      pt-BR: "Uma igreja de Millis em Sharia."
+    point:
+      - 0.170
+      - 0.146
+    kind: "landmark"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_13/Summary#Chapter_7:_The_Wedding_Ceremony"
+  - id: holy-land-of-swords
+    name:
+      en-US: Holy Land of Swords
+      pt-BR: Terra Sagrada das Espadas
+    description:
+      en-US: A town in the snowy northwest and the seat of the Sword God Style.
+      pt-BR: Uma cidade no noroeste nevado e sede do estilo do Deus da Espada.
+    point:
+      - 0.04467
+      - 0.09902
+    kind: city
+    wiki: "https://mushokutensei.fandom.com/wiki/Holy_Land_of_Swords"
+  - id: ratakia
+    name:
+      en-US: Ratakia
+      pt-BR: Ratakia
+    description:
+      en-US: The royal capital of Shirone in the south of the Central Continent.
+      pt-BR: A capital de Shirone, no sul do Continente Central.
+    point:
+      - 0.38667
+      - 0.53137
+    kind: city
+    wiki: "https://mushokutensei.fandom.com/wiki/Shirone_Kingdom"
+  - id: wyvern
+    name:
+      en-US: Wyvern
+      pt-BR: Wyvern
+    description:
+      en-US: The capital of the King Dragon Realm in the southeast of the Central Continent.
+      pt-BR: A capital do Reino do Rei Dragão, no sudeste do Continente Central.
+    point:
+      - 0.49667
+      - 0.85588
+    kind: city
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_6/Summary"
+  - id: east-port
+    name:
+      en-US: East Port
+      pt-BR: Porto Leste
+    description:
+      en-US: A port of the Central Continent that connects by sea to West Port in Millis.
+      pt-BR: Um porto do Continente Central ligado por mar ao Porto Oeste, em Millis.
+    point:
+      - 0.55667
+      - 0.86765
+    kind: port
+    wiki: "https://mushokutensei.fandom.com/wiki/World_Map#West_Port_-_East_Port"
+  - id: west-port
+    name:
+      en-US: West Port
+      pt-BR: Porto Oeste
+    description:
+      en-US: A port in western Millis and one end of the Holy Sword Highway.
+      pt-BR: Um porto no oeste de Millis e uma das extremidades da Estrada da Espada Sagrada.
+    point:
+      - 0.604
+      - 0.86765
+    kind: port
+    wiki: "https://mushokutensei.fandom.com/wiki/Millis_Continent"
+  - id: zant-port
+    name:
+      en-US: Zant Port
+      pt-BR: Porto Zant
+    description:
+      en-US: A northern port in Millis with a sea crossing to Wind Port.
+      pt-BR: Um porto no norte de Millis com travessia marítima até o Porto do Vento.
+    point:
+      - 0.876
+      - 0.59706
+    kind: port
+    wiki: "https://mushokutensei.fandom.com/wiki/Millis_Continent"
+  - id: millishion
+    name:
+      en-US: Millishion
+      pt-BR: Millishion
+    description:
+      en-US: The capital of the Holy Country of Millis, south of the Blue Dragon Mountains.
+      pt-BR: A capital do País Sagrado de Millis, ao sul das Montanhas do Dragão Azul.
+    point:
+      - 0.83067
+      - 0.81471
+    kind: city
+    wiki: "https://mushokutensei.fandom.com/wiki/Millishion"
+  - id: dedoldia
+    name:
+      en-US: Dedoldia Village
+      pt-BR: Vila Dedoldia
+    description:
+      en-US: A settlement of the Dedoldia people in the Great Forest.
+      pt-BR: Uma aldeia do povo Dedoldia na Grande Floresta.
+    point:
+      - 0.90933
+      - 0.65882
+    kind: city
+    wiki: "https://mushokutensei.fandom.com/wiki/Millis_Continent#Dedoldia_Village"
+  - id: kurasuma
+    name:
+      en-US: Kurasuma
+      pt-BR: Kurasuma
+    description:
+      en-US: A town in the northwest of the Demon Continent.
+      pt-BR: Uma cidade no noroeste do Continente Demoníaco.
+    point:
+      - 0.716
+      - 0.14216
+    kind: city
+    wiki: "https://mushokutensei.fandom.com/wiki/World_Map#Town_of_Kurasuma"
+  - id: fort-necross
+    name:
+      en-US: Fort Necross
+      pt-BR: Forte Necross
+    description:
+      en-US: A stronghold in the Gaslow region of the Demon Continent.
+      pt-BR: Uma fortaleza na região de Gaslow, no Continente Demoníaco.
+    point:
+      - 0.76333
+      - 0.20784
+    kind: landmark
+    wiki: "https://mushokutensei.fandom.com/wiki/Demon_Continent#Fort_Necross"
+  - id: rapan
+    name:
+      en-US: Rapan
+      pt-BR: Rapan
+    description:
+      en-US: A desert city of Begaritt known for nearby labyrinths.
+      pt-BR: Uma cidade no deserto de Begaritt conhecida pelos labirintos próximos.
+    point:
+      - 0.28133
+      - 0.89216
+    kind: city
+    wiki: "https://mushokutensei.fandom.com/wiki/Rapan"
+  - id: "teleportation-labyrinth"
+    name:
+      en-US: "Teleportation Labyrinth"
+      pt-BR: "Labirinto de Teletransporte"
+    description:
+      en-US: "An underground complex reached through a cave about a day north of Rapan."
+      pt-BR: "Um complexo subterrâneo com entrada por uma caverna a cerca de um dia ao norte de Rapan."
+    point:
+      - 0.282
+      - 0.878
+    kind: "landmark"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Teleportation_Labyrinth"
+  - id: bazar
+    name:
+      en-US: Bazaar
+      pt-BR: Bazaar
+    description:
+      en-US: The market marked south of Rapan on the reference map.
+      pt-BR: O mercado indicado ao sul de Rapan no mapa de referência.
+    point:
+      - 0.28333
+      - 0.92647
+    kind: landmark
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Begaritt_Continent"
+  - id: ogre-island
+    name:
+      en-US: Ogre Island
+      pt-BR: Ilha dos Ogros
+    description:
+      en-US: An island in the archipelago off the coast of Biheiril.
+      pt-BR: Uma ilha no arquipélago ao largo da costa de Biheiril.
+    point:
+      - 0.51867
+      - 0.2098
+    kind: landmark
+    wiki: "https://mushokutensei.fandom.com/wiki/Biheiril_Kingdom"
+  - id: ranoa
+    name:
+      en-US: Ranoa Kingdom
+      pt-BR: Reino de Ranoa
+    description:
+      en-US: A northern kingdom and member of the alliance of the three magic nations.
+      pt-BR: Um reino do norte que integra a aliança das três nações da magia.
+    point:
+      - 0.17867
+      - 0.17549
+    kind: region
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Central_Continent"
+  - id: neris
+    name:
+      en-US: Neris
+      pt-BR: Neris
+    description:
+      en-US: One of the three northern nations allied in the Magic Triumvirate.
+      pt-BR: Uma das três nações do norte que formam a aliança da magia.
+    point:
+      - 0.148
+      - 0.1098
+    kind: region
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Central_Continent"
+  - id: basherant
+    name:
+      en-US: Basherant
+      pt-BR: Basherant
+    description:
+      en-US: A northern duchy in the alliance with Ranoa and Neris.
+      pt-BR: Um ducado do norte aliado a Ranoa e Neris.
+    point:
+      - 0.20333
+      - 0.10294
+    kind: region
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Central_Continent"
+  - id: biheiril
+    name:
+      en-US: Biheiril Kingdom
+      pt-BR: Reino de Biheiril
+    description:
+      en-US: A kingdom on the northeastern edge of the Central Continent.
+      pt-BR: Um reino no extremo nordeste do Continente Central.
+    point:
+      - 0.46733
+      - 0.19118
+    kind: region
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Biheiril_Kingdom"
+  - id: shirone
+    name:
+      en-US: Shirone Kingdom
+      pt-BR: Reino de Shirone
+    description:
+      en-US: A southern kingdom with ties to the King Dragon Realm.
+      pt-BR: Um reino do sul ligado ao Reino do Rei Dragão.
+    point:
+      - 0.37333
+      - 0.50588
+    kind: region
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Shirone_Kingdom"
+  - id: kikka
+    name:
+      en-US: Kikka Kingdom
+      pt-BR: Reino de Kikka
+    description:
+      en-US: A kingdom on the eastern side of the southern Central Continent.
+      pt-BR: Um reino no lado oriental do sul do Continente Central.
+    point:
+      - 0.39667
+      - 0.59706
+    kind: region
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Central_Continent"
+  - id: sanakia
+    name:
+      en-US: Sanakia Kingdom
+      pt-BR: Reino de Sanakia
+    description:
+      en-US: A kingdom on the eastern side of the southern Central Continent.
+      pt-BR: Um reino no lado oriental do sul do Continente Central.
+    point:
+      - 0.41
+      - 0.66765
+    kind: region
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Central_Continent"
+  - id: donati
+    name:
+      en-US: Donati Region
+      pt-BR: Região de Donati
+    description:
+      en-US: A territory of the Kingdom of Asura.
+      pt-BR: Um território do Reino de Asura.
+    point:
+      - 0.076
+      - 0.26765
+    kind: region
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Asura_Kingdom#Donati_Region"
+  - id: great-forest
+    name:
+      en-US: Great Forest
+      pt-BR: Grande Floresta
+    description:
+      en-US: A vast woodland in northern Millis crossed by the Holy Sword Highway.
+      pt-BR: Uma extensa floresta no norte de Millis, cortada pela Estrada da Espada Sagrada.
+    point:
+      - 0.85
+      - 0.70294
+    kind: region
+    wiki: "https://mushokutensei.fandom.com/wiki/Millis_Continent"
+  - id: red-dragon-upper-jaw
+    name:
+      en-US: Red Dragon's Upper Jaw
+      pt-BR: Mandíbula Superior do Dragão Vermelho
+    description:
+      en-US: A northern mountain passage along the border of Asura.
+      pt-BR: Um passo montanhoso ao norte, na fronteira de Asura.
+    point:
+      - 0.074
+      - 0.1951
+    kind: landmark
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/World_Map"
+  - id: red-dragon-lower-jaw
+    name:
+      en-US: Red Dragon's Lower Jaw
+      pt-BR: Mandíbula Inferior do Dragão Vermelho
+    description:
+      en-US: A southern passage through the mountains at the edge of Asura.
+      pt-BR: Um passo ao sul que cruza as montanhas na fronteira de Asura.
+    point:
+      - 0.224
+      - 0.56667
+    kind: landmark
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/World_Map"
+  - id: dragon-gods-hole
+    name:
+      en-US: Dragon God's Hole
+      pt-BR: Abismo do Deus Dragão
+    description:
+      en-US: A labyrinth in the mountains of the Central Continent.
+      pt-BR: Um labirinto nas montanhas do Continente Central.
+    point:
+      - 0.318
+      - 0.30784
+    kind: landmark
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/World_Map"
+  - id: "rosenburg"
+    name:
+      en-US: "Rosenburg"
+      pt-BR: "Rosenburg"
+    description:
+      en-US: "A city in the Duchy of Basherant reached by caravans traveling north from Asura."
+      pt-BR: "Uma cidade do Ducado de Basherant alcançada por caravanas que viajam ao norte a partir de Asura."
+    point:
+      - 0.215
+      - 0.117
+    kind: "city"
+    wiki: "https://mushokutensei.fandom.com/wiki/Central_Continent#Duchy_of_Basherant"
+  - id: "galgau-ruins"
+    name:
+      en-US: "Galgau Ruins"
+      pt-BR: "Ruínas Galgau"
+    description:
+      en-US: "A former fortress with galleries beneath the mountains, reached by a stream south of Rosenburg."
+      pt-BR: "Uma antiga fortaleza com galerias sob as montanhas, acessível por um riacho ao sul de Rosenburg."
+    point:
+      - 0.216
+      - 0.146
+    kind: "landmark"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_7/Summary#Chapter_3:_Quagmire_Rudeus"
+  - id: "pipin"
+    name:
+      en-US: "Pipin"
+      pt-BR: "Pipin"
+    description:
+      en-US: "The third-largest city in the Duchy of Basherant and a base for adventurers in the Northern Territories."
+      pt-BR: "A terceira maior cidade do Ducado de Basherant e uma base de aventureiros nos Territórios do Norte."
+    point:
+      - 0.233
+      - 0.105
+    kind: "city"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Central_Continent#Duchy_of_Basherant"
+  - id: "fort-scott"
+    name:
+      en-US: "Scott Fortress Ruins"
+      pt-BR: "Ruínas da Fortaleza Scott"
+    description:
+      en-US: "The remains of a fortress built during the Laplace War, half a day’s walk north of Sharia."
+      pt-BR: "As ruínas de uma fortaleza construída durante a Guerra de Laplace, a meio dia de caminhada ao norte de Sharia."
+    point:
+      - 0.16333
+      - 0.108
+    kind: "landmark"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_14/Summary#Chapter_1:_Floating_Fortress"
+  - id: "chaos-breaker"
+    name:
+      en-US: "Chaos Breaker (schematic)"
+      pt-BR: "Destruidora do Caos (esquemática)"
+    description:
+      en-US: "Perugius’s mobile fortress. Its marker is schematic and placed near the documented departure point at Scott Fortress."
+      pt-BR: "A fortaleza móvel de Perugius. Seu marcador é esquemático e fica próximo ao ponto de partida documentado na Fortaleza Scott."
+    point:
+      - 0.194
+      - 0.095
+    kind: "landmark"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Chaos_Breaker"
+  - id: "old-kishirika-castle"
+    name:
+      en-US: "Old Kishirika Castle"
+      pt-BR: "Antigo Castelo Kishirika"
+    description:
+      en-US: "The former stronghold of Kishirika in the center of Rikarisu’s crater."
+      pt-BR: "A antiga fortaleza de Kishirika no centro da cratera de Rikarisu."
+    point:
+      - 0.9185
+      - 0.161
+    kind: "landmark"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Rikarisu_City"
+  - id: "sharia-workshop-cabin"
+    name:
+      en-US: "Workshop Cabin"
+      pt-BR: "Cabana da Oficina"
+    description:
+      en-US: "A small cabin outside the walls of Sharia. The marker gives an approximate location in the outskirts."
+      pt-BR: "Uma pequena cabana fora dos muros de Sharia. O marcador indica uma posição aproximada nos arredores."
+    point:
+      - 0.179
+      - 0.154
+    kind: "landmark"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_15/Summary#Chapter_6:_Preparations"
+  - id: "rikket"
+    name:
+      en-US: "Rikket"
+      pt-BR: "Rikket"
+    description:
+      en-US: "A trading town near Donati’s southern boundary. The marker indicates its approximate location."
+      pt-BR: "Uma cidade comercial perto do limite sul de Donati. O marcador indica sua localização aproximada."
+    point:
+      - 0.078
+      - 0.298
+    kind: "city"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_17/Summary#Chapter_6:_On_the_Road"
+  - id: "ars-silver-palace"
+    name:
+      en-US: "Silver Palace"
+      pt-BR: "Palácio de Prata"
+    description:
+      en-US: "The royal palace in central Ars, where the Asuran court meets."
+      pt-BR: "O palácio real no centro de Ars, onde se reúne a corte de Asura."
+    point:
+      - 0.119
+      - 0.332
+    kind: "landmark"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Asura_Kingdom#King.27s_Region"
+  - id: "sharia-ruquag-office"
+    name:
+      en-US: "Ruquag’s Mercenary Band Office"
+      pt-BR: "Sede do Bando Mercenário Ruato"
+    description:
+      en-US: "An office in Sharia’s adventurer district. The marker’s position within the city is approximate."
+      pt-BR: "Um escritório no bairro dos aventureiros de Sharia. A posição do marcador dentro da cidade é aproximada."
+    point:
+      - 0.172
+      - 0.135
+    kind: "landmark"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Rude_Mercenary_Company"
+  - id: "sharia-belfried-workshop"
+    name:
+      en-US: "Belfried’s Workshop"
+      pt-BR: "Oficina de Belfried"
+    description:
+      en-US: "An artisan’s workshop in Sharia. The marker’s position within the city is approximate."
+      pt-BR: "Uma oficina no bairro dos artesãos de Sharia. A posição do marcador dentro da cidade é aproximada."
+    point:
+      - 0.152
+      - 0.137
+    kind: "landmark"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Belfried"
+  - id: "fort-karon"
+    name:
+      en-US: "Fort Karon"
+      pt-BR: "Forte Karon"
+    description:
+      en-US: "A stronghold in northern Shirone, at a fork in two rivers on the approach from Bista. Its map position is approximate."
+      pt-BR: "Fortificação no norte de Shirone, na confluência de dois rios na rota que vem de Bista. Sua posição no mapa é aproximada."
+    point:
+      - 0.383
+      - 0.493
+    kind: "landmark"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_19/Summary"
+  - id: "aluce"
+    name:
+      en-US: "Aluce"
+      pt-BR: "Aluce"
+    description:
+      en-US: "A settlement of the Skyfolk on the Divine Continent, northeast of the Greyrats’ ascent. Its map position is approximate."
+      pt-BR: "Povoado do Povo do Céu no Continente Celestial, a nordeste do ponto de subida dos Greyrat. Sua posição no mapa é aproximada."
+    point:
+      - 0.589
+      - 0.094
+    kind: "city"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_23/Summary"
+  - id: "mount-aluce"
+    name:
+      en-US: "Mount Aluce"
+      pt-BR: "Monte Aluce"
+    description:
+      en-US: "A mountain on the Divine Continent with a sanctuary and a font. Its map position is approximate."
+      pt-BR: "Montanha do Continente Celestial com um santuário e uma fonte batismal. Sua posição no mapa é aproximada."
+    point:
+      - 0.612
+      - 0.076
+    kind: "landmark"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_23/Summary"
+  - id: "irel"
+    name:
+      en-US: "Irel"
+      pt-BR: "Irel"
+    description:
+      en-US: "Biheiril’s second city, on the edge of the forest south of the capital. Its map position is approximate."
+      pt-BR: "Segunda cidade de Biheiril, na orla da floresta ao sul da capital. Sua posição no mapa é aproximada."
+    point:
+      - 0.467
+      - 0.234
+    kind: "city"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Biheiril_Kingdom"
+  - id: "heirul"
+    name:
+      en-US: "Heirul"
+      pt-BR: "Heirul"
+    description:
+      en-US: "Biheiril’s third city, a port east of the capital with connections to Ogre Island. Its map position is approximate."
+      pt-BR: "Terceira cidade de Biheiril, um porto a leste da capital com ligações à Ilha dos Ogros. Sua posição no mapa é aproximada."
+    point:
+      - 0.492
+      - 0.194
+    kind: "port"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Biheiril_Kingdom"
+  - id: "earthwyrm-ravine"
+    name:
+      en-US: "Earthwyrm Ravine"
+      pt-BR: "Ravina do Dragão da Terra"
+    description:
+      en-US: "A ravine west of Irel on the way into the Forest of No Return. Its map position is approximate."
+      pt-BR: "Ravina a oeste de Irel, no caminho para a Floresta Sem Retorno. Sua posição no mapa é aproximada."
+    point:
+      - 0.445
+      - 0.228
+    kind: "landmark"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_24/Summary"
+  - id: "superd-village"
+    name:
+      en-US: "Superd Village"
+      pt-BR: "Vila Superd"
+    description:
+      en-US: "A settlement in the Forest of No Return, on the far side of Earthwyrm Ravine from Irel. Its map position is approximate."
+      pt-BR: "Povoado da Floresta Sem Retorno, do outro lado da Ravina do Dragão da Terra para quem vem de Irel. Sua posição no mapa é aproximada."
+    point:
+      - 0.432
+      - 0.221
+    kind: "city"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_24/Summary"
+  - id: "superd-new-settlement"
+    name:
+      en-US: "New Superd Settlement"
+      pt-BR: "Novo Povoado Superd"
+    description:
+      en-US: "After the battle, the Superd move and rebuild near the edge of the forest by Earthwyrm Ravine. Its map position is approximate."
+      pt-BR: "Após a batalha, os Superd se mudam e reconstroem o povoado na borda da floresta junto à Ravina do Dragão da Terra. Sua posição no mapa é aproximada."
+    point:
+      - 0.442
+      - 0.207
+    kind: "city"
+    detail: true
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_26/Summary"
+areas:
+  - id: roa-surroundings
+    name:
+      en-US: Roa and vicinity
+      pt-BR: Roa e arredores
+    polygon:
+      - - 0.158
+        - 0.26
+      - - 0.17
+        - 0.246
+      - - 0.185
+        - 0.25
+      - - 0.196
+        - 0.267
+      - - 0.187
+        - 0.284
+      - - 0.171
+        - 0.289
+      - - 0.157
+        - 0.277
+  - id: millis-continent
+    name:
+      en-US: Millis Continent
+      pt-BR: Continente de Millis
+    polygon:
+      - - 0.592
+        - 0.87
+      - - 0.627
+        - 0.842
+      - - 0.665
+        - 0.82
+      - - 0.708
+        - 0.801
+      - - 0.747
+        - 0.76
+      - - 0.77
+        - 0.728
+      - - 0.813
+        - 0.707
+      - - 0.844
+        - 0.659
+      - - 0.867
+        - 0.62
+      - - 0.871
+        - 0.58
+      - - 0.893
+        - 0.582
+      - - 0.91
+        - 0.622
+      - - 0.928
+        - 0.667
+      - - 0.953
+        - 0.717
+      - - 0.941
+        - 0.755
+      - - 0.9
+        - 0.811
+      - - 0.846
+        - 0.844
+      - - 0.76
+        - 0.872
+      - - 0.66
+        - 0.9
+  - id: shirone-region
+    name:
+      en-US: Shirone Kingdom
+      pt-BR: Reino de Shirone
+    polygon:
+      - - 0.33267
+        - 0.49902
+      - - 0.36467
+        - 0.48235
+      - - 0.408
+        - 0.48725
+      - - 0.41867
+        - 0.50784
+      - - 0.42
+        - 0.54118
+      - - 0.38
+        - 0.5549
+      - - 0.35133
+        - 0.55196
+      - - 0.33333
+        - 0.53627
+  - id: buena-surroundings
+    name:
+      en-US: Buena and vicinity
+      pt-BR: Buena e arredores
+    polygon:
+      - - 0.142
+        - 0.282
+      - - 0.151
+        - 0.272
+      - - 0.166
+        - 0.275
+      - - 0.178
+        - 0.288
+      - - 0.174
+        - 0.305
+      - - 0.157
+        - 0.31
+      - - 0.143
+        - 0.3
+  - id: "fittoa"
+    name:
+      en-US: Fittoa Region
+      pt-BR: Região de Fittoa
+    polygon:
+      - - 0.12333
+        - 0.26765
+      - - 0.14733
+        - 0.23922
+      - - 0.16933
+        - 0.23922
+      - - 0.194
+        - 0.25686
+      - - 0.204
+        - 0.28235
+      - - 0.196
+        - 0.31275
+      - - 0.17333
+        - 0.32353
+      - - 0.14933
+        - 0.31765
+      - - 0.12267
+        - 0.29804
+  - id: "ejin"
+    name:
+      en-US: Ejin Forest, Strife Zone
+      pt-BR: Floresta de Ejin, Zona de Conflito
+    polygon:
+      - - 0.28
+        - 0.38333
+      - - 0.31
+        - 0.36275
+      - - 0.346
+        - 0.37549
+      - - 0.36533
+        - 0.4098
+      - - 0.36333
+        - 0.45588
+      - - 0.32333
+        - 0.48235
+      - - 0.28733
+        - 0.46275
+      - - 0.27
+        - 0.42059
+  - id: "demon-continent"
+    name:
+      en-US: Demon Continent
+      pt-BR: Continente Demoníaco
+    polygon:
+      - - 0.712
+        - 0.12157
+      - - 0.768
+        - 0.10196
+      - - 0.848
+        - 0.10294
+      - - 0.91667
+        - 0.13039
+      - - 0.97333
+        - 0.11765
+      - - 0.95933
+        - 0.2
+      - - 0.97067
+        - 0.23039
+      - - 0.954
+        - 0.27353
+      - - 0.944
+        - 0.34314
+      - - 0.95133
+        - 0.37549
+      - - 0.93333
+        - 0.48922
+      - - 0.904
+        - 0.53922
+      - - 0.89667
+        - 0.56471
+      - - 0.87067
+        - 0.53627
+      - - 0.844
+        - 0.49608
+      - - 0.806
+        - 0.46961
+      - - 0.8
+        - 0.43627
+      - - 0.76733
+        - 0.38627
+      - - 0.772
+        - 0.36667
+      - - 0.74533
+        - 0.30686
+      - - 0.734
+        - 0.23627
+      - - 0.71867
+        - 0.2098
+      - - 0.70333
+        - 0.1451
+  - id: "biegoya"
+    name:
+      en-US: Northeastern Demon Continent
+      pt-BR: Nordeste do Continente Demoníaco
+    polygon:
+      - - 0.842
+        - 0.12549
+      - - 0.88533
+        - 0.11176
+      - - 0.94467
+        - 0.13627
+      - - 0.96867
+        - 0.14314
+      - - 0.95267
+        - 0.19804
+      - - 0.93333
+        - 0.22451
+      - - 0.89333
+        - 0.22647
+      - - 0.85733
+        - 0.20196
+      - - 0.83867
+        - 0.16275
+  - id: "rikarisu-corridor"
+    name:
+      en-US: Between Migurd Village and Rikarisu
+      pt-BR: Entre a vila dos Migurd e Rikarisu
+    polygon:
+      - - 0.87333
+        - 0.12843
+      - - 0.89733
+        - 0.12059
+      - - 0.91467
+        - 0.13529
+      - - 0.92667
+        - 0.15588
+      - - 0.92
+        - 0.17059
+      - - 0.904
+        - 0.15098
+      - - 0.88533
+        - 0.14412
+      - - 0.87467
+        - 0.14216
+  - id: "fittoa-road"
+    name:
+      en-US: Between Buena Village and Roa
+      pt-BR: Entre a Vila Buena e Roa
+    polygon:
+      - - 0.15267
+        - 0.29412
+      - - 0.15667
+        - 0.27451
+      - - 0.17067
+        - 0.2598
+      - - 0.18
+        - 0.26765
+      - - 0.17533
+        - 0.28137
+      - - 0.16533
+        - 0.29804
+      - - 0.15533
+        - 0.30098
+  - id: "petrified-forest"
+    name:
+      en-US: Petrified Forest
+      pt-BR: Floresta Petrificada
+    polygon:
+      - - 0.91533
+        - 0.1902
+      - - 0.938
+        - 0.20098
+      - - 0.95
+        - 0.22451
+      - - 0.94267
+        - 0.25392
+      - - 0.92267
+        - 0.26275
+      - - 0.908
+        - 0.23039
+  - id: "biegoya-outbound"
+    name:
+      en-US: Biegoya hinterland
+      pt-BR: Interior de Biegoya
+    polygon:
+      - - 0.90533
+        - 0.17353
+      - - 0.93333
+        - 0.17059
+      - - 0.94667
+        - 0.21176
+      - - 0.95
+        - 0.2451
+      - - 0.928
+        - 0.27549
+      - - 0.896
+        - 0.27843
+      - - 0.882
+        - 0.24804
+      - - 0.892
+        - 0.21078
+  - id: "migurd-surroundings"
+    name:
+      en-US: Migurd Village and vicinity
+      pt-BR: Vila dos Migurd e arredores
+    polygon:
+      - - 0.857
+        - 0.122
+      - - 0.871
+        - 0.111
+      - - 0.887
+        - 0.116
+      - - 0.896
+        - 0.132
+      - - 0.888
+        - 0.147
+      - - 0.872
+        - 0.151
+      - - 0.857
+        - 0.141
+  - id: "rikarisu-surroundings"
+    name:
+      en-US: Rikarisu and vicinity
+      pt-BR: Rikarisu e arredores
+    polygon:
+      - - 0.901
+        - 0.155
+      - - 0.913
+        - 0.148
+      - - 0.928
+        - 0.152
+      - - 0.94
+        - 0.172
+      - - 0.937
+        - 0.189
+      - - 0.921
+        - 0.198
+      - - 0.907
+        - 0.187
+      - - 0.899
+        - 0.172
+  - id: "central-continent"
+    name:
+      en-US: Central Continent
+      pt-BR: Continente Central
+    polygon:
+      - - 0.035
+        - 0.084
+      - - 0.124
+        - 0.117
+      - - 0.187
+        - 0.077
+      - - 0.279
+        - 0.074
+      - - 0.33
+        - 0.098
+      - - 0.377
+        - 0.067
+      - - 0.405
+        - 0.129
+      - - 0.478
+        - 0.156
+      - - 0.538
+        - 0.126
+      - - 0.494
+        - 0.204
+      - - 0.474
+        - 0.278
+      - - 0.433
+        - 0.345
+      - - 0.402
+        - 0.428
+      - - 0.403
+        - 0.516
+      - - 0.416
+        - 0.591
+      - - 0.427
+        - 0.703
+      - - 0.473
+        - 0.791
+      - - 0.525
+        - 0.839
+      - - 0.568
+        - 0.865
+      - - 0.552
+        - 0.883
+      - - 0.465
+        - 0.857
+      - - 0.385
+        - 0.806
+      - - 0.307
+        - 0.757
+      - - 0.263
+        - 0.698
+      - - 0.23
+        - 0.615
+      - - 0.176
+        - 0.541
+      - - 0.136
+        - 0.475
+      - - 0.105
+        - 0.424
+      - - 0.089
+        - 0.363
+      - - 0.062
+        - 0.312
+      - - 0.066
+        - 0.209
+      - - 0.051
+        - 0.166
+  - id: "red-dragon-mountains"
+    name:
+      en-US: Red Wyrm Mountains
+      pt-BR: Montanhas dos Wyrms Vermelhos
+    polygon:
+      - - 0.068
+        - 0.181
+      - - 0.106
+        - 0.183
+      - - 0.178
+        - 0.214
+      - - 0.221
+        - 0.245
+      - - 0.247
+        - 0.273
+      - - 0.253
+        - 0.361
+      - - 0.264
+        - 0.432
+      - - 0.27
+        - 0.505
+      - - 0.247
+        - 0.559
+      - - 0.225
+        - 0.575
+      - - 0.215
+        - 0.552
+      - - 0.234
+        - 0.497
+      - - 0.234
+        - 0.44
+      - - 0.224
+        - 0.362
+      - - 0.222
+        - 0.294
+      - - 0.202
+        - 0.263
+      - - 0.161
+        - 0.243
+      - - 0.105
+        - 0.22
+      - - 0.066
+        - 0.205
+  - id: "wind-port-surroundings"
+    name:
+      en-US: "Wind Port and surroundings"
+      pt-BR: "Porto Vento e arredores"
+    polygon:
+      - - 0.878
+        - 0.525
+      - - 0.897
+        - 0.519
+      - - 0.907
+        - 0.529
+      - - 0.901
+        - 0.551
+      - - 0.894
+        - 0.559
+      - - 0.881
+        - 0.548
+  - id: "wind-zant-crossing"
+    name:
+      en-US: "Wind Port–Zant Port crossing"
+      pt-BR: "Travessia entre Porto Vento e Porto Zant"
+    polygon:
+      - - 0.884
+        - 0.554
+      - - 0.901
+        - 0.559
+      - - 0.902
+        - 0.576
+      - - 0.886
+        - 0.598
+      - - 0.869
+        - 0.604
+      - - 0.858
+        - 0.585
+      - - 0.865
+        - 0.568
+  - id: "zant-surroundings"
+    name:
+      en-US: "Zant Port and surrounding forest"
+      pt-BR: "Porto Zant e floresta nos arredores"
+    polygon:
+      - - 0.866
+        - 0.597
+      - - 0.877
+        - 0.583
+      - - 0.89
+        - 0.594
+      - - 0.9
+        - 0.619
+      - - 0.9
+        - 0.636
+      - - 0.88
+        - 0.64
+      - - 0.866
+        - 0.63
+  - id: "dedoldia-surroundings"
+    name:
+      en-US: "Dedoldia Village and surrounding forest"
+      pt-BR: "Vilarejo Doldia e floresta nos arredores"
+    polygon:
+      - - 0.897
+        - 0.644
+      - - 0.919
+        - 0.64
+      - - 0.935
+        - 0.667
+      - - 0.937
+        - 0.683
+      - - 0.912
+        - 0.688
+      - - 0.891
+        - 0.681
+      - - 0.891
+        - 0.658
+  - id: "holy-sword-highway"
+    name:
+      en-US: "Holy Sword Highway through the Great Forest"
+      pt-BR: "Estrada da Espada Sagrada na Grande Floresta"
+    polygon:
+      - - 0.903
+        - 0.644
+      - - 0.918
+        - 0.655
+      - - 0.911
+        - 0.669
+      - - 0.888
+        - 0.665
+      - - 0.888
+        - 0.686
+      - - 0.879
+        - 0.714
+      - - 0.87
+        - 0.748
+      - - 0.85
+        - 0.786
+      - - 0.84
+        - 0.816
+      - - 0.824
+        - 0.814
+      - - 0.834
+        - 0.783
+      - - 0.854
+        - 0.742
+      - - 0.868
+        - 0.683
+      - - 0.87
+        - 0.653
+      - - 0.891
+        - 0.646
+  - id: "southern-asura"
+    name:
+      en-US: "Southern Asura"
+      pt-BR: "Sul de Asura"
+    polygon:
+      - - 0.115
+        - 0.355
+      - - 0.154
+        - 0.343
+      - - 0.182
+        - 0.356
+      - - 0.201
+        - 0.398
+      - - 0.221
+        - 0.445
+      - - 0.241
+        - 0.492
+      - - 0.247
+        - 0.526
+      - - 0.229
+        - 0.563
+      - - 0.206
+        - 0.565
+      - - 0.181
+        - 0.536
+      - - 0.164
+        - 0.487
+      - - 0.149
+        - 0.442
+      - - 0.131
+        - 0.402
+  - id: "millishion-surroundings"
+    name:
+      en-US: "Millishion and surroundings"
+      pt-BR: "Millishion e arredores"
+    polygon:
+      - - 0.803
+        - 0.792
+      - - 0.825
+        - 0.789
+      - - 0.845
+        - 0.799
+      - - 0.849
+        - 0.816
+      - - 0.838
+        - 0.836
+      - - 0.816
+        - 0.841
+      - - 0.799
+        - 0.823
+  - id: "ars-surroundings"
+    name:
+      en-US: "Ars and surroundings"
+      pt-BR: "Ars e arredores"
+    polygon:
+      - - 0.097
+        - 0.331
+      - - 0.116
+        - 0.323
+      - - 0.13
+        - 0.328
+      - - 0.133
+        - 0.345
+      - - 0.117
+        - 0.356
+      - - 0.1
+        - 0.351
+  - id: "strife-zone-region"
+    name:
+      en-US: "Strife Zone"
+      pt-BR: "Zona de Conflito"
+    polygon:
+      - - 0.24733
+        - 0.32255
+      - - 0.29733
+        - 0.31863
+      - - 0.344
+        - 0.34412
+      - - 0.41067
+        - 0.37255
+      - - 0.41933
+        - 0.40686
+      - - 0.41667
+        - 0.4549
+      - - 0.4
+        - 0.43627
+      - - 0.368
+        - 0.43235
+      - - 0.34867
+        - 0.44608
+      - - 0.334
+        - 0.47451
+      - - 0.33267
+        - 0.49902
+      - - 0.334
+        - 0.52451
+      - - 0.30933
+        - 0.54902
+      - - 0.27333
+        - 0.53922
+      - - 0.25667
+        - 0.49314
+      - - 0.24533
+        - 0.45
+      - - 0.24
+        - 0.39118
+  - id: "sanakia-region"
+    name:
+      en-US: "Sanakia Kingdom"
+      pt-BR: "Reino de Sanakia"
+    polygon:
+      - - 0.36267
+        - 0.61667
+      - - 0.38733
+        - 0.62745
+      - - 0.42733
+        - 0.61275
+      - - 0.436
+        - 0.64216
+      - - 0.434
+        - 0.69804
+      - - 0.426
+        - 0.70784
+      - - 0.40533
+        - 0.71275
+      - - 0.37533
+        - 0.71176
+      - - 0.36267
+        - 0.67843
+      - - 0.35533
+        - 0.6451
+  - id: "king-dragon-realm-region"
+    name:
+      en-US: "King Dragon Realm"
+      pt-BR: "Reino do Rei Dragão"
+    polygon:
+      - - 0.23867
+        - 0.62255
+      - - 0.26733
+        - 0.63529
+      - - 0.29267
+        - 0.65588
+      - - 0.31133
+        - 0.67549
+      - - 0.32867
+        - 0.70098
+      - - 0.35133
+        - 0.71275
+      - - 0.37533
+        - 0.71176
+      - - 0.40533
+        - 0.71275
+      - - 0.426
+        - 0.70784
+      - - 0.45867
+        - 0.73039
+      - - 0.49
+        - 0.78039
+      - - 0.57933
+        - 0.8549
+      - - 0.58667
+        - 0.9
+      - - 0.49133
+        - 0.90588
+      - - 0.37733
+        - 0.84902
+      - - 0.26133
+        - 0.78431
+  - id: "lower-jaw-road"
+    name:
+      en-US: "Road to the Red Dragon’s Lower Jaw"
+      pt-BR: "Estrada para a Mandíbula Inferior do Dragão Vermelho"
+    polygon:
+      - - 0.226
+        - 0.556
+      - - 0.247
+        - 0.55
+      - - 0.273
+        - 0.555
+      - - 0.3
+        - 0.567
+      - - 0.316
+        - 0.584
+      - - 0.311
+        - 0.6
+      - - 0.286
+        - 0.591
+      - - 0.261
+        - 0.577
+      - - 0.242
+        - 0.575
+      - - 0.227
+        - 0.572
+  - id: "northern-central-continent"
+    name:
+      en-US: "Northern Central Continent"
+      pt-BR: "Norte do Continente Central"
+    polygon:
+      - - 0.04
+        - 0.108
+      - - 0.067
+        - 0.073
+      - - 0.126
+        - 0.103
+      - - 0.194
+        - 0.094
+      - - 0.245
+        - 0.069
+      - - 0.311
+        - 0.081
+      - - 0.377
+        - 0.071
+      - - 0.385
+        - 0.116
+      - - 0.417
+        - 0.154
+      - - 0.46
+        - 0.167
+      - - 0.509
+        - 0.133
+      - - 0.497
+        - 0.187
+      - - 0.455
+        - 0.253
+      - - 0.41
+        - 0.284
+      - - 0.343
+        - 0.296
+      - - 0.276
+        - 0.324
+      - - 0.22
+        - 0.258
+      - - 0.154
+        - 0.22
+      - - 0.094
+        - 0.178
+      - - 0.042
+        - 0.177
+  - id: "rapan-surroundings"
+    name:
+      en-US: "Rapan and nearby labyrinths"
+      pt-BR: "Rapan e labirintos próximos"
+    polygon:
+      - - 0.256
+        - 0.867
+      - - 0.279
+        - 0.857
+      - - 0.302
+        - 0.864
+      - - 0.316
+        - 0.884
+      - - 0.306
+        - 0.906
+      - - 0.285
+        - 0.918
+      - - 0.26
+        - 0.908
+      - - 0.249
+        - 0.889
+  - id: "basherant-region"
+    name:
+      en-US: "Duchy of Basherant"
+      pt-BR: "Ducado de Basherant"
+    polygon:
+      - - 0.164
+        - 0.09412
+      - - 0.17333
+        - 0.11275
+      - - 0.19
+        - 0.11863
+      - - 0.202
+        - 0.14216
+      - - 0.22533
+        - 0.15588
+      - - 0.25
+        - 0.1451
+      - - 0.26667
+        - 0.10196
+      - - 0.24933
+        - 0.08627
+      - - 0.214
+        - 0.06765
+      - - 0.18533
+        - 0.06569
+  - id: "rosenburg-surroundings"
+    name:
+      en-US: "Rosenburg and surroundings"
+      pt-BR: "Rosenburg e arredores"
+    polygon:
+      - - 0.196
+        - 0.108
+      - - 0.208
+        - 0.099
+      - - 0.225
+        - 0.1
+      - - 0.238
+        - 0.112
+      - - 0.231
+        - 0.131
+      - - 0.219
+        - 0.137
+      - - 0.2
+        - 0.128
+  - id: "lake-cucuru"
+    name:
+      en-US: "Lake Cucuru and shores"
+      pt-BR: "Lago Cucuru e margens"
+    polygon:
+      - - 0.214
+        - 0.087
+      - - 0.223
+        - 0.08
+      - - 0.236
+        - 0.084
+      - - 0.244
+        - 0.092
+      - - 0.233
+        - 0.102
+      - - 0.219
+        - 0.1
+  - id: "trier-forest"
+    name:
+      en-US: "Trier Forest"
+      pt-BR: "Floresta Trier"
+    polygon:
+      - - 0.181
+        - 0.101
+      - - 0.192
+        - 0.096
+      - - 0.204
+        - 0.104
+      - - 0.207
+        - 0.113
+      - - 0.197
+        - 0.124
+      - - 0.184
+        - 0.12
+      - - 0.177
+        - 0.111
+  - id: "eastern-northern-territories"
+    name:
+      en-US: "Northern Territories east of the Magic Nations"
+      pt-BR: "Territórios do Norte a leste das Nações Mágicas"
+    polygon:
+      - - 0.266
+        - 0.093
+      - - 0.295
+        - 0.083
+      - - 0.336
+        - 0.085
+      - - 0.374
+        - 0.082
+      - - 0.382
+        - 0.112
+      - - 0.409
+        - 0.143
+      - - 0.433
+        - 0.152
+      - - 0.417
+        - 0.193
+      - - 0.382
+        - 0.211
+      - - 0.337
+        - 0.197
+      - - 0.298
+        - 0.185
+      - - 0.258
+        - 0.164
+      - - 0.252
+        - 0.143
+  - id: "sharia-surroundings"
+    name:
+      en-US: "Sharia and surroundings"
+      pt-BR: "Sharia e arredores"
+    polygon:
+      - - 0.141
+        - 0.135
+      - - 0.151
+        - 0.124
+      - - 0.171
+        - 0.121
+      - - 0.183
+        - 0.136
+      - - 0.18
+        - 0.152
+      - - 0.165
+        - 0.166
+      - - 0.146
+        - 0.162
+  - id: "hail-forest"
+    name:
+      en-US: "Hail Forest"
+      pt-BR: "Floresta do Granizo"
+    polygon:
+      - - 0.154
+        - 0.126
+      - - 0.163
+        - 0.118
+      - - 0.173
+        - 0.114
+      - - 0.181
+        - 0.117
+      - - 0.181
+        - 0.126
+      - - 0.173
+        - 0.131
+      - - 0.161
+        - 0.132
+  - id: "sword-sanctuary-surroundings"
+    name:
+      en-US: "Sword Sanctuary and surroundings"
+      pt-BR: "Santuário da Espada e arredores"
+    polygon:
+      - - 0.034
+        - 0.094
+      - - 0.043
+        - 0.089
+      - - 0.054
+        - 0.091
+      - - 0.06
+        - 0.102
+      - - 0.05
+        - 0.11
+      - - 0.037
+        - 0.106
+  - id: "sharia-southwest-forest"
+    name:
+      en-US: "Forest southwest of Sharia"
+      pt-BR: "Floresta a sudoeste de Sharia"
+    polygon:
+      - - 0.112
+        - 0.178
+      - - 0.123
+        - 0.162
+      - - 0.142
+        - 0.159
+      - - 0.151
+        - 0.172
+      - - 0.139
+        - 0.191
+      - - 0.119
+        - 0.197
+  - id: "bazar-southern-desert"
+    name:
+      en-US: "Bazaar and the southern desert"
+      pt-BR: "Bazaar e o deserto ao sul"
+    polygon:
+      - - 0.26
+        - 0.935
+      - - 0.266
+        - 0.924
+      - - 0.281
+        - 0.921
+      - - 0.299
+        - 0.925
+      - - 0.298
+        - 0.935
+      - - 0.28
+        - 0.946
+      - - 0.27
+        - 0.95
+      - - 0.262
+        - 0.943
+  - id: "bazar-rapan-road"
+    name:
+      en-US: "Bazaar–Rapan caravan route"
+      pt-BR: "Rota das caravanas entre Bazaar e Rapan"
+    polygon:
+      - - 0.279
+        - 0.926
+      - - 0.287
+        - 0.916
+      - - 0.285
+        - 0.905
+      - - 0.278
+        - 0.893
+      - - 0.287
+        - 0.885
+      - - 0.305
+        - 0.895
+      - - 0.32
+        - 0.906
+      - - 0.313
+        - 0.922
+      - - 0.303
+        - 0.93
+      - - 0.289
+        - 0.931
+  - id: "neris-region"
+    name:
+      en-US: "Duchy of Neris"
+      pt-BR: "Ducado de Neris"
+    polygon:
+      - - 0.10467
+        - 0.10196
+      - - 0.13267
+        - 0.09118
+      - - 0.148
+        - 0.08725
+      - - 0.164
+        - 0.09412
+      - - 0.17333
+        - 0.11275
+      - - 0.16333
+        - 0.12941
+      - - 0.14533
+        - 0.12941
+      - - 0.12733
+        - 0.1451
+      - - 0.11667
+        - 0.15686
+      - - 0.102
+        - 0.14314
+  - id: "sharia-northeast-forest"
+    name:
+      en-US: "Abandoned Village and Forest near Sharia"
+      pt-BR: "Aldeia Abandonada e Floresta perto de Sharia"
+    polygon:
+      - - 0.174
+        - 0.097
+      - - 0.18
+        - 0.092
+      - - 0.185
+        - 0.089
+      - - 0.193
+        - 0.084
+      - - 0.199
+        - 0.091
+      - - 0.197
+        - 0.102
+      - - 0.186
+        - 0.107
+      - - 0.175
+        - 0.104
+  - id: "upper-jaw-northwest"
+    name:
+      en-US: "Northwestern Approach to the Upper Jaw"
+      pt-BR: "Acesso Noroeste à Mandíbula Superior"
+    polygon:
+      - - 0.06
+        - 0.176
+      - - 0.057
+        - 0.167
+      - - 0.068
+        - 0.168
+      - - 0.079
+        - 0.179
+      - - 0.081
+        - 0.19
+      - - 0.071
+        - 0.195
+      - - 0.06
+        - 0.192
+  - id: "asura-wyrm-whiskers"
+    name:
+      en-US: "Red Wyrm’s Whiskers"
+      pt-BR: "Bigodes do Dragão Vermelho"
+    polygon:
+      - - 0.064
+        - 0.198
+      - - 0.066
+        - 0.194
+      - - 0.082
+        - 0.199
+      - - 0.094
+        - 0.212
+      - - 0.097
+        - 0.224
+      - - 0.082
+        - 0.233
+      - - 0.071
+        - 0.226
+      - - 0.066
+        - 0.215
+  - id: "western-king-dragon-woodlands"
+    name:
+      en-US: "Western King Dragon Realm"
+      pt-BR: "Oeste do Reino do Rei Dragão"
+    polygon:
+      - - 0.243
+        - 0.636
+      - - 0.265
+        - 0.645
+      - - 0.292
+        - 0.671
+      - - 0.316
+        - 0.705
+      - - 0.324
+        - 0.739
+      - - 0.309
+        - 0.758
+      - - 0.289
+        - 0.738
+      - - 0.267
+        - 0.697
+  - id: "begaritt-continent"
+    name:
+      en-US: "Begaritt Continent"
+      pt-BR: "Continente Begaritt"
+    polygon:
+      - - 0.049
+        - 0.575
+      - - 0.104
+        - 0.617
+      - - 0.146
+        - 0.704
+      - - 0.211
+        - 0.806
+      - - 0.282
+        - 0.856
+      - - 0.361
+        - 0.871
+      - - 0.407
+        - 0.901
+      - - 0.276
+        - 0.951
+      - - 0.158
+        - 0.951
+      - - 0.082
+        - 0.9
+      - - 0.067
+        - 0.78
+      - - 0.038
+        - 0.684
+  - id: "divine-continent"
+    name:
+      en-US: "Divine Continent"
+      pt-BR: "Continente Celestial"
+    polygon:
+      - - 0.537
+        - 0.117
+      - - 0.545
+        - 0.092
+      - - 0.574
+        - 0.069
+      - - 0.604
+        - 0.047
+      - - 0.642
+        - 0.053
+      - - 0.675
+        - 0.074
+      - - 0.711
+        - 0.101
+      - - 0.691
+        - 0.11
+      - - 0.658
+        - 0.108
+      - - 0.625
+        - 0.101
+      - - 0.592
+        - 0.107
+      - - 0.56
+        - 0.121
+  - id: "biheiril-region"
+    name:
+      en-US: "Biheiril Kingdom"
+      pt-BR: "Reino de Biheiril"
+    polygon:
+      - - 0.41933
+        - 0.14118
+      - - 0.44333
+        - 0.12941
+      - - 0.47733
+        - 0.13627
+      - - 0.50333
+        - 0.12255
+      - - 0.54467
+        - 0.11078
+      - - 0.54733
+        - 0.15098
+      - - 0.50867
+        - 0.1951
+      - - 0.492
+        - 0.25196
+      - - 0.462
+        - 0.28137
+      - - 0.438
+        - 0.25588
+      - - 0.424
+        - 0.21961
+  - id: "biheiril-forest-no-return"
+    name:
+      en-US: "Forest of No Return"
+      pt-BR: "Floresta Sem Retorno"
+    polygon:
+      - - 0.421
+        - 0.203
+      - - 0.433
+        - 0.195
+      - - 0.449
+        - 0.206
+      - - 0.457
+        - 0.222
+      - - 0.455
+        - 0.239
+      - - 0.443
+        - 0.254
+      - - 0.43
+        - 0.241
+      - - 0.423
+        - 0.224
+  - id: "ringus-sea"
+    name:
+      en-US: "Ringus Sea"
+      pt-BR: "Mar de Ringus"
+    polygon:
+      - - 0.546
+        - 0.28
+      - - 0.611
+        - 0.236
+      - - 0.71
+        - 0.236
+      - - 0.752
+        - 0.345
+      - - 0.791
+        - 0.48
+      - - 0.78
+        - 0.6
+      - - 0.711
+        - 0.717
+      - - 0.63
+        - 0.771
+      - - 0.505
+        - 0.77
+      - - 0.455
+        - 0.643
+      - - 0.432
+        - 0.512
+      - - 0.447
+        - 0.393
+characters:
+  - id: "laws"
+    name:
+      en-US: Laws
+      pt-BR: Laws
+    wiki: https://mushokutensei.fandom.com/wiki/Laws
+  - id: "alphonse"
+    name:
+      en-US: Alphonse
+      pt-BR: Alphonse
+    wiki: https://mushokutensei.fandom.com/wiki/Minor_Characters#Alphonse
+  - id: "pax"
+    name:
+      en-US: Pax Shirone
+      pt-BR: Pax Shirone
+    wiki: https://mushokutensei.fandom.com/wiki/Pax_Shirone
+  - id: "kishirika"
+    name:
+      en-US: Kishirika Kishirisu
+      pt-BR: Kishirika Kishirisu
+    wiki: https://mushokutensei.fandom.com/wiki/Kishirika_Kishirisu
+  - id: "orsted"
+    name:
+      en-US: Orsted
+      pt-BR: Orsted
+    wiki: https://mushokutensei.fandom.com/wiki/Orsted
+  - id: "meicel"
+    name:
+      en-US: Meicel
+      pt-BR: Meicel
+    wiki: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_3/Summary
+  - id: "kurt"
+    name:
+      en-US: Kurt
+      pt-BR: Kurt
+    wiki: https://mushokutensei.fandom.com/wiki/Kurt
+  - id: "blaze"
+    name:
+      en-US: Blaze
+      pt-BR: Blaze
+    wiki: https://mushokutensei.fandom.com/wiki/Blaze
+  - id: "rudeus"
+    name:
+      en-US: Rudeus Greyrat
+      pt-BR: Rudeus Greyrat
+    wiki: https://mushokutensei.fandom.com/wiki/Rudeus_Greyrat
+  - id: "eris"
+    name:
+      en-US: Eris Boreas Greyrat
+      pt-BR: Eris Boreas Greyrat
+    wiki: https://mushokutensei.fandom.com/wiki/Eris_Greyrat
+  - id: "ruijerd"
+    name:
+      en-US: Ruijerd Superdia
+      pt-BR: Ruijerd Superdia
+    wiki: https://mushokutensei.fandom.com/wiki/Ruijerd_Superdia
+  - id: "roxy"
+    name:
+      en-US: Roxy Migurdia
+      pt-BR: Roxy Migurdia
+    wiki: https://mushokutensei.fandom.com/wiki/Roxy_Migurdia_Greyrat
+  - id: "ghislaine"
+    name:
+      en-US: Ghislaine Dedoldia
+      pt-BR: Ghislaine Dedoldia
+    wiki: https://mushokutensei.fandom.com/wiki/Ghislaine_Dedoldia
+  - id: "paul"
+    name:
+      en-US: Paul Greyrat
+      pt-BR: Paul Greyrat
+    wiki: https://mushokutensei.fandom.com/wiki/Paul_Greyrat
+  - id: "zenith"
+    name:
+      en-US: Zenith Greyrat
+      pt-BR: Zenith Greyrat
+    wiki: https://mushokutensei.fandom.com/wiki/Zenith_Greyrat
+  - id: "lilia"
+    name:
+      en-US: Lilia Greyrat
+      pt-BR: Lilia Greyrat
+    wiki: https://mushokutensei.fandom.com/wiki/Lilia_Greyrat
+  - id: "sylphiette"
+    name:
+      en-US: Sylphiette (Sylphy)
+      pt-BR: Sylphiette (Sylphy)
+    wiki: https://mushokutensei.fandom.com/wiki/Sylphiette_Greyrat
+  - id: "ariel"
+    name:
+      en-US: Ariel Anemoi Asura
+      pt-BR: Ariel Anemoi Asura
+    wiki: https://mushokutensei.fandom.com/wiki/Ariel_Anemoi_Asura
+  - id: aisha
+    name:
+      en-US: Aisha Greyrat
+      pt-BR: Aisha Greyrat
+    wiki: https://mushokutensei.fandom.com/wiki/Aisha_Greyrat
+  - id: norn
+    name:
+      en-US: Norn Greyrat
+      pt-BR: Norn Greyrat
+    wiki: https://mushokutensei.fandom.com/wiki/Norn_Greyrat
+  - id: sauros
+    name:
+      en-US: Sauros Boreas Greyrat
+      pt-BR: Sauros Boreas Greyrat
+    wiki: https://mushokutensei.fandom.com/wiki/Sauros_Boreas_Greyrat
+  - id: philip
+    name:
+      en-US: Philip Boreas Greyrat
+      pt-BR: Philip Boreas Greyrat
+    wiki: https://mushokutensei.fandom.com/wiki/Philip_Boreas_Greyrat
+  - id: hilda
+    name:
+      en-US: Hilda Boreas Greyrat
+      pt-BR: Hilda Boreas Greyrat
+    wiki: https://mushokutensei.fandom.com/wiki/Hilda_Boreas_Greyrat
+  - id: edna
+    name:
+      en-US: Edna Leylune
+      pt-BR: Edna Leylune
+    wiki: https://mushokutensei.fandom.com/wiki/Minor_Characters
+  - id: almanfi
+    name:
+      en-US: Almanfi
+      pt-BR: Almanfi
+    wiki: https://mushokutensei.fandom.com/wiki/Almanfi
+  - id: rowin
+    name:
+      en-US: Rowin Migurdia
+      pt-BR: Rowin Migurdia
+    wiki: https://mushokutensei.fandom.com/wiki/Rowin_Migurdia
+  - id: rokkus
+    name:
+      en-US: Rokkus Migurdia
+      pt-BR: Rokkus Migurdia
+    wiki: https://mushokutensei.fandom.com/wiki/Rokkus_Migurdia
+  - id: jalil
+    name:
+      en-US: Jalil
+      pt-BR: Jalil
+    wiki: https://mushokutensei.fandom.com/wiki/Jalil
+  - id: vizquel
+    name:
+      en-US: Vizquel
+      pt-BR: Vizquel
+    wiki: https://mushokutensei.fandom.com/wiki/Vizquel
+  - id: nokopara
+    name:
+      en-US: Nokopara
+      pt-BR: Nokopara
+    wiki: https://mushokutensei.fandom.com/wiki/Nokopara
+  - id: luke
+    name:
+      en-US: Luke Notos Greyrat
+      pt-BR: Luke Notos Greyrat
+    wiki: https://mushokutensei.fandom.com/wiki/Luke_Notos_Greyrat
+  - id: derrick
+    name:
+      en-US: Derrick Redbat
+      pt-BR: Derrick Redbat
+    wiki: https://mushokutensei.fandom.com/wiki/Derrick_Redbat
+  - id: "elinalise"
+    name:
+      en-US: "Elinalise Dragonroad"
+      pt-BR: "Elinalise Dragonroad"
+    wiki: "https://mushokutensei.fandom.com/wiki/Elinalise_Dragonroad"
+  - id: "talhand"
+    name:
+      en-US: "Talhand"
+      pt-BR: "Talhand"
+    wiki: "https://mushokutensei.fandom.com/wiki/Talhand"
+  - id: "gallus"
+    name:
+      en-US: "Gallus Cleaner"
+      pt-BR: "Gallus Cleaner"
+    wiki: "https://mushokutensei.fandom.com/wiki/Gallus_Cleaner"
+  - id: "geese"
+    name:
+      en-US: "Geese Nukadia"
+      pt-BR: "Geese Nukadia"
+    wiki: "https://mushokutensei.fandom.com/wiki/Geese_Nukadia"
+  - id: "gustav"
+    name:
+      en-US: "Gustav Dedoldia"
+      pt-BR: "Gustav Dedoldia"
+    wiki: "https://mushokutensei.fandom.com/wiki/Gustav_Dedoldia"
+  - id: "gyes"
+    name:
+      en-US: "Gyes Dedoldia"
+      pt-BR: "Gyes Dedoldia"
+    wiki: "https://mushokutensei.fandom.com/wiki/Gyes_Dedoldia"
+  - id: "minitona"
+    name:
+      en-US: "Minitona Dedoldia"
+      pt-BR: "Minitona Dedoldia"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minitona_Dedoldia"
+  - id: "tersena"
+    name:
+      en-US: "Tersena Adoldia"
+      pt-BR: "Tersena Adoldia"
+    wiki: "https://mushokutensei.fandom.com/wiki/Tersena_Adoldia"
+  - id: "sacred-beast"
+    name:
+      en-US: "Sacred Beast"
+      pt-BR: "Fera Sagrada"
+    wiki: "https://mushokutensei.fandom.com/wiki/Leo"
+  - id: "gimbal"
+    name:
+      en-US: "Gimbal"
+      pt-BR: "Gimbal"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_4/Summary#Chapter_8:_Fire_Emergency"
+  - id: "laklana"
+    name:
+      en-US: "Laklana"
+      pt-BR: "Laklana"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Laklana"
+  - id: "pilemon"
+    name:
+      en-US: "Pilemon Notos Greyrat"
+      pt-BR: "Pilemon Notos Greyrat"
+    wiki: "https://mushokutensei.fandom.com/wiki/Pilemon_Notos_Greyrat"
+  - id: "grabel"
+    name:
+      en-US: "Grabel Zafin Asura"
+      pt-BR: "Grabel Zafin Asura"
+    wiki: "https://mushokutensei.fandom.com/wiki/Grabel_Zafin_Asura"
+  - id: "darius"
+    name:
+      en-US: "Darius Silva Ganius"
+      pt-BR: "Darius Silva Ganius"
+    wiki: "https://mushokutensei.fandom.com/wiki/Darius_Silva_Ganius"
+  - id: "nights-eye-crow"
+    name:
+      en-US: "Nights Eye Crow"
+      pt-BR: "Corvo do Olho Noturno"
+    wiki: "https://mushokutensei.fandom.com/wiki/Guardian_Fitz"
+  - id: "vierra"
+    name:
+      en-US: "Vierra"
+      pt-BR: "Vierra"
+    wiki: "https://mushokutensei.fandom.com/wiki/Vierra"
+  - id: "shierra"
+    name:
+      en-US: "Shierra"
+      pt-BR: "Shierra"
+    wiki: "https://mushokutensei.fandom.com/wiki/Shierra"
+  - id: "cliff"
+    name:
+      en-US: "Cliff Grimoire"
+      pt-BR: "Cliff Grimor"
+    wiki: "https://mushokutensei.fandom.com/wiki/Cliff_Grimoire"
+  - id: "harry"
+    name:
+      en-US: "Harry Grimoire"
+      pt-BR: "Harry Grimor"
+    wiki: "https://mushokutensei.fandom.com/wiki/Harry_Grimoire"
+  - id: "therese"
+    name:
+      en-US: "Therese Latreia"
+      pt-BR: "Therese Latria"
+    wiki: "https://mushokutensei.fandom.com/wiki/Therese_Latreia"
+  - id: "blessed-child"
+    name:
+      en-US: "The Blessed Child"
+      pt-BR: "Criança Abençoada"
+    wiki: "https://mushokutensei.fandom.com/wiki/Miko_of_Memory"
+  - id: "galgard"
+    name:
+      en-US: "Galgard Nash Vennik"
+      pt-BR: "Galgard Nash Vennik"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Galgard_Nash_Vennik"
+  - id: "bakshiel"
+    name:
+      en-US: "Bakshiel von Wieser"
+      pt-BR: "Bakshiel von Wieser"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Bakshiel_von_Wieser"
+  - id: "rokari"
+    name:
+      en-US: "Rokari Migurdia"
+      pt-BR: "Rokari Migurdia"
+    wiki: "https://mushokutensei.fandom.com/wiki/Rokari_Migurdia"
+  - id: "randolph"
+    name:
+      en-US: "Randolph Marianne"
+      pt-BR: "Randolph Marianne"
+    wiki: "https://mushokutensei.fandom.com/wiki/Randolph_Marianne"
+  - id: "shagall"
+    name:
+      en-US: "Shagall Gargantis"
+      pt-BR: "Shagall Gargantis"
+    wiki: "https://mushokutensei.fandom.com/wiki/Randolph_Marianne/Story"
+  - id: "gatlin"
+    name:
+      en-US: "Gatlin"
+      pt-BR: "Gatlin"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_5/Summary#Extra_Chapter_II:_The_Death_of_Ariel"
+  - id: "ginger"
+    name:
+      en-US: "Ginger York"
+      pt-BR: "Ginger York"
+    wiki: "https://mushokutensei.fandom.com/wiki/Ginger"
+  - id: "zanoba"
+    name:
+      en-US: "Zanoba Shirone"
+      pt-BR: "Zanoba Shirone"
+    wiki: "https://mushokutensei.fandom.com/wiki/Zanoba_Shirone"
+  - id: "shirone-king"
+    name:
+      en-US: "King of Shirone"
+      pt-BR: "Rei de Shirone"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_6/Summary#Chapter_6:_A_Speedy_Resolution"
+  - id: "nanahoshi"
+    name:
+      en-US: "Nanahoshi"
+      pt-BR: "Nanahoshi"
+    wiki: "https://mushokutensei.fandom.com/wiki/Nanahoshi_Shizuka"
+  - id: "badigadi"
+    name:
+      en-US: "Badigadi"
+      pt-BR: "Badigadi"
+    wiki: "https://mushokutensei.fandom.com/wiki/Badigadi"
+  - id: "bruno"
+    name:
+      en-US: "Bruno"
+      pt-BR: "Bruno"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_7/Summary#Prologue"
+  - id: "suzanne"
+    name:
+      en-US: "Suzanne"
+      pt-BR: "Suzanne"
+    wiki: "https://mushokutensei.fandom.com/wiki/Suzanne"
+  - id: "sara"
+    name:
+      en-US: "Sara"
+      pt-BR: "Sara"
+    wiki: "https://mushokutensei.fandom.com/wiki/Sara"
+  - id: "timothy"
+    name:
+      en-US: "Timothy"
+      pt-BR: "Timothy"
+    wiki: "https://mushokutensei.fandom.com/wiki/Timothy"
+  - id: "mimir"
+    name:
+      en-US: "Mimir"
+      pt-BR: "Mimir"
+    wiki: "https://mushokutensei.fandom.com/wiki/Mimir"
+  - id: "patris"
+    name:
+      en-US: "Patris"
+      pt-BR: "Patrice"
+    wiki: "https://mushokutensei.fandom.com/wiki/Patris"
+  - id: "soldat"
+    name:
+      en-US: "Soldat Heckler"
+      pt-BR: "Soldat Heckler"
+    wiki: "https://mushokutensei.fandom.com/wiki/Soldat_Heckler"
+  - id: "elise"
+    name:
+      en-US: "Elise"
+      pt-BR: "Elise"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Elise"
+  - id: "ellemoi"
+    name:
+      en-US: "Ellemoi Bluewolf"
+      pt-BR: "Ellemoi Bluewolf"
+    wiki: "https://mushokutensei.fandom.com/wiki/Princess_Ariel_Faction"
+  - id: "cleane"
+    name:
+      en-US: "Cleane Elrond"
+      pt-BR: "Cleane Elrond"
+    wiki: "https://mushokutensei.fandom.com/wiki/Princess_Ariel_Faction"
+  - id: "linia"
+    name:
+      en-US: "Linia Dedoldia"
+      pt-BR: "Linia Dedoldia"
+    wiki: "https://mushokutensei.fandom.com/wiki/Linia_Dedoldia"
+  - id: "pursena"
+    name:
+      en-US: "Pursena Adoldia"
+      pt-BR: "Pursena Adoldia"
+    wiki: "https://mushokutensei.fandom.com/wiki/Pursena_Adoldia"
+  - id: "jenius"
+    name:
+      en-US: "Jenius Halfas"
+      pt-BR: "Jinas Halfas"
+    wiki: "https://mushokutensei.fandom.com/wiki/Jenius_Halfas"
+  - id: "juliette"
+    name:
+      en-US: "Juliette"
+      pt-BR: "Juliette"
+    wiki: "https://mushokutensei.fandom.com/wiki/Juliette"
+  - id: "goliade"
+    name:
+      en-US: "Goliade"
+      pt-BR: "Goliade"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Goliade"
+  - id: "febrito"
+    name:
+      en-US: "Febrito"
+      pt-BR: "Febrito"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_8/Summary#Chapter_6:_An_Unreachable_Power_(Part_2)"
+  - id: "malta"
+    name:
+      en-US: "Malta"
+      pt-BR: "Malta"
+    wiki: "https://mushokutensei.fandom.com/wiki/Malta"
+  - id: "brook"
+    name:
+      en-US: "Brook Adoldia"
+      pt-BR: "Brook Adoldia"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Burg_Adoldia"
+  - id: "nina-farion"
+    name:
+      en-US: "Nina Farion"
+      pt-BR: "Nina Falion"
+    wiki: "https://mushokutensei.fandom.com/wiki/Nina_Farion"
+  - id: "jino-britts"
+    name:
+      en-US: "Gino Britz"
+      pt-BR: "Gino Britz"
+    wiki: "https://mushokutensei.fandom.com/wiki/Jino_Britts"
+  - id: "gal-farion"
+    name:
+      en-US: "Gal Farion"
+      pt-BR: "Gall Falion"
+    wiki: "https://mushokutensei.fandom.com/wiki/Gal_Farion"
+  - id: "balda"
+    name:
+      en-US: "Balda of Great Cave"
+      pt-BR: "Balda do Largo Vazio"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Balda"
+  - id: "auber-corbett"
+    name:
+      en-US: "Auber Corbett"
+      pt-BR: "Auber Corbett"
+    wiki: "https://mushokutensei.fandom.com/wiki/Auber_Corvette"
+  - id: "marissa"
+    name:
+      en-US: "Marissa"
+      pt-BR: "Marissa"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Melissa"
+  - id: "norn-teacher"
+    name:
+      en-US: "Norn’s teacher"
+      pt-BR: "Professora de Norn"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Sharia"
+  - id: "norn-classmate"
+    name:
+      en-US: "Norn’s classmate"
+      pt-BR: "Colega de turma de Norn"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Sharia"
+  - id: "galban"
+    name:
+      en-US: "Galban"
+      pt-BR: "Galban"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Galban"
+  - id: "balibadom"
+    name:
+      en-US: "Balibadom"
+      pt-BR: "Balibadom"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Balibadom"
+  - id: "carmelita"
+    name:
+      en-US: "Carmelita"
+      pt-BR: "Carmelita"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Carmelita"
+  - id: "tont"
+    name:
+      en-US: "Greatblade Tont"
+      pt-BR: "Grandespada Tont"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Begaritt_Continent"
+  - id: "labyrinth-hydra"
+    name:
+      en-US: "Labyrinth Hydra"
+      pt-BR: "Hidra do Labirinto"
+    wiki: "https://mushokutensei.fandom.com/wiki/Teleportation_Labyrinth"
+  - id: "dillo"
+    name:
+      en-US: "Dillo"
+      pt-BR: "Tu"
+    wiki: "https://mushokutensei.fandom.com/wiki/Jirou"
+  - id: "lucy"
+    name:
+      en-US: "Lucy Greyrat"
+      pt-BR: "Lucy Greyrat"
+    wiki: "https://mushokutensei.fandom.com/wiki/Lucy_Greyrat"
+  - id: "samson"
+    name:
+      en-US: "Professor Samson"
+      pt-BR: "Professor Samson"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_13/Summary#Chapter_2:_Year_Three"
+  - id: "ren-neris"
+    name:
+      en-US: "Ren"
+      pt-BR: "Ren"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_13/Summary#Chapter_2:_Year_Three"
+  - id: "beat"
+    name:
+      en-US: "Beat"
+      pt-BR: "Bet"
+    wiki: "https://mushokutensei.fandom.com/wiki/Beat"
+  - id: "matsukaze"
+    name:
+      en-US: "Matsukaze"
+      pt-BR: "Matsukaze"
+    wiki: "https://mushokutensei.fandom.com/wiki/Matsukaze"
+  - id: "ranoa-princess"
+    name:
+      en-US: "Princess of Ranoa"
+      pt-BR: "Princesa de Ranoa"
+    wiki: "https://mushokutensei.fandom.com/wiki/Sara/Chronology#Volume_13"
+  - id: "grace-ranoa"
+    name:
+      en-US: "Grace"
+      pt-BR: "Grace"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_13/Summary#Chapter_10:_Workplace_Drama"
+  - id: "alisa-amazons"
+    name:
+      en-US: "Alisa"
+      pt-BR: "Alisa"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_13/Summary#Chapter_10:_Workplace_Drama"
+  - id: "tina-amazons"
+    name:
+      en-US: "Tina"
+      pt-BR: "Tina"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_13/Summary#Chapter_10:_Workplace_Drama"
+  - id: "melanie-amazons"
+    name:
+      en-US: "Melanie"
+      pt-BR: "Melanie"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_13/Summary#Chapter_10:_Workplace_Drama"
+  - id: "reida-lia"
+    name:
+      en-US: "Reida Lia"
+      pt-BR: "Reida Lia"
+    wiki: "https://mushokutensei.fandom.com/wiki/Reida_Reia"
+  - id: "isolde-cluel"
+    name:
+      en-US: "Isolde Cluel"
+      pt-BR: "Isolde Cluel"
+    wiki: "https://mushokutensei.fandom.com/wiki/Isolte_Cruel"
+  - id: "perugius"
+    name:
+      en-US: "Perugius Dola"
+      pt-BR: "Perugius Dola"
+    wiki: "https://mushokutensei.fandom.com/wiki/Perugius_Dola"
+  - id: "sylvaril"
+    name:
+      en-US: "Sylvaril"
+      pt-BR: "Sylvaril"
+    wiki: "https://mushokutensei.fandom.com/wiki/Sylvaril"
+  - id: "yuruzu"
+    name:
+      en-US: "Yuruzu"
+      pt-BR: "Yuruzu"
+    wiki: "https://mushokutensei.fandom.com/wiki/Yuruzu"
+  - id: "karowante"
+    name:
+      en-US: "Karowante"
+      pt-BR: "Karowante"
+    wiki: "https://mushokutensei.fandom.com/wiki/Karowante"
+  - id: "sukeakoto"
+    name:
+      en-US: "Sukeakoto"
+      pt-BR: "Casacossustador"
+    wiki: "https://mushokutensei.fandom.com/wiki/Sukeakoto"
+  - id: "atofe"
+    name:
+      en-US: "Atoferatofe Rybak"
+      pt-BR: "Atoferatofe Rybak"
+    wiki: "https://mushokutensei.fandom.com/wiki/Atoferatofe_Rybak"
+  - id: "moore"
+    name:
+      en-US: "Moore"
+      pt-BR: "Moore"
+    wiki: "https://mushokutensei.fandom.com/wiki/Moore"
+  - id: "rudeus-future"
+    name:
+      en-US: "Rudeus (from the future)"
+      pt-BR: "Rudeus (do futuro)"
+    wiki: "https://mushokutensei.fandom.com/wiki/Rudeus_Greyrat"
+  - id: "timothy-britz"
+    name:
+      en-US: "Timothy Britz"
+      pt-BR: "Timothy Britz"
+    wiki: "https://mushokutensei.fandom.com/wiki/Timothy_Britts"
+  - id: "georg"
+    name:
+      en-US: "Georg"
+      pt-BR: "Georg"
+    wiki: "https://mushokutensei.fandom.com/wiki/Georg"
+  - id: "richard-moanarius"
+    name:
+      en-US: "Richard Moanarius"
+      pt-BR: "Richard Moanarius"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_15/Summary#Extra_Chapter:_A_Wild_Blade_Finds_Its_Sheath"
+  - id: "jacqueline"
+    name:
+      en-US: "Jacqueline"
+      pt-BR: "Jacqueline"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Jacqueline"
+  - id: "beethove-tovetha"
+    name:
+      en-US: "Beethove Tovetha"
+      pt-BR: "Beethove Tovetha"
+    wiki: "https://mushokutensei.fandom.com/wiki/Beethove_Tovetha"
+  - id: "clearnight"
+    name:
+      en-US: "Clearnight"
+      pt-BR: "Clearnight"
+    wiki: "https://mushokutensei.fandom.com/wiki/Perugius_Dola#Clearnight_of_Thunder"
+  - id: "dotbath"
+    name:
+      en-US: "Dotbath"
+      pt-BR: "Dotbath"
+    wiki: "https://mushokutensei.fandom.com/wiki/Dotbath"
+  - id: "trophymus"
+    name:
+      en-US: "Trophymus"
+      pt-BR: "Trophymus"
+    wiki: "https://mushokutensei.fandom.com/wiki/Perugius_Dola#Trophimus_of_Wave"
+  - id: "harkenmail"
+    name:
+      en-US: "Harkenmail"
+      pt-BR: "Harkenmail"
+    wiki: "https://mushokutensei.fandom.com/wiki/Perugius_Dola#Harkenmail_of_Life"
+  - id: "gall-earthquake"
+    name:
+      en-US: "Gall of Great Earthquake"
+      pt-BR: "Gall do Grande Terremoto"
+    wiki: "https://mushokutensei.fandom.com/wiki/Perugius_Dola#Gall_of_Earthquake"
+  - id: "furiasfile"
+    name:
+      en-US: "Furiasfile"
+      pt-BR: "Furiasfile"
+    wiki: "https://mushokutensei.fandom.com/wiki/Perugius_Dola#Furiousful_of_Fury"
+  - id: "paltempt"
+    name:
+      en-US: "Paltempt"
+      pt-BR: "Paltempt"
+    wiki: "https://mushokutensei.fandom.com/wiki/Perugius_Dola#Paramount_of_Darkness"
+  - id: "tristina-purplehorse"
+    name:
+      en-US: "Tristina Purplehorse"
+      pt-BR: "Tristina Purplehorse"
+    wiki: "https://mushokutensei.fandom.com/wiki/Tristina_Purplehorse"
+  - id: "wi-taa"
+    name:
+      en-US: "Wi Taa"
+      pt-BR: "Wi Taa"
+    wiki: "https://mushokutensei.fandom.com/wiki/Wii_Taa"
+  - id: "nuckelgard"
+    name:
+      en-US: "Nucklegard"
+      pt-BR: "Nucklegard"
+    wiki: "https://mushokutensei.fandom.com/wiki/North_God_Style#North_King"
+  - id: "whiskers-bandit-guide"
+    name:
+      en-US: "Bandit guide"
+      pt-BR: "Guia dos bandidos"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#Bandit_Leader"
+  - id: "james-boreas-greyrat"
+    name:
+      en-US: "James Boreas Greyrat"
+      pt-BR: "James Boreas Greyrat"
+    wiki: "https://mushokutensei.fandom.com/wiki/Minor_Characters#James_Boreas_Greyrat"
+  - id: "lara"
+    name:
+      en-US: "Lara Greyrat"
+      pt-BR: "Lara Greyrat"
+    wiki: "https://mushokutensei.fandom.com/wiki/Lara_Greyrat"
+  - id: "clive"
+    name:
+      en-US: "Clive Grimoire"
+      pt-BR: "Clive Grimor"
+    wiki: "https://mushokutensei.fandom.com/wiki/Clive_Grimoire"
+  - id: "angelique-curenttale"
+    name:
+      en-US: "Angelique Curenttale"
+      pt-BR: "Angelique Currenttale"
+    wiki: "https://mushokutensei.fandom.com/wiki/Angelique_Curenttale"
+  - id: "pham-haindora"
+    name:
+      en-US: "Pham Haindora"
+      pt-BR: "Pham Haindora"
+    wiki: "https://mushokutensei.fandom.com/wiki/Pham_Haindora"
+  - id: "dochil"
+    name:
+      en-US: "Dochil"
+      pt-BR: "Dochil"
+    wiki: "https://mushokutensei.fandom.com/wiki/Dochil"
+  - id: "rayfort"
+    name:
+      en-US: "Rayfort"
+      pt-BR: "Rayfort"
+    wiki: "https://mushokutensei.fandom.com/wiki/Rayfort"
+  - id: "mi-nal"
+    name:
+      en-US: "Mi’nal"
+      pt-BR: "Mi’nal"
+    wiki: "https://mushokutensei.fandom.com/wiki/Mi%27nal"
+  - id: "grannel-zafin-asura"
+    name:
+      en-US: "Grannel Zafin Asura"
+      pt-BR: "Grannel Zafin Asura"
+    wiki: "https://mushokutensei.fandom.com/wiki/Grabell_Zafin_Asura#Primary_Information"
+  - id: "belfried"
+    name:
+      en-US: "Belfried"
+      pt-BR: "Belfried"
+    wiki: "https://mushokutensei.fandom.com/wiki/Belfried"
+  - id: "kanalna"
+    name:
+      en-US: "Kanalna"
+      pt-BR: "Kanaluna"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_18/Summary#Chapter_9:_The_Case_of_the_Jerky_Thief"
+  - id: "ruquag-lion-escort"
+    name:
+      en-US: "Lion-faced mercenary"
+      pt-BR: "Mercenário com rosto de leão"
+    wiki: "https://mushokutensei.fandom.com/wiki/Rude_Mercenary_Company"
+  - id: "benedikte"
+    name:
+      en-US: "Benedikte Kingdragon"
+      pt-BR: "Benedikte Kingdragon"
+    wiki: "https://mushokutensei.fandom.com/wiki/Benedikte_Kingdragon"
+  - id: "garrick-babriti"
+    name:
+      en-US: "Garrick Babriti"
+      pt-BR: "Garrick Babriti"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_19/Summary#Chapter_5:_Fort_Karon"
+  - id: "general-jade"
+    name:
+      en-US: "General Jade"
+      pt-BR: "General Jade"
+    wiki: "https://mushokutensei.fandom.com/wiki/Jade"
+  - id: "bista-captive"
+    name:
+      en-US: "Bista Royal Captive"
+      pt-BR: "Prisioneiro da Família Real de Bista"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_19/Summary#Chapter_7:_The_Battle"
+  - id: "ars-greyrat"
+    name:
+      en-US: "Ars Greyrat"
+      pt-BR: "Ars Greyrat"
+    wiki: "https://mushokutensei.fandom.com/wiki/Ars_Greyrat"
+  - id: "brooklyn-von-elsass"
+    name:
+      en-US: "Brooklyn von Elsass"
+      pt-BR: "Brooklyn von Elsass"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_20/Summary#Chapter_4:_Cliff_and_Zanoba's_Graduation_Ceremony"
+  - id: "claire-latria"
+    name:
+      en-US: "Claire Latria"
+      pt-BR: "Claire Latria"
+    wiki: "https://mushokutensei.fandom.com/wiki/Claire_Latreia"
+  - id: "ander-berkeley"
+    name:
+      en-US: "Ander Berkeley"
+      pt-BR: "Ander Berkeley"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_20/Summary#Chapter_8:_The_House_of_Latria"
+  - id: "wendy"
+    name:
+      en-US: "Wendy"
+      pt-BR: "Wendy"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_20/Summary#Chapter_9:_Headquarters_of_the_Millis_Church"
+  - id: "carlisle-latria"
+    name:
+      en-US: "Carlisle Latria"
+      pt-BR: "Carlisle Latria"
+    wiki: "https://mushokutensei.fandom.com/wiki/Carlisle_Latreia"
+  - id: "leblanc-mcfarlane"
+    name:
+      en-US: "Leblanc McFarlane"
+      pt-BR: "Leblanc McFarlane"
+    wiki: "https://mushokutensei.fandom.com/wiki/Leblanc_McFarlane"
+  - id: "bellemond-nash-vennik"
+    name:
+      en-US: "Bellemond Nash Vennik"
+      pt-BR: "Bellemond Nash Vennik"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_21/Summary#Chapter_5:_What’s_Stopping_You?"
+  - id: "railbard"
+    name:
+      en-US: "Railbard"
+      pt-BR: "Railbard"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_21/Summary#Chapter_5:_What’s_Stopping_You?"
+  - id: "dusklight-morchite"
+    name:
+      en-US: "Dusklight Morchite"
+      pt-BR: "Dusklight Morchite"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_21/Summary#Extra_Chapter:_Therese_Looks_for_a_Husband"
+  - id: "rubbish-sweeper"
+    name:
+      en-US: "Rubbish Sweeper"
+      pt-BR: "Varredor de Lixo"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_21/Summary#Chapter_3:_Flip_the_Board_and_Take_the_King"
+  - id: "nurse"
+    name:
+      en-US: "Nurse"
+      pt-BR: "Nurse"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_21/Summary#Extra_Chapter:_The_Berserker_Sword_King_and_the_Blessed_Child"
+  - id: "pax-ii"
+    name:
+      en-US: "Pax II"
+      pt-BR: "Pax II"
+    wiki: "https://mushokutensei.fandom.com/wiki/Pax_Shirone_II"
+  - id: "stelvio-kingdragon"
+    name:
+      en-US: "Stelvio von Kingdragon"
+      pt-BR: "Stelvio von Kingdragon"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_22/Summary#Chapter_5:_The_King_of_the_King_Dragon_Realm"
+  - id: "kirkland-kingdragon"
+    name:
+      en-US: "Kirkland von Kingdragon"
+      pt-BR: "Kirkland von Kingdragon"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_22/Summary#Chapter_5:_The_King_of_the_King_Dragon_Realm"
+  - id: "dohga"
+    name:
+      en-US: "Dohga"
+      pt-BR: "Dohga"
+    wiki: "https://mushokutensei.fandom.com/wiki/Dohga"
+  - id: "sylvester-ifrit"
+    name:
+      en-US: "Sylvester Ifrit"
+      pt-BR: "Sylvester Ifrit"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_22/Summary#Chapter_4:_The_Naughtiest_Kid"
+  - id: "chandle-von-grandeur"
+    name:
+      en-US: "Chandle von Grandeur"
+      pt-BR: "Chandle von Grandeur"
+    wiki: "https://mushokutensei.fandom.com/wiki/Chandle_von_Grandeur"
+  - id: "calina"
+    name:
+      en-US: "Calina of the Wind"
+      pt-BR: "Calina do Vento"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_22/Summary#Chapter_7:_Dueling_Atofe’s_Ultimate_Four"
+  - id: "benebene"
+    name:
+      en-US: "Benebene of the Water"
+      pt-BR: "Benebene da Água"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_22/Summary#Chapter_7:_Dueling_Atofe’s_Ultimate_Four"
+  - id: "arcantos"
+    name:
+      en-US: "Arcantos of the Flame"
+      pt-BR: "Arcantos da Chama"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_22/Summary#Chapter_9:_Princess_Rudeus_Enters_the_Fray"
+  - id: "sieghart"
+    name:
+      en-US: "Sieghart Greyrat"
+      pt-BR: "Sieghart Greyrat"
+    wiki: "https://mushokutensei.fandom.com/wiki/Sieghart_Saladin_Greyrat"
+  - id: "aluce-elder"
+    name:
+      en-US: "Elder of Aluce"
+      pt-BR: "Ancião de Aluce"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_23/Summary#Chapter_3:_Aluce,_City_of_the_Divine_Continent"
+  - id: "glanze"
+    name:
+      en-US: "Glanze"
+      pt-BR: "Glanze"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_23/Summary#Chapter_9:_A_North_God,_a_Mercenary,_and_More…"
+  - id: "alexander-rybak"
+    name:
+      en-US: "Alexander Rybak"
+      pt-BR: "Alexander Rybak"
+    wiki: "https://mushokutensei.fandom.com/wiki/Alexander_Ryback"
+  - id: "sandor-von-grandeur"
+    name:
+      en-US: "Sándor von Grandeur"
+      pt-BR: "Sándor von Grandeur"
+    wiki: "https://mushokutensei.fandom.com/wiki/Alex_Ryback"
+  - id: "irel-informant"
+    name:
+      en-US: "Irel Tavern Informant"
+      pt-BR: "Informante da Taverna de Irel"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_24/Summary#Chapter_2:_A_Sought-After_Item"
+  - id: "superd-scout"
+    name:
+      en-US: "Superd Scout"
+      pt-BR: "Batedor Superd"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_24/Summary#Chapter_3:_A_Sought-After_Person"
+  - id: "superd-village-chief"
+    name:
+      en-US: "Superd Village Chief"
+      pt-BR: "Chefe da Vila Superd"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_24/Summary#Chapter_4:_The_Superd_Village"
+  - id: "vita"
+    name:
+      en-US: "Abyssal King Vita"
+      pt-BR: "Rei Abissal Vita"
+    wiki: "https://mushokutensei.fandom.com/wiki/Abyssal_King_Vita"
+  - id: "biheiril-king"
+    name:
+      en-US: "King of Biheiril"
+      pt-BR: "Rei de Biheiril"
+    wiki: "https://mushokutensei.fandom.com/wiki/Biheiril_Kingdom"
+  - id: "fariastia"
+    name:
+      en-US: "Fariastia"
+      pt-BR: "Fariastia"
+    wiki: "https://mushokutensei.fandom.com/wiki/Fariastia"
+  - id: "ogre-god-marta"
+    name:
+      en-US: "Ogre God Marta"
+      pt-BR: "Deus Ogro Marta"
+    wiki: "https://mushokutensei.fandom.com/wiki/Marta"
+  - id: "feris-greyrat"
+    name:
+      en-US: "Feris Greyrat"
+      pt-BR: "Feris Greyrat"
+    wiki: "https://mushokutensei.fandom.com/wiki/Feris_Greyrat"
+  - id: "roland-greyrat"
+    name:
+      en-US: "Roland Greyrat"
+      pt-BR: "Roland Greyrat"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_26/Summary#Story_1:_The_Final_Dream"
+  - id: "jed-bluewolf"
+    name:
+      en-US: "Jed Bluewolf"
+      pt-BR: "Jed Bluewolf"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_26/Summary#Appendix:_The_Asuran_Kingdom's_Dossier_on_Rudeus_Greyrat"
+  - id: "clule-elrond"
+    name:
+      en-US: "Clule Elrond"
+      pt-BR: "Clule Elrond"
+    wiki: "https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_26/Summary#Appendix:_The_Asuran_Kingdom's_Dossier_on_Rudeus_Greyrat"
+territories:
+  - id: "asura-kingdom"
+    name:
+      en-US: Asura Kingdom
+      pt-BR: Reino de Asura
+    description:
+      en-US: Asura governs the western Central Continent. Fittoa forms part of the kingdom.
+      pt-BR: Asura governa o oeste do Continente Central. Fittoa faz parte do reino.
+    color: "#f095b9"
+    kind: "realm"
+    point:
+      - 0.14133
+      - 0.3902
+    polygon:
+      - - 0.028
+        - 0.16863
+      - - 0.07467
+        - 0.16078
+      - - 0.1
+        - 0.19216
+      - - 0.14333
+        - 0.21765
+      - - 0.18267
+        - 0.23725
+      - - 0.21533
+        - 0.26078
+      - - 0.23133
+        - 0.28039
+      - - 0.22933
+        - 0.32451
+      - - 0.24
+        - 0.39118
+      - - 0.24533
+        - 0.45
+      - - 0.25667
+        - 0.49314
+      - - 0.25333
+        - 0.52059
+      - - 0.24267
+        - 0.55196
+      - - 0.232
+        - 0.57255
+      - - 0.19933
+        - 0.58431
+      - - 0.09
+        - 0.43922
+      - - 0.05333
+        - 0.37059
+    places:
+      - ars
+      - buena
+      - roa
+      - donati
+      - red-dragon-upper-jaw
+      - red-dragon-lower-jaw
+    source:
+      url: https://mushokutensei.fandom.com/wiki/Central_Continent
+      locator: West · Asura Kingdom
+  - id: "king-dragon-realm"
+    name:
+      en-US: King Dragon Realm
+      pt-BR: Reino do Rei Dragão
+    description:
+      en-US: The realm governs the southern tip of the Central Continent. Its capital is Wyvern. The vassal kingdoms mapped here have their own boundaries.
+      pt-BR: O reino governa o extremo sul do Continente Central. Sua capital é Wyvern. Os reinos vassalos mapeados aqui têm fronteiras próprias.
+    color: "#69e1e2"
+    kind: "realm"
+    point:
+      - 0.444
+      - 0.78333
+    polygon:
+      - - 0.23867
+        - 0.62255
+      - - 0.26733
+        - 0.63529
+      - - 0.29267
+        - 0.65588
+      - - 0.31133
+        - 0.67549
+      - - 0.32867
+        - 0.70098
+      - - 0.35133
+        - 0.71275
+      - - 0.37533
+        - 0.71176
+      - - 0.40533
+        - 0.71275
+      - - 0.426
+        - 0.70784
+      - - 0.45867
+        - 0.73039
+      - - 0.49
+        - 0.78039
+      - - 0.57933
+        - 0.8549
+      - - 0.58667
+        - 0.9
+      - - 0.49133
+        - 0.90588
+      - - 0.37733
+        - 0.84902
+      - - 0.26133
+        - 0.78431
+    places:
+      - wyvern
+      - east-port
+    source:
+      url: https://mushokutensei.fandom.com/wiki/Light_Novel_Volume_6/Summary
+      locator: Chapter 1 · East Port and Wyvern in the King Dragon Realm
+  - id: "shirone-kingdom"
+    name:
+      en-US: Shirone Kingdom
+      pt-BR: Reino de Shirone
+    description:
+      en-US: A kingdom along the Strife Zone with its own monarch and capital at Ratakia.
+      pt-BR: Um reino junto à Zona de Conflito, com monarca próprio e capital em Ratakia.
+    color: "#7cc7df"
+    kind: "vassal"
+    parent: "king-dragon-realm"
+    point:
+      - 0.37467
+      - 0.52353
+    polygon:
+      - - 0.33267
+        - 0.49902
+      - - 0.36467
+        - 0.48235
+      - - 0.408
+        - 0.48725
+      - - 0.41867
+        - 0.50784
+      - - 0.42
+        - 0.54118
+      - - 0.38
+        - 0.5549
+      - - 0.35133
+        - 0.55196
+      - - 0.33333
+        - 0.53627
+    places:
+      - ratakia
+    source:
+      url: https://mushokutensei.fandom.com/wiki/Central_Continent
+      locator: South · Shirone and its ties to King Dragon Realm
+  - id: "kikka-kingdom"
+    name:
+      en-US: Kikka Kingdom
+      pt-BR: Reino de Kikka
+    description:
+      en-US: One of the principal vassal kingdoms of the King Dragon Realm.
+      pt-BR: Um dos principais reinos vassalos do Reino do Rei Dragão.
+    color: "#7cc7df"
+    kind: "vassal"
+    parent: "king-dragon-realm"
+    point:
+      - 0.388
+      - 0.59118
+    polygon:
+      - - 0.35133
+        - 0.55196
+      - - 0.38
+        - 0.5549
+      - - 0.42
+        - 0.54118
+      - - 0.42667
+        - 0.57059
+      - - 0.42733
+        - 0.61275
+      - - 0.38733
+        - 0.62745
+      - - 0.36267
+        - 0.61667
+      - - 0.35067
+        - 0.59412
+    source:
+      url: https://mushokutensei.fandom.com/wiki/World_Map
+      locator: Kikka Kingdom · Vassal of the Dragon King Kingdom
+  - id: "sanakia-kingdom"
+    name:
+      en-US: Sanakia Kingdom
+      pt-BR: Reino de Sanakia
+    description:
+      en-US: A rice-growing vassal kingdom in the southern Central Continent.
+      pt-BR: Um reino vassalo produtor de arroz no sul do Continente Central.
+    color: "#7cc7df"
+    kind: "vassal"
+    parent: "king-dragon-realm"
+    point:
+      - 0.40333
+      - 0.66765
+    polygon:
+      - - 0.36267
+        - 0.61667
+      - - 0.38733
+        - 0.62745
+      - - 0.42733
+        - 0.61275
+      - - 0.436
+        - 0.64216
+      - - 0.434
+        - 0.69804
+      - - 0.426
+        - 0.70784
+      - - 0.40533
+        - 0.71275
+      - - 0.37533
+        - 0.71176
+      - - 0.36267
+        - 0.67843
+      - - 0.35533
+        - 0.6451
+    source:
+      url: https://mushokutensei.fandom.com/wiki/World_Map
+      locator: Sanakia Kingdom · Vassal of the Dragon King Kingdom
+  - id: "ranoa-kingdom"
+    name:
+      en-US: Ranoa Kingdom
+      pt-BR: Reino de Ranoa
+    description:
+      en-US: One of the three northern magic nations, with Sharia and its university.
+      pt-BR: Uma das três nações da magia do norte, onde ficam Sharia e sua universidade.
+    color: "#aab7fb"
+    kind: "realm"
+    point:
+      - 0.17267
+      - 0.17941
+    polygon:
+      - - 0.12733
+        - 0.1451
+      - - 0.14533
+        - 0.12941
+      - - 0.16333
+        - 0.12941
+      - - 0.17333
+        - 0.11275
+      - - 0.19
+        - 0.11863
+      - - 0.202
+        - 0.14216
+      - - 0.19467
+        - 0.17157
+      - - 0.182
+        - 0.20098
+      - - 0.17667
+        - 0.22941
+      - - 0.142
+        - 0.21863
+      - - 0.12733
+        - 0.20294
+      - - 0.11533
+        - 0.17647
+    places:
+      - sharia
+      - ranoa-academy
+      - sharia-greyrat-house
+      - sharia-millis-church
+    source:
+      url: https://mushokutensei.fandom.com/wiki/Central_Continent
+      locator: North · Kingdom of Ranoa and Sharia
+  - id: "neris-duchy"
+    name:
+      en-US: Neris
+      pt-BR: Neris
+    description:
+      en-US: A member of the northern alliance of the three magic nations.
+      pt-BR: Um dos integrantes da aliança das três nações da magia do norte.
+    color: "#e9ba7e"
+    kind: "realm"
+    point:
+      - 0.144
+      - 0.11471
+    polygon:
+      - - 0.10467
+        - 0.10196
+      - - 0.13267
+        - 0.09118
+      - - 0.148
+        - 0.08725
+      - - 0.164
+        - 0.09412
+      - - 0.17333
+        - 0.11275
+      - - 0.16333
+        - 0.12941
+      - - 0.14533
+        - 0.12941
+      - - 0.12733
+        - 0.1451
+      - - 0.11667
+        - 0.15686
+      - - 0.102
+        - 0.14314
+    source:
+      url: https://mushokutensei.fandom.com/wiki/Sharia
+      locator: Capital of Ranoa and the three nations
+  - id: "basherant-duchy"
+    name:
+      en-US: Duchy of Basherant
+      pt-BR: Ducado de Basherant
+    description:
+      en-US: The northern duchy borders Ranoa and belongs to the alliance of the three magic nations.
+      pt-BR: O ducado do norte faz fronteira com Ranoa e integra a aliança das três nações da magia.
+    color: "#bdabeb"
+    kind: "realm"
+    point:
+      - 0.214
+      - 0.10392
+    polygon:
+      - - 0.164
+        - 0.09412
+      - - 0.17333
+        - 0.11275
+      - - 0.19
+        - 0.11863
+      - - 0.202
+        - 0.14216
+      - - 0.22533
+        - 0.15588
+      - - 0.25
+        - 0.1451
+      - - 0.26667
+        - 0.10196
+      - - 0.24933
+        - 0.08627
+      - - 0.214
+        - 0.06765
+      - - 0.18533
+        - 0.06569
+    places:
+      - rosenburg
+      - pipin
+    source:
+      url: https://mushokutensei.fandom.com/wiki/Central_Continent
+      locator: North · Duchy of Basherant and border with Ranoa
+  - id: "biheiril-kingdom"
+    name:
+      en-US: Biheiril Kingdom
+      pt-BR: Reino de Biheiril
+    description:
+      en-US: A kingdom on the northeastern edge of the Central Continent, near the Ogre Island archipelago.
+      pt-BR: Um reino no extremo nordeste do Continente Central, próximo ao arquipélago da Ilha dos Ogros.
+    color: "#f0c889"
+    kind: "realm"
+    point:
+      - 0.46533
+      - 0.20588
+    polygon:
+      - - 0.41933
+        - 0.14118
+      - - 0.44333
+        - 0.12941
+      - - 0.47733
+        - 0.13627
+      - - 0.50333
+        - 0.12255
+      - - 0.54467
+        - 0.11078
+      - - 0.54733
+        - 0.15098
+      - - 0.50867
+        - 0.1951
+      - - 0.492
+        - 0.25196
+      - - 0.462
+        - 0.28137
+      - - 0.438
+        - 0.25588
+      - - 0.424
+        - 0.21961
+    source:
+      url: https://mushokutensei.fandom.com/wiki/Biheiril_Kingdom
+      locator: Geography · Northern kingdom and nearby islands
+  - id: "bista-kingdom"
+    name:
+      en-US: Bista Kingdom
+      pt-BR: Reino de Bista
+    description:
+      en-US: The kingdom directly north of Shirone.
+      pt-BR: O reino imediatamente ao norte de Shirone.
+    color: "#e7a18d"
+    kind: "realm"
+    point:
+      - 0.37733
+      - 0.46667
+    polygon:
+      - - 0.34867
+        - 0.44608
+      - - 0.368
+        - 0.43235
+      - - 0.4
+        - 0.43627
+      - - 0.41667
+        - 0.4549
+      - - 0.408
+        - 0.48725
+      - - 0.36467
+        - 0.48235
+      - - 0.33267
+        - 0.49902
+      - - 0.334
+        - 0.47451
+    source:
+      url: https://mushokutensei.fandom.com/wiki/Central_Continent
+      locator: South · Bista borders Shirone to the north
+  - id: "holy-millis"
+    name:
+      en-US: Holy Country of Millis
+      pt-BR: País Sagrado de Millis
+    description:
+      en-US: The country covers southern Millis, with the Blue Dragon Mountains marking its boundary with the Great Forest.
+      pt-BR: O país ocupa o sul de Millis. As Montanhas do Dragão Azul marcam a fronteira com a Grande Floresta.
+    color: "#eed281"
+    kind: "realm"
+    point:
+      - 0.748
+      - 0.86078
+    polygon:
+      - - 0.57667
+        - 0.85784
+      - - 0.638
+        - 0.83431
+      - - 0.67467
+        - 0.78627
+      - - 0.73667
+        - 0.7451
+      - - 0.76
+        - 0.75098
+      - - 0.79667
+        - 0.77353
+      - - 0.82667
+        - 0.79216
+      - - 0.86333
+        - 0.8
+      - - 0.892
+        - 0.82353
+      - - 0.914
+        - 0.83137
+      - - 0.90933
+        - 0.8902
+      - - 0.67533
+        - 0.93725
+      - - 0.578
+        - 0.92451
+    places:
+      - millishion
+      - west-port
+    source:
+      url: https://mushokutensei.fandom.com/wiki/Millis_Continent
+      locator: Blue Dragon Mountain Range · Boundary with the Great Forest
+  - id: "strife-zone"
+    name:
+      en-US: Strife Zone
+      pt-BR: Zona de Conflito
+    description:
+      en-US: Several smaller countries contest this region. Their individual boundaries are uncertain.
+      pt-BR: Vários estados menores disputam esta região. As fronteiras de cada um são incertas.
+    color: "#e0ac82"
+    kind: "region"
+    point:
+      - 0.32
+      - 0.4098
+    polygon:
+      - - 0.24733
+        - 0.32255
+      - - 0.29733
+        - 0.31863
+      - - 0.344
+        - 0.34412
+      - - 0.41067
+        - 0.37255
+      - - 0.41933
+        - 0.40686
+      - - 0.41667
+        - 0.4549
+      - - 0.4
+        - 0.43627
+      - - 0.368
+        - 0.43235
+      - - 0.34867
+        - 0.44608
+      - - 0.334
+        - 0.47451
+      - - 0.33267
+        - 0.49902
+      - - 0.334
+        - 0.52451
+      - - 0.30933
+        - 0.54902
+      - - 0.27333
+        - 0.53922
+      - - 0.25667
+        - 0.49314
+      - - 0.24533
+        - 0.45
+      - - 0.24
+        - 0.39118
+    source:
+      url: https://mushokutensei.fandom.com/wiki/Central_Continent
+      locator: South · Contested countries of the Strife Zone
+  - id: "great-forest-region"
+    name:
+      en-US: Great Forest
+      pt-BR: Grande Floresta
+    description:
+      en-US: Northern Millis is home to several peoples. The outline marks the forest region.
+      pt-BR: O norte de Millis abriga vários povos. O contorno marca a região da floresta.
+    color: "#a5cf8e"
+    kind: "region"
+    point:
+      - 0.87467
+      - 0.71863
+    polygon:
+      - - 0.85667
+        - 0.57059
+      - - 0.9
+        - 0.5598
+      - - 0.974
+        - 0.65686
+      - - 0.97333
+        - 0.76765
+      - - 0.914
+        - 0.83137
+      - - 0.892
+        - 0.82353
+      - - 0.86333
+        - 0.8
+      - - 0.82667
+        - 0.79216
+      - - 0.79667
+        - 0.77353
+      - - 0.76
+        - 0.75098
+      - - 0.75533
+        - 0.71078
+      - - 0.804
+        - 0.67157
+    places:
+      - dedoldia
+      - great-forest
+    source:
+      url: https://mushokutensei.fandom.com/wiki/Millis_Continent
+      locator: Great Forest · Communities of northern Millis
+  - id: "demon-domains"
+    name:
+      en-US: Demon lord domains
+      pt-BR: Domínios dos lordes demoníacos
+    description:
+      en-US: Several demon lords govern separate domains. The outline shows the continent, whose internal boundaries are uncertain.
+      pt-BR: Vários lordes demoníacos governam domínios distintos. O contorno mostra o continente, cujas fronteiras internas são incertas.
+    color: "#e2af83"
+    kind: "region"
+    point:
+      - 0.854
+      - 0.38137
+    polygon:
+      - - 0.69333
+        - 0.1098
+      - - 0.73067
+        - 0.1
+      - - 0.86
+        - 0.09118
+      - - 0.97533
+        - 0.10882
+      - - 0.98933
+        - 0.14902
+      - - 0.966
+        - 0.40588
+      - - 0.946
+        - 0.53235
+      - - 0.90133
+        - 0.56863
+      - - 0.86733
+        - 0.56863
+      - - 0.828
+        - 0.54118
+      - - 0.78133
+        - 0.44412
+      - - 0.714
+        - 0.30196
+    places:
+      - rikarisu
+      - migurd
+      - wind-port
+      - kurasuma
+      - fort-necross
+    source:
+      url: https://mushokutensei.fandom.com/wiki/Demon_Continent
+      locator: Governance · Separate demon lord territories

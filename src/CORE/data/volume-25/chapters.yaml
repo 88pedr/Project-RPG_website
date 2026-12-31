@@ -1,0 +1,88 @@
+- id: "v25-01"
+  title:
+    en-US: "Someone Notices Something Amiss"
+    pt-BR: "Alguém Percebe Algo Errado"
+  moment: "earthwyrm-ravine-ruijerd-search"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-25/"
+    locator: "Vol. 25, EPUB ch. 1 · Contents and chapter heading."
+- id: "v25-02"
+  title:
+    en-US: "At the Bottom of the Ravine of the Earthwyrm"
+    pt-BR: "No Fundo da Ravina do Dragão da Terra"
+  moment: "earthwyrm-ravine-dohga-rescue"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-25/"
+    locator: "Vol. 25, EPUB ch. 2 · Contents and chapter heading."
+- id: "v25-03"
+  title:
+    en-US: "A Shot at Victory"
+    pt-BR: "Uma Chance de Vitória"
+  moment: "earthwyrm-ravine-hunting-party"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-25/"
+    locator: "Vol. 25, EPUB ch. 3 · Contents and chapter heading."
+- id: "v25-04"
+  title:
+    en-US: "The Mad Dog King vs. the Former Sword God"
+    pt-BR: "A Rei Cão Louco contra o Ex-Deus da Espada"
+  moment: "biheiril-forest-gall-duel"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-25/"
+    locator: "Vol. 25, EPUB ch. 4 · Contents and chapter heading."
+- id: "v25-05"
+  title:
+    en-US: "Kalman III vs. Kalman II and Co."
+    pt-BR: "Kalman III contra Kalman II e Companhia"
+  moment: "biheiril-forest-kalman-duel"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-25/"
+    locator: "Vol. 25, EPUB ch. 5 · Contents and chapter heading."
+- id: "v25-06"
+  title:
+    en-US: "Kalman III vs. Dead End and Co."
+    pt-BR: "Kalman III contra Dead End e Companhia"
+  moment: "biheiril-forest-atofe-arrival"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-25/"
+    locator: "Vol. 25, EPUB ch. 6 · Contents and chapter heading."
+- id: "v25-07"
+  title:
+    en-US: "Alexander vs. Rudeus"
+    pt-BR: "Alexander contra Rudeus"
+  moment: "earthwyrm-ravine-alexander-defeat"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-25/"
+    locator: "Vol. 25, EPUB ch. 7 · Contents and chapter heading."
+- id: "v25-08"
+  title:
+    en-US: "Rest"
+    pt-BR: "Descanso"
+  moment: "superd-village-biheiril-recovery"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-25/"
+    locator: "Vol. 25, EPUB ch. 8 · Contents and chapter heading."
+- id: "v25-09"
+  title:
+    en-US: "Making Peace with the Ogre God"
+    pt-BR: "Fazendo as Pazes com o Deus Ogro"
+  moment: "heirul-marta-truce-and-landing"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-25/"
+    locator: "Vol. 25, EPUB ch. 9 · Contents and chapter heading."
+- id: "v25-interlude-1"
+  title:
+    en-US: "The Armor"
+    pt-BR: "A Armadura"
+  moment: "ringus-sea-fighting-god-armor-recovery"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-25/"
+    locator: "Vol. 25, EPUB interlude 1 · Contents and chapter heading."
+- id: "v25-interlude-2"
+  title:
+    en-US: "I Wanted Be a Hero"
+    pt-BR: "Eu Queria Ser um Herói"
+  moment: "earthwyrm-ravine-alexander-buried"
+  source:
+    url: "https://sevenseasentertainment.com/books/mushoku-tensei-jobless-reincarnation-light-novel-vol-25/"
+    locator: "Vol. 25, EPUB interlude 2 · Contents and chapter heading."
