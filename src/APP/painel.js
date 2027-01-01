@@ -1,4 +1,7 @@
 (() => {
+  if (!new URLSearchParams(location.search).has('mesa')) {
+    document.documentElement.classList.add('entrada-pronta');
+  }
   const panorama = 'midia/panorama-hub.webp';
   const modulos = [
     ['combate', 'M4 3l6 2 15 17-3 3L5 9z M19 26l7-7 M23 23l6 6 M19 9l3-4 6-2-1 6-7 7 M12 19l-5 4 3 3 5-5 M6 19l7 7 M9 23l-6 6'],
@@ -74,6 +77,10 @@
     const dialogo = painel.querySelector('.hub-dialogo');
     for (const botao of painel.querySelectorAll('[data-modulo]')) {
       botao.addEventListener('click', () => {
+        if (botao.dataset.modulo === 'mapa') {
+          location.assign('/app/atlas/');
+          return;
+        }
         if (botao.dataset.modulo === 'ficha') {
           location.assign('/src/APP/ficha.html');
           return;
@@ -108,6 +115,8 @@
     document.querySelectorAll('body > main').forEach(main => { main.hidden = true; });
     document.body.classList.add('hub-ativo');
     document.body.append(painel);
+    // O histórico deve restaurar a mesa mesmo quando o navegador descarta a página.
+    history.replaceState(null, '', '/src/APP/?mesa=1');
     window.scrollTo(0, 0);
     titulo.focus({ preventScroll: true });
   };

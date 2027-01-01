@@ -1,7 +1,9 @@
 """FastAPI application with authentication (registration & login)."""
 
+import logging
 import re
 import sys
+from mysql.connector import Error as MySQLError
 
 from fastapi import BackgroundTasks, FastAPI, HTTPException, Request, Response, status
 from contextlib import asynccontextmanager
@@ -32,8 +34,8 @@ class RegisterRequest(BaseModel):
 
 
 class LoginRequest(BaseModel):
-    email: str
-    password: str
+    email: str = Field(min_length=3, max_length=255)
+    password: str = Field(min_length=1, max_length=128)
 
 
 class RecoveryRequest(BaseModel):
@@ -83,6 +85,24 @@ app.include_router(router_atlas)
 app.add_middleware(AtlasSecurity)
 
 
+@app.middleware("http")
+async def proteger_respostas(request: Request, call_next):
+    resposta = await call_next(request)
+    if request.url.path.startswith("/app/"):
+        resposta.headers["Cache-Control"] = "private, no-store"
+    elif request.url.path.startswith("/src/APP/") and (
+        request.url.path.endswith(("/", ".html", ".js", ".css"))
+    ):
+        resposta.headers["Cache-Control"] = "no-cache, must-revalidate"
+    return resposta
+
+
+@app.exception_handler(MySQLError)
+async def falha_mysql(request, exc):
+    logging.getLogger(__name__).error("Falha de persistência (MySQL %s)", exc.errno)
+    return JSONResponse(status_code=503, content={"detail": "Serviço temporariamente indisponível."})
+
+
 @app.exception_handler(RequestValidationError)
 async def dados_invalidos(request, exc):
     return JSONResponse(status_code=422, content={"detail": "Confira os dados informados."})
@@ -116,19 +136,14 @@ def register(payload: RegisterRequest):
             detail=result["message"],
         )
 
-    return {
-        "status": "created",
-        "user_id": result["user_id"],
-        "email": result["email"],
-        "note": "Password hashed with Argon2id - same password yields different hashes",
-    }
+    return {"status": "created"}
 
 
 @app.post(f"{API_PREFIX}/login")
 def login(payload: LoginRequest, request: Request, response: Response):
     """Login with email and password.
 
-    - Returns user ID if credentials are valid
+    - Starts a session if credentials are valid
     - Returns 401 if email not found or password incorrect
     """
     with get_db_connection() as connection:
@@ -144,8 +159,6 @@ def login(payload: LoginRequest, request: Request, response: Response):
 
     return {
         "status": "success",
-        "user_id": user["id"],
-        "email": user["email"],
         "nome_personagem": user["nome_personagem"],
     }
 

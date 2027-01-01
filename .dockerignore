@@ -7,3 +7,6 @@ reference
 **/target
 
 storage/atlas/campaigns
+
+node_modules
+.lighthouseci

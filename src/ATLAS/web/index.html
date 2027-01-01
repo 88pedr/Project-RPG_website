@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas mundial</title>
+<style>
+body{margin:0;background:#0e1520;color:#efe5cf;height:100dvh;display:grid;grid-template-rows:auto 1fr auto;font:16px system-ui}
+header,footer,nav{display:flex;align-items:center;gap:10px}
+header,footer{padding:12px 4%;justify-content:space-between;flex-wrap:wrap}
+h1{font:normal 24px Georgia;margin:0}
+button{min-width:44px;height:44px;background:#141d2b;border:1px solid #98754b;color:#efe5cf;font-size:18px;cursor:pointer}
+button:hover{background:#26354a}
+:focus-visible{outline:2px solid #e0bd76;outline-offset:-2px}
+output{min-width:7ch;text-align:center;font-variant-numeric:tabular-nums}
+svg{width:100%;height:100%;min-height:0;touch-action:none;user-select:none;cursor:grab;background:radial-gradient(#213955,#0a101a)}
+svg:active{cursor:grabbing}
+footer{font-size:14px;color:#bcb29d}
+strong{color:#e0bd76}
+details{position:absolute;top:100%;left:4%;z-index:1;background:#141d2b;border:1px solid #98754b;padding:10px;max-width:85vw}
+header{position:relative}
+summary{cursor:pointer}
+select,input{font:inherit;background:#0e1520;color:inherit;border:1px solid #98754b;padding:8px;max-width:100%}
+details input,details select{display:block;margin:8px 0;width:100%;box-sizing:border-box}
+#results{max-height:30dvh;overflow:auto;display:grid;width:min(310px,75vw)}
+#results button{height:auto;text-align:left;font-size:15px;padding:6px;overflow-wrap:anywhere}
+dialog{box-sizing:border-box;width:min(440px,94vw);max-height:85dvh;background:#141d2b;color:#efe5cf;border:1px solid #c9a255;padding:24px;overflow-wrap:anywhere}
+dialog::backdrop{background:#080d1799}
+dialog form{float:right} h2{font:26px Georgia;margin:6px 54px 22px 0}dt{color:#e0bd76;margin-top:14px}dd{margin:4px 0;white-space:pre-wrap;line-height:1.5}
+#layers{color:#efe5cf;background:#141d2b;border:1px solid #c9a255;padding:18px;max-height:78dvh}
+#layers label{display:flex;align-items:center;gap:10px;margin:8px 0}
+#layers input{width:22px;height:22px;accent-color:#c9a255}
+#layers input[type=number]{width:5ch;height:auto;margin-left:auto}
+#layers small{display:block;color:#bcb29d;max-width:30ch}
+#session{background:#141d2b;color:#efe5cf;border:1px solid #c9a255;width:min(390px,86vw);max-height:80dvh;padding:18px}
+#session button,#editor button{font-size:15px;padding:6px 10px}
+#session form,#editor form,#filters{display:grid;gap:8px;margin:12px 0}
+#session [hidden],#editor [hidden]{display:none}
+#session input,#editor input,textarea{min-width:0;box-sizing:border-box}
+textarea{font:inherit;color:inherit;background:#0e1520;padding:10px}
+#preview,#history,#pins{overflow-wrap:anywhere;white-space:pre-wrap;max-height:24dvh;overflow:auto}
+#pins button{width:100%;text-align:left}
+[data-pin]{cursor:pointer}
+#notice{position:fixed;bottom:4em;left:4%;background:#141d2b;color:#ffe4ac;padding:10px;pointer-events:none}
+#notice:empty{display:none}
+</style>
+<header><h1>Atlas mundial</h1>
+<select id="continent" aria-label="Continente"><option value="">Mundo inteiro</option></select>
+<details><summary>Catálogo</summary>
+<input type="search" placeholder="Nome ou apelido" aria-label="Nome ou apelido">
+<select id="category" aria-label="Categoria"><option value="">Todas as categorias</option></select>
+<div role="status">Carregando catálogo…</div><div id="results"></div></details>
+<button popovertarget="layers">Camadas</button>
+<section id="layers" popover aria-label="Camadas"><button popovertarget="layers" style="float:right" aria-label="Fechar camadas">×</button><h2>Camadas</h2>
+<label>Mapa <select id="base"><option value="geographic">Geográfico</option><option value="political">Político</option></select></label>
+<small>Ordem de desenho · números maiores ficam à frente</small><div id="order"></div><small id="layerInfo" aria-live="polite"></small></section>
+<button popovertarget="session">Campanha</button><button id="newPin" hidden>Novo pin</button>
+<nav aria-label="Câmera">
+<button id="out" aria-label="Reduzir">−</button><output aria-label="Zoom" aria-live="off">1×</output><button id="in" aria-label="Ampliar">+</button>
+<button id="fit">Enquadrar</button>
+</nav></header>
+<svg tabindex="0" role="group" aria-label="Mapa mundial" aria-describedby="help" viewBox="0 0 1500 1020">
+<defs>
+<mask id="land" maskUnits="userSpaceOnUse" x="0" y="0" width="1500" height="1020">
+<image href="./world-land-mask.png" width="1500" height="1020" preserveAspectRatio="xMidYMid meet"/>
+</mask>
+</defs>
+<g id="ground">
+<image href="./world-map.webp" width="1500" height="1020" preserveAspectRatio="xMidYMid meet"/>
+</g>
+</svg>
+<dialog aria-labelledby="title"><form method="dialog"><button aria-label="Fechar" autofocus>×</button></form><h2 id="title"></h2><dl></dl></dialog>
+<footer><a href="./LICENSE-atlas.txt" style="color:#e0bd76">Atlas © Gabriel Alves · MIT</a><span id="help">Arraste ou use setas/WASD · Zoom com roda, pinça ou +/− · 0 para enquadrar</span></footer>
+<script type="module" src="./camera.js"></script>
+<script type="module" src="./catalog.js"></script>
+<section id="session" popover aria-label="Campanha">
+<button style="float:right" popovertarget="session" aria-label="Fechar campanha">×</button><h2>Campanha</h2>
+<button id="create">Criar campanha</button>
+<div id="active" hidden>
+<p id="role"></p><button id="refresh">Atualizar</button>
+<div id="master" hidden>
+<form id="invite"><label for="email">Convidar conta pelo e-mail</label><input id="email" type="email" required><button>Adicionar jogador</button></form>
+<form id="move"><label for="place">Destino do grupo</label><select id="place"><option value="">Coordenadas livres</option></select>
+<input id="x" type="number" step="any" min="0" max="1" required placeholder="X (0 a 1)" aria-label="X">
+<input id="y" type="number" step="any" min="0" max="1" required placeholder="Y (0 a 1)" aria-label="Y">
+<button>Mover grupo</button></form><button id="unlink">Desvincular no local atual</button>
+</div>
+<h3>Histórico do grupo</h3><ol id="history"></ol>
+<h3>Pins</h3><div id="filters">
+<select id="kind" aria-label="Filtrar categoria"><option value="">Todas as categorias</option></select>
+<select id="region" aria-label="Filtrar continente"><option value="">Todos os continentes</option></select>
+<select id="audience" aria-label="Filtrar visibilidade"><option value="">Todas as visibilidades</option></select>
+</div><div id="pins"></div></div><p id="message" aria-live="polite"></p>
+</section>
+<dialog id="editor" aria-labelledby="pinHeading"><h2 id="pinHeading">Pin</h2>
+<form id="pinForm">
+<input id="pinTitle" aria-label="Título" placeholder="Título" required maxlength="120">
+<label>X <input id="pinX" type="number" min="0" max="1" step="any" required></label><label>Y <input id="pinY" type="number" min="0" max="1" step="any" required></label>
+<input id="pinKind" aria-label="Categoria do pin" placeholder="Categoria" required>
+<select id="pinRegion" required aria-label="Continente do pin"></select>
+<select id="visibility" aria-label="Visibilidade"></select>
+<input id="owner" type="number" min="1" placeholder="ID do jogador" aria-label="ID do jogador" hidden>
+<textarea id="markdown" rows="4" aria-label="Markdown" placeholder="**negrito**, *itálico*, &grave;código&grave;"></textarea>
+<div id="preview"></div><span id="pinError" role="alert"></span>
+<button id="save">Salvar</button><button type="button" id="remove">Excluir</button><button type="button" id="cancel">Fechar</button>
+</form></dialog>
+<div id="notice" aria-live="polite"></div>
+<script type="module" src="./campaign.js"></script>
+</html>

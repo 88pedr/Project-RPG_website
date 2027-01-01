@@ -8,7 +8,7 @@ function configurarTransicao() {
   const corte = document.querySelector('#som-corte');
   const botaoAudio = document.querySelector('#audio-login');
   const volume = 0.19;
-  const reduzido = matchMedia('(prefers-reduced-motion: reduce)');
+  const entradaEstatica = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
   let somPermitido = true;
   try { somPermitido = localStorage.getItem('mushoko.audio') !== 'mudo'; }
   catch { /* A preferência permanece na sessão da página. */ }
@@ -16,8 +16,8 @@ function configurarTransicao() {
   const esperar = (ms) => new Promise(resolve => setTimeout(resolve, ms));
 
   function refletirAudio() {
-    const ativo = !trilha.paused;
-    botaoAudio.textContent = texto(ativo ? 'audio.silenciar' : 'audio.ativar');
+    const ativo = somPermitido;
+    botaoAudio.title = texto(ativo ? 'audio.silenciar' : 'audio.ativar');
     botaoAudio.setAttribute('aria-pressed', String(ativo));
     window.dispatchEvent(new CustomEvent('mushoko:audio', { detail: ativo }));
     return ativo;
@@ -33,9 +33,12 @@ function configurarTransicao() {
   }
 
   async function alternarAudio() {
-    somPermitido = trilha.paused;
+    somPermitido = !somPermitido;
+    video.muted = !somPermitido;
+    corte.muted = !somPermitido;
     try { localStorage.setItem('mushoko.audio', somPermitido ? 'ativo' : 'mudo'); }
     catch { /* A preferência permanece na sessão da página. */ }
+    if (dialogo.open) return refletirAudio();
     if (somPermitido) {
       corte.pause();
       return tocarTrilha();
@@ -45,7 +48,7 @@ function configurarTransicao() {
   }
 
   async function encerrarTrilha() {
-    if (!trilha.paused && !reduzido.matches) {
+    if (!trilha.paused && !entradaEstatica()) {
       for (let passo = 5; passo > 0; passo--) {
         trilha.volume = volume * passo / 5;
         await esperar(60);
@@ -79,7 +82,14 @@ function configurarTransicao() {
 
   dialogo.addEventListener('cancel', evento => evento.preventDefault());
   botaoAudio.addEventListener('click', alternarAudio);
+  refletirAudio();
   tocarTrilha();
+  function tentarPorGesto(evento) {
+    if (evento.target.closest('#audio-login, #hub-audio') || dialogo.open) return;
+    if (somPermitido && trilha.paused) tocarTrilha();
+  }
+  document.addEventListener('pointerup', tentarPorGesto);
+  document.addEventListener('keydown', tentarPorGesto);
 
   function mostrarMesa(ficha) {
     window.mostrarPainelJogador({
@@ -92,7 +102,7 @@ function configurarTransicao() {
         location.assign('/');
       },
       alternarAudio,
-      audioAtivo: !trilha.paused,
+      audioAtivo: somPermitido,
     });
     window.dispatchEvent(new Event('mushoko:hub'));
   }
@@ -104,19 +114,24 @@ function configurarTransicao() {
   }
 
   if (new URLSearchParams(location.search).has('mesa')) {
-    carregarFicha().then(mostrarMesa, () => history.replaceState(null, '', '/src/APP/'));
+    carregarFicha().then(mostrarMesa, () => {
+      history.replaceState(null, '', '/src/APP/');
+      document.documentElement.classList.add('entrada-pronta');
+    });
   }
 
   return async function abrirMesa(nomePersonagem) {
+    dialogo.append(botaoAudio);
     dialogo.showModal();
     const preparar = Promise.resolve().then(() => window.prepararPainelJogador()).catch(() => {});
     const ficha = carregarFicha().catch(() => ({ nome_personagem: nomePersonagem }));
     const pronto = Promise.race([preparar, esperar(2500)]);
     await encerrarTrilha();
-    const [, , dados] = await Promise.all([pronto, reduzido.matches ? esperar(500) : tocarVideo(), ficha]);
-    const animar = !reduzido.matches;
+    const [, , dados] = await Promise.all([pronto, tocarVideo(), ficha]);
+    const animar = !entradaEstatica();
     if (animar) rasgo.hidden = false;
     dialogo.close();
+    dialogo.parentElement.prepend(botaoAudio);
     mostrarMesa(dados);
 
     if (animar) {

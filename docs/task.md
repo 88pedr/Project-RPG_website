@@ -45,6 +45,10 @@ A revisão atual não identificou P0 confirmado para o funcionamento local.
   esquema anterior. **Aceite** · migração repetível preserva conta legada
   e permite iniciar com o usuário de aplicação. **Validação** · verificar
   esquema e login antes e depois de duas inicializações.
+- [x] **Regressão de recuperação e privacidade** · Testes HTTP com MySQL
+  descartável e SMTP simulado em `src/CORE/python/tests/test_api.py`.
+  Cobrem expiração, uso único, cinco erros e revogação de duas sessões.
+
 - [ ] **MVP-06 · P1 · Avaliar abuso do login e da recuperação.**
   Arquivos `main.py`, `recuperacao.py` e `db.py`. **Dependências** ·
   definir limites de uso com Pedro antes de endurecer a política.
@@ -57,6 +61,7 @@ A revisão atual não identificou P0 confirmado para o funcionamento local.
   **Dependências** · nenhuma. **Aceite** · órbita, selo e luzes ficam estáticos
   com a preferência ligada, e a tela continua funcional.
   **Validação** · confirmar preferência ligada/desligada e navegação por teclado.
+  - [x] Validar órbita automática, opção de movimento na aba e vídeo com Sylphie até o fim em Chromium desktop e móvel emulado.
 
 ## 🟡 P2 · Melhorias funcionais
 
@@ -122,20 +127,35 @@ A revisão atual não identificou P0 confirmado para o funcionamento local.
   design, tarefas e memória interligados. **Validação** · checagem local
   de arquivos, links e escopo da alteração. Entrega de 28/12/2026.
 
+- [x] FE-01/02 — Grade e câmera isoladas verificadas em Chromium (src/ATLAS/tests/camera.cjs).
+- [x] Integrar /app/atlas/ e validar com o servidor real.
 
 - [x] BE-01 · Sete contratos, estrutura modular e rota pública de geometria. Cobertura em `test_atlas.py`.
 
+- [x] FE-03 e FE-04 com catálogo simulado em camera.cjs.
+- [x] Confirmar rota e filtros do catálogo com BE-02/03.
+- [ ] Confirmar limites continentais provisórios.
 
 - [x] BE-02/03 · Importar, validar e consultar o catálogo com paginação e filtros.
 
+- [x] FE-03 a FE-05 públicos, cinco tipos no Chromium.
+- [x] Validar notas em duas sessões reais após recarga.
 
 - [x] BE-04/05 · Persistência, perfis por campanha e notas privadas.
 
+- [x] FE-06 e FE-07 com campanha simulada em camera.cjs.
+- [x] Conferir histórico e posições com BE-07 autenticado.
 
 - [x] BE-06/07 · Localidades versionadas, movimentação e histórico do grupo.
 
-
 - [x] BE-08/09 · Visibilidade de pins, exportação e restauração validadas.
 
+- [x] FE-08/09 e fluxo M5 em duas contas com recarga e segunda campanha intacta.
+- [ ] Validar visibilidade individual por ID e revisão independente na fase 6.
+
+- [x] FE-10 medido em Chromium e documentado em src/ATLAS/tests/FE10.md.
+- [ ] Corrigir cadência da câmera, revisar WCAG com leitor de tela e repetir em CI.
 
 - [ ] BE-10 · Reduzir p95 de catálogo e pins antes da publicação.
+
+- [x] Entrada automática e controle de áudio independente verificados com media.cjs.

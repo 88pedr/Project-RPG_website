@@ -1,5 +1,6 @@
 'use strict';
 
+const reduzir = matchMedia('(prefers-reduced-motion: reduce)');
 const VOLTA = 2 * Math.PI;
 const ORBITA = {
   STAR_COUNT: 8,
@@ -153,7 +154,7 @@ function criarOrbita(arte) {
   function avancar(agora) {
     const deltaTime = anterior === null ? 0 : (agora - anterior) / 1000;
     anterior = agora;
-    tempo += deltaTime;
+    tempo += deltaTime * (reduzir.matches ? 0.2 : 1);
     desenhar();
     quadro = requestAnimationFrame(avancar);
   }
@@ -177,7 +178,6 @@ function criarOrbita(arte) {
 
 function configurarLuzes() {
   const camada = document.querySelector('.luz');
-  if (!camada.animate) return;
 
   const pausarOrbita = criarOrbita(document.querySelector('.arte'));
   const brilhos = camada.querySelectorAll('#brilhos circle');
@@ -213,19 +213,18 @@ function configurarLuzes() {
     });
   }
 
-  const reduzirMovimento = matchMedia('(prefers-reduced-motion: reduce)');
   function atualizarVisibilidade() {
-    const pausado = reduzirMovimento.matches || document.hidden || camada.closest('main').hidden;
+    const pausado = document.hidden || camada.closest('main').hidden;
     pausarOrbita(pausado);
     for (const efeito of animacoes) {
-      if (pausado) efeito.pause();
+      if (pausado || reduzir.matches) efeito.pause();
       else efeito.play();
     }
   }
 
   camada.hidden = false;
-  iniciar();
-  reduzirMovimento.addEventListener('change', atualizarVisibilidade);
+  if (camada.animate) iniciar();
+  reduzir.addEventListener('change', atualizarVisibilidade);
   document.addEventListener('visibilitychange', atualizarVisibilidade);
   window.addEventListener('mushoko:hub', atualizarVisibilidade);
   atualizarVisibilidade();

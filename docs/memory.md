@@ -32,6 +32,13 @@ decisão mudar, registre a revisão em uma entrada nova.
 | 28/12/2026 | Pedro definiu os seis arquivos de `docs/` como referência permanente dos agentes. Foram preenchidos e ligados pelo `AGENTS.md`. A revisão conferiu as cinco tabelas MySQL e o catálogo ativo de 128 chaves na prévia. Registrou lacunas de prontidão e testes no backlog. | Documentação sem commit nesta entrega. |
 | 29/12/2026 | MVP-03, 04 e 07. Logs sem e-mail e com código MySQL, cobertura HTTP, pausa dinâmica no login e exclusões no Git. Cópia isolada com três testes Python e dois tamanhos de tela no Chromium. | Revisão independente pendente |
 
+## 30/12/2026 · Autenticação
+
+CODEX-SECUNDARIO reduziu as respostas de cadastro e login, limitou entradas
+de login e adicionou no-store e tratamento genérico de erros MySQL em
+`main.py`. Cinco testes passaram em MySQL 8.4 descartável com SMTP simulado
+(`tests/test_api.py`). Revisão independente pendente.
+
 ## Pendências e decisões em aberto
 
 - Pedro revisará público, proposta de valor, ordem dos módulos e condições de publicação no [PRD inicial](PRD.md).
@@ -39,32 +46,58 @@ decisão mudar, registre a revisão em uma entrada nova.
 - A suíte HTTP versionada e a validação de acessibilidade ainda precisam avançar. O [backlog](task.md) guarda os critérios.
 - O estado de publicação deve ser consultado pelo Git. Na revisão de 28/12, `main` e a referência local `origin/main` apareciam alinhadas. Essa observação não determina quando ocorreu a atualização do remoto.
 
+### 30/12/2026 · Movimento na entrada
+
+O modo reduzido pausava a órbita e omitia o clipe. O botão **Animações e vídeo** permitia ativar ambos na sessão da aba. Chromium em 1366×768 e 390×844 emulado, com login e ficha simulados, confirmou órbita automática, Sylphie sobre o vídeo e evento `ended` aos 8 s. Ver `docs/animacao.md`.
+
+## 30/12/2026 — Atlas FE-01 e FE-02
+
+Grade SVG temporária e câmera em src/ATLAS/web/. Teste Chromium com geometria simulada em src/ATLAS/tests/camera.cjs. Montagem HTTP validada em /app/atlas/.
 
 ## 30/12/2026 · Atlas BE-01
 
 Pydantic gera os sete schemas em `src/ATLAS/contracts`. A rota de geometria é independente do frontend. Testes em `src/CORE/python/tests/test_atlas.py`.
 
+## 30/12/2026 — FE-03 e FE-04
+
+Seletor e catálogo em src/ATLAS/web/catalog.js. Chromium passou com 3.312 registros simulados. Integração canônica validada em BE-02/03.
 
 ## 30/12/2026 · BE-02/03
 
 3.312 registros de origem incluem 55 localidades. Chromium confirmou a busca Shária no FE-04 com FastAPI real. Sete testes Atlas passaram.
 
+## 30/12/2026 — FE-03 a FE-05
+
+Seletor, catálogo e cards públicos verificados no Chromium com FastAPI. Veja src/ATLAS/web/README.md.
 
 ## 30/12/2026 · BE-04/05
 
 Dez testes Atlas passaram. Chromium confirmou a nota de Sharia apenas para o mestre após reload de duas sessões MySQL 8.4.
 
+## 30/12/2026 — FE-06 e FE-07
+
+Seis camadas em layers.js e 14 polígonos de territories.json. Chromium mediu 0 px de desvio com campanha simulada.
 
 ## 30/12/2026 · BE-06/07
 
 Dez testes Atlas passaram com MySQL. Chromium exibiu a rota Buena–Sharia após reload e desvio zero do marcador na troca de base.
 
-
 ## 30/12/2026 · BE-08/09
 
 Dez testes Atlas passaram com MySQL incluindo isolamento entre três contas. Chromium confirmou o pin secreto, revelação e recarga em duas sessões.
 
+## 30/12/2026 — FE-08 e FE-09
+
+Campanha, grupo e pins em campaign.js. M5 passou com Chromium, FastAPI e MySQL isolado em src/ATLAS/tests/m5.cjs.
+
+## 30/12/2026 — FE-10
+
+No-Go. M5 e Lighthouse passaram, mas pan e zoom ficaram abaixo de 60 Hz. Ver src/ATLAS/tests/FE10.md.
 
 ## 30/12/2026 · BE-10
 
 No-Go por latência. Resultados k6 e Docker em src/ATLAS/tests/BE10.md.
+
+## 31/12/2026 — Áudio e entrada
+
+Órbita automática, vídeo após login e botão de bronze com preferência persistente. Testes em src/ATLAS/tests/media.cjs.

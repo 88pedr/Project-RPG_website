@@ -2,7 +2,16 @@
 
 Inicie o site conforme o [README](../README.md). A arte da tela de acesso
 mantém a animação do pergaminho. Após autenticar, o site abre o clipe da Eris
-e depois a mesa. Com movimento reduzido, a passagem usa um indicador estático.
+e depois a mesa. As estrelas começam ao abrir a página. Com redução de
+movimento, a órbita desacelera, as partículas param e o rasgo é omitido.
+O vídeo continua automático. O botão de bronze no canto superior direito
+silencia a trilha e o clipe sem interromper a reprodução. A preferência
+mushoko.audio persiste no navegador. Se o navegador bloquear a trilha,
+o site tenta novamente no próximo gesto permitido.
+
+Teste com `node src/ATLAS/tests/media.cjs` no site de testes em localhost:5173.
+Por padrão a suíte simula login e ficha. Com REAL_LOGIN=1 cria uma conta
+de teste e usa o login real.
 
 ## Como funciona
 
@@ -26,7 +35,7 @@ e depois a mesa. Com movimento reduzido, a passagem usa um indicador estático.
   sem repetir regras para cada partícula. GSAP e Anime.js
   seriam úteis para sequências complexas. Aqui o navegador controla o ciclo.
 - visibilitychange suspende a órbita e os efeitos enquanto a aba estiver
-  oculta. A retomada exige acesso visível e movimento permitido pelo sistema.
+  oculta. A retomada exige acesso visível e página em primeiro plano.
   O JPEG não oferece camadas separadas de cabelo ou dragão.
   Animar esses elementos individualmente requer quadros ou camadas próprias.
 
@@ -67,8 +76,12 @@ sem recortar personagens ou carregar um motor 3D.
 2. Acompanhe uma estrela com aro por 30 segundos. Ela deve seguir o círculo
    e voltar ao ponto de partida. No mesmo intervalo, uma estrela da elipse
    deve passar atrás e à frente da arte. Recarregue a página com movimento
-   reduzido e confirme a órbita e luzes estáticas. Desative e reative a
+   reduzido e confirme a órbita lenta e as luzes estáticas. Desative e reative a
    preferência sem recarregar. Confira a retomada e a pausa também ao trocar de aba.
 3. Percorra os controles com Tab. Teste o ícone da senha com texto fictício.
 4. Use Enter no campo de senha com uma conta de teste. Confira a passagem
    para a mesa e a opção **Sair**. Use uma senha incorreta para testar o aviso.
+
+## Cache do acesso
+
+Em /src/APP/ o servidor exige revalidação de HTML, JS e CSS. Ao mudar o contrato do botão, atualize a versão dos recursos no index.html. Scripts antigos substituíam o SVG por texto. A suíte media.cjs confere a órbita antes do primeiro clique em 1368 × 768.

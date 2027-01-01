@@ -116,7 +116,7 @@ FICHA
 | Panorama | Zoom de `1` a `1.05`, `30s` alternados. Cards têm transições de `.2s`. |
 | Áudio | Trilha em `.19`, com pausa após fade em cinco passos de `60ms` antes do clipe. O efeito de lâmina toca em `.28` durante a revelação, seguido da trilha. A preferência de som fica no armazenamento local. Se áudio automático for bloqueado, o navegador tenta reproduzir o vídeo mudo. Uma falha encerra a transição. |
 | Foco e leitura | Rótulos semânticos, `aria-pressed` para controles alternáveis, `role="status"` para feedback, `aria-hidden` no ornamento e indicadores de foco nos controles. A ficha usa nomes acessíveis independentes para atual e máximo. |
-| Movimento reduzido | Na transição, o clipe e o rasgo são omitidos, e Sylphie e pontos ficam estáticos. O panorama e a elevação animada dos cards param. A órbita e as luzes do login pausam e retomam ao alterar a preferência do sistema. |
+| Movimento reduzido | Na transição, o clipe e o rasgo são omitidos, e Sylphie e pontos ficam estáticos. O panorama e a elevação animada dos cards param. A órbita e as luzes do login pausam e retomam ao alterar a preferência do sistema. Com movimento reduzido, o botão **Animações e vídeo** permite ativar o movimento apenas na entrada, durante a sessão da aba. |
 | Contraste | O CSS usa sobreposição escura para a mesa e estilos de foco. O projeto ainda não tem auditoria completa de contraste ou de WCAG. O seletor de arquivo usa parte da aparência e do idioma do navegador. |
 
 Para telas novas, mantenha a linguagem de pergaminho no acesso e o azul

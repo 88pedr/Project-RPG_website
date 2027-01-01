@@ -94,3 +94,8 @@ Thumbs.db
 *.dump
 
 /storage/atlas/campaigns/
+
+/node_modules/
+/.lighthouseci/
+
+/reference/anexo-ii_com_alterações.pdf

@@ -152,6 +152,12 @@ sequenceDiagram
     A-->>B: 204 ou 400
 ```
 
+O cadastro devolve apenas `status`. O login devolve `status` e
+`nome_personagem`. A API limita a senha de login a 128 caracteres,
+marca respostas de `/app/` como privadas e sem armazenamento e trata
+erros MySQL nas rotas com 503 genérico. A troca de senha consome a
+autorização e revoga todas as sessões da conta na mesma transação.
+
 O login usa uma sessão de oito horas em cookie `mushoko_sessao`,
 `HttpOnly`, `SameSite=Strict`, caminho `/app`, com `Secure` conforme
 o ambiente. O servidor guarda o resumo, nunca usa um ID informado pelo

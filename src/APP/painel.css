@@ -1,3 +1,8 @@
+/* Evita pintar o login antes da validação da sessão no retorno à mesa. */
+@media (scripting: enabled) {
+  html:not(.entrada-pronta) body:not(.hub-ativo) { visibility: hidden; }
+}
+
 body > main[hidden] { display: none }
 
 .hub-ativo { background: #0e1520; }
