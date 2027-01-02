@@ -82,7 +82,10 @@
           return;
         }
         if (botao.dataset.modulo === 'ficha') {
-          location.assign('/src/APP/ficha.html');
+          const ficha = new URL('/app/grimorio/pages/index.html', location.origin);
+          const campanha = new URLSearchParams(location.search).get('campaign_id');
+          if (campanha) ficha.searchParams.set('campaign_id', campanha);
+          location.assign(ficha);
           return;
         }
         const chave = 'painel.' + botao.dataset.modulo;

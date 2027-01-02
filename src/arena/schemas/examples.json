@@ -1,0 +1,638 @@
+{
+  "valid": [
+    {
+      "type": "STATE_SNAPSHOT",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e0",
+        "revision": 0,
+        "data": {
+          "campaign_id": "campaign1",
+          "map": {
+            "map_id": "forest",
+            "grid": {
+              "cell_size_px": 64,
+              "meters_per_cell": 1.5
+            }
+          },
+          "tokens": [
+            {
+              "id": "hero",
+              "name": "Seren",
+              "center": {
+                "x": 32,
+                "y": 32
+              }
+            }
+          ],
+          "layers": [
+            {
+              "id": "tokens",
+              "visible": true,
+              "locked": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "MAP_CONFIG_UPDATE",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e1",
+        "revision": 0,
+        "data": {
+          "map_id": "forest",
+          "grid": {
+            "cell_size_px": 64,
+            "meters_per_cell": 1.5
+          }
+        }
+      }
+    },
+    {
+      "type": "TOKEN_CREATE",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e2",
+        "revision": 0,
+        "data": {
+          "id": "hero",
+          "name": "Seren",
+          "center": {
+            "x": 32,
+            "y": 32
+          }
+        }
+      }
+    },
+    {
+      "type": "TOKEN_MOVE",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e3",
+        "revision": 0,
+        "data": {
+          "token_id": "hero",
+          "waypoints": [
+            {
+              "x": 96,
+              "y": 32
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "TOKEN_UPDATE_VITALS",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e4",
+        "revision": 0,
+        "data": {
+          "token_id": "hero",
+          "resources": {
+            "hp": {
+              "current": 0,
+              "maximum": 10
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "TOKEN_CONDITION_UPDATE",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e5",
+        "revision": 0,
+        "data": {
+          "token_id": "hero",
+          "conditions": [
+            {
+              "id": "slow",
+              "rounds_left": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "LAYER_UPDATE",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e6",
+        "revision": 0,
+        "data": {
+          "id": "tokens",
+          "visible": true,
+          "locked": false
+        }
+      }
+    },
+    {
+      "type": "WALL_OR_LIGHT_UPDATE",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e7",
+        "revision": 0,
+        "data": {
+          "walls": [],
+          "lights": [
+            {
+              "id": "torch",
+              "token_id": "hero",
+              "bright_m": 3,
+              "dim_m": 6
+            }
+          ],
+          "terrain": []
+        }
+      }
+    },
+    {
+      "type": "TURN_NEXT",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e8",
+        "revision": 0,
+        "data": {}
+      }
+    },
+    {
+      "type": "TURN_SET_INITIATIVE",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e9",
+        "revision": 0,
+        "data": {
+          "entries": [
+            {
+              "token_id": "hero",
+              "score": 9
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "DICE_ROLL_3D",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e10",
+        "revision": 0,
+        "data": {
+          "count": 1,
+          "faces": 20,
+          "results": [
+            15
+          ],
+          "total": 15,
+          "physics_seed": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      }
+    },
+    {
+      "type": "DICE_REQUEST",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e11",
+        "revision": 0,
+        "data": {
+          "count": 1,
+          "faces": 20
+        }
+      }
+    },
+    {
+      "type": "PING_MAP",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e12",
+        "revision": 0,
+        "data": {
+          "x": 32,
+          "y": 32
+        }
+      }
+    },
+    {
+      "type": "GM_FOCUS_CAMERA",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e13",
+        "revision": 0,
+        "data": {
+          "x": 32,
+          "y": 32
+        }
+      }
+    },
+    {
+      "type": "AOE_TEMPLATE_PREVIEW",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e14",
+        "revision": 0,
+        "data": {
+          "shape": "cone",
+          "origin": {
+            "x": 32,
+            "y": 32
+          },
+          "direction_deg": 90,
+          "range_m": 6,
+          "angle_deg": 60
+        }
+      }
+    },
+    {
+      "type": "UNDO",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e15",
+        "revision": 0,
+        "data": {}
+      }
+    },
+    {
+      "type": "VIEW_AS",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e16",
+        "revision": 0,
+        "data": {
+          "token_id": "hero"
+        }
+      }
+    },
+    {
+      "type": "RESYNC",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e17",
+        "revision": 0,
+        "data": {}
+      }
+    },
+    {
+      "type": "ERROR",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e18",
+        "revision": 0,
+        "data": {
+          "code": "STALE"
+        }
+      }
+    }
+  ],
+  "invalid": [
+    {
+      "type": "STATE_SNAPSHOT",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e0",
+        "revision": 0,
+        "data": {
+          "campaign_id": "campaign1",
+          "map": {
+            "map_id": "forest",
+            "grid": {
+              "cell_size_px": 64,
+              "meters_per_cell": 1.5
+            }
+          },
+          "tokens": [
+            {
+              "id": "hero",
+              "name": "Seren",
+              "center": {
+                "x": 32,
+                "y": 32
+              }
+            }
+          ],
+          "layers": [
+            {
+              "id": "tokens",
+              "visible": true,
+              "locked": false
+            }
+          ],
+          "role": "mestre"
+        }
+      }
+    },
+    {
+      "type": "MAP_CONFIG_UPDATE",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e1",
+        "revision": 0,
+        "data": {
+          "map_id": "forest",
+          "grid": {
+            "cell_size_px": 64,
+            "meters_per_cell": 1.5
+          },
+          "role": "mestre"
+        }
+      }
+    },
+    {
+      "type": "TOKEN_CREATE",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e2",
+        "revision": 0,
+        "data": {
+          "id": "hero",
+          "name": "Seren",
+          "center": {
+            "x": 32,
+            "y": 32
+          },
+          "role": "mestre"
+        }
+      }
+    },
+    {
+      "type": "TOKEN_MOVE",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e3",
+        "revision": 0,
+        "data": {
+          "token_id": "hero",
+          "waypoints": [
+            {
+              "x": 96,
+              "y": 32
+            }
+          ],
+          "role": "mestre"
+        }
+      }
+    },
+    {
+      "type": "TOKEN_UPDATE_VITALS",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e4",
+        "revision": 0,
+        "data": {
+          "token_id": "hero",
+          "resources": {
+            "hp": {
+              "current": 0,
+              "maximum": 10
+            }
+          },
+          "role": "mestre"
+        }
+      }
+    },
+    {
+      "type": "TOKEN_CONDITION_UPDATE",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e5",
+        "revision": 0,
+        "data": {
+          "token_id": "hero",
+          "conditions": [
+            {
+              "id": "slow",
+              "rounds_left": 2
+            }
+          ],
+          "role": "mestre"
+        }
+      }
+    },
+    {
+      "type": "LAYER_UPDATE",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e6",
+        "revision": 0,
+        "data": {
+          "id": "tokens",
+          "visible": true,
+          "locked": false,
+          "role": "mestre"
+        }
+      }
+    },
+    {
+      "type": "WALL_OR_LIGHT_UPDATE",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e7",
+        "revision": 0,
+        "data": {
+          "walls": [],
+          "lights": [
+            {
+              "id": "torch",
+              "token_id": "hero",
+              "bright_m": 3,
+              "dim_m": 6
+            }
+          ],
+          "terrain": [],
+          "role": "mestre"
+        }
+      }
+    },
+    {
+      "type": "TURN_NEXT",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e8",
+        "revision": 0,
+        "data": {
+          "role": "mestre"
+        }
+      }
+    },
+    {
+      "type": "TURN_SET_INITIATIVE",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e9",
+        "revision": 0,
+        "data": {
+          "entries": [
+            {
+              "token_id": "hero",
+              "score": 9
+            }
+          ],
+          "role": "mestre"
+        }
+      }
+    },
+    {
+      "type": "DICE_ROLL_3D",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e10",
+        "revision": 0,
+        "data": {
+          "count": 1,
+          "faces": 20,
+          "results": [
+            15
+          ],
+          "total": 15,
+          "physics_seed": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "role": "mestre"
+        }
+      }
+    },
+    {
+      "type": "DICE_REQUEST",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e11",
+        "revision": 0,
+        "data": {
+          "count": 1,
+          "faces": 20,
+          "role": "mestre"
+        }
+      }
+    },
+    {
+      "type": "PING_MAP",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e12",
+        "revision": 0,
+        "data": {
+          "x": 32,
+          "y": 32,
+          "role": "mestre"
+        }
+      }
+    },
+    {
+      "type": "GM_FOCUS_CAMERA",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e13",
+        "revision": 0,
+        "data": {
+          "x": 32,
+          "y": 32,
+          "role": "mestre"
+        }
+      }
+    },
+    {
+      "type": "AOE_TEMPLATE_PREVIEW",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e14",
+        "revision": 0,
+        "data": {
+          "shape": "cone",
+          "origin": {
+            "x": 32,
+            "y": 32
+          },
+          "direction_deg": 90,
+          "range_m": 6,
+          "angle_deg": 60,
+          "role": "mestre"
+        }
+      }
+    },
+    {
+      "type": "UNDO",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e15",
+        "revision": 0,
+        "data": {
+          "role": "mestre"
+        }
+      }
+    },
+    {
+      "type": "VIEW_AS",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e16",
+        "revision": 0,
+        "data": {
+          "token_id": "hero",
+          "role": "mestre"
+        }
+      }
+    },
+    {
+      "type": "RESYNC",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e17",
+        "revision": 0,
+        "data": {
+          "role": "mestre"
+        }
+      }
+    },
+    {
+      "type": "ERROR",
+      "encounter_id": "forest1",
+      "payload": {
+        "version": 1,
+        "event_id": "e18",
+        "revision": 0,
+        "data": {
+          "code": "STALE",
+          "role": "mestre"
+        }
+      }
+    }
+  ]
+}

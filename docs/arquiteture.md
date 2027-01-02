@@ -327,3 +327,27 @@ Verifique com a suíte Atlas usando MySQL descartável descrita na seção Campa
 ## Atlas · BE-10
 
 CSP e limite por conta no processo único. Consulte src/ATLAS/tests/BE10.md para operação e carga.
+
+### Ficha do painel
+O botão Ficha abre /app/grimorio/pages/index.html na sessão do site. A API
+/app/grimorio/api/sheets/me obtém o proprietário pela sessão. O primeiro
+acesso projeta nome, raça, atributos numéricos compatíveis, PV, PM e foto
+anteriores. A biografia registra os demais valores para revisão. Salvar grava
+a tabela grimorios e o nome da conta em transação, com revisão otimista.
+A foto original do painel e o JSON legado permanecem independentes.
+O Atlas abre location_id e encaminha campaign_id quando presente. A API
+do Atlas continua responsável por autorizar conteúdo da campanha.
+O Atlas aberto pelo Grimório usa outra aba da mesma origem. Voltar à ficha fecha a aba do mapa e conserva o estado na aba original. A prévia consulta o catálogo com campaign_id e exibe somente dados públicos.
+
+Para associar uma imagem pública a uma cidade, inclua src/ATLAS/web/cities/<id>.webp (também aceita .jpg e .png) e reconstrua o serviço site. Use somente imagens públicas nessa pasta. Conteúdo de campanha permanece na API autenticada.
+
+Arena VTT v1 · contratos propostos em [CONTRACT.md](../src/arena/schemas/CONTRACT.md). Prefixo /app/arena, sessão compartilhada, MySQL e validação espacial Rust. Ainda sem rotas em execução.
+Arena 02 · POST /api/arena/{encounter_id}/map/analyze aceita imagem binária com ticket restrito. Alias /app/arena/encounters/{encounter_id}/map/analyze usa sessão. Contratos somente, sem endpoints ativos.
+
+## Arena VTT · núcleos após 04C
+
+O [backend isolado](../src/arena/backend/README.md) usa o [motor Rust](../src/arena/engine_rust/README_ENGINE.md) via PyO3. A integração ao site permanece prevista para 07. O servidor verifica sessão, propriedade, turno e revisão. Somente o Rust define `allowed` e EPS. Em Normal e Dash, aceita o orçamento exato e +EPS/2. Recusa +2×EPS, colisão e orçamento indefinido. O backend exige true literal, distâncias finitas não negativas e motor disponível.
+
+Somente o mestre autenticado fora de VIEW_AS recebe o estado integral. Na visão pública ou simulada, observadores e luzes vinculadas a tokens gm_only ficam excluídos. Exploração não concede visibilidade atual. A chave public-light-v2 separa a memória por campanha, encontro, perspectiva, mapa e recorte. Sem proveniência por polígono, o histórico antigo permanece armazenado e fora da projeção. As áreas antigas exigem nova exploração.
+
+Dependem de autorização do Pedro as alterações no Docker, novas dependências, a fórmula definitiva de deslocamento e a reconciliação automática de HP, Mana e Touki (stamina) com a Ficha.

@@ -2,8 +2,8 @@ import { world } from './camera.js'
 
 const svg = document.querySelector('svg')
 const config = { schema_version: world.schema_version, geometry_id: world.geometry_id,
-  base: 'geographic', cities: true, borders: true, routes: true, party: true, events: true }
-const labels = { ground:'Base', borders:'Fronteiras', routes:'Rotas', cities:'Cidades',
+  base: 'geographic', cities: true, routes: true, party: true, events: true }
+const labels = { ground:'Base', routes:'Rotas', cities:'Cidades',
   events:'Eventos', party:'Grupo' }
 const groups = {}
 const order = {}
@@ -60,7 +60,6 @@ fetch('./territories.json').then(r => r.json()).then(territories => {
   for (const t of territories) {
     const points = t.polygon.map(([x,y]) => xy({x,y}).join(',')).join(' ')
     add(political,'polygon',{points,fill:t.color,opacity:.55},t.name)
-    add(groups.borders,'polygon',{points,fill:'none',stroke:'#e0bd76','stroke-width':1.5},t.name)
   }
 }).catch(() => { info.textContent += ' Territórios indisponíveis.' })
 
@@ -71,10 +70,10 @@ function marker(layer, point, title, fill, r) {
 
 const publicCities = add(groups.cities,'g')
 const customCities = add(groups.cities,'g')
-export function drawCities(places) {
+export function drawCities(places, bind) {
   publicCities.replaceChildren()
   for (const p of places) {
-    if (p.point) marker(publicCities,p.point,p.name,'#ffecac',4)
+    if (p.point) bind(marker(publicCities,p.point,null,'#ffecac',4),p)
   }
 }
 

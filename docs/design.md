@@ -125,3 +125,6 @@ catálogo. Preserve a ordem de tabulação e a rolagem natural. Documente
 a proposta antes de introduzir um novo padrão de layout, fonte ou animação.
 Valide também texto longo, campos vazios, teclado, contraste e preferências
 do usuário. [Critérios WCAG 2.2](https://www.w3.org/TR/WCAG22/)
+
+### Navegação da ficha e do Atlas
+A barra compartilhada em src/APP/navegacao.js e navegacao.css usa azul-noite e ouro envelhecido. O seletor Mesa/Forja mantém o rascunho. O menu de opções reúne arquivos e recarga. As cidades exibem prévia por foco ou ponteiro e detalhes por toque, clique ou Enter. A cartografia mantém os polígonos para a base política sem o traçado dourado.

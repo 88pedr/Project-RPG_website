@@ -1,5 +1,6 @@
 import json
 from functools import lru_cache
+from pathlib import Path
 from uuid import UUID, uuid4
 
 from fastapi import APIRouter, Depends, HTTPException, Request, Response
@@ -105,6 +106,13 @@ def detail(key: str, request: Request, response: Response, campaign_id: UUID | N
         card["campaign_id"] = str(campaign_id)
         if role == "mestre":
             card["master_notes"] = state.notes.get(key, "")
+    if key in load().places and Path(key).name == key:
+        images = Path(__file__).resolve().parents[2] / "web" / "cities"
+        for suffix in (".webp", ".jpg", ".png"):
+            image = images / (key + suffix)
+            if image.is_file():
+                card["image"] = "/app/atlas/cities/" + image.name
+                break
     return card
 
 

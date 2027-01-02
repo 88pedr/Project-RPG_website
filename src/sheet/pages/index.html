@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cartão da Guilda · Ranoa</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../theme/theme.css">
+<link rel="stylesheet" href="./forge.css">
+<header id="bar">
+<select id="demo" hidden aria-label="Ficha demonstrativa"></select>
+<button id="theme">Alternar tema</button>
+<button id="edit">Forja</button>
+<button id="preview" hidden>Prévia da Mesa</button><button id="undo" hidden>Desfazer</button><button id="save" hidden>Salvar</button>
+<button id="cancel" hidden>Descartar</button><button id="reload">Recarregar</button>
+<button id="read">Importar JSON</button><input id="file" type="file" accept=".json" hidden>
+<button id="write">Exportar JSON</button><button id="portable">Exportar com retrato</button>
+<span id="status" role="status"></span>
+</header>
+<p id="message" role="alert"></p>
+<dialog id="atlas" aria-labelledby="place">
+<h2 id="place"></h2>
+<div class="map"><img  alt="Mapa mundial do Atlas"><span id="pin"></span></div>
+<p id="coordinates"></p>
+<a href="http://localhost:5173/app/atlas/" target="_blank" rel="noopener noreferrer">Abrir Atlas completo em outra aba</a>
+<form method="dialog"><button>Voltar à ficha</button></form>
+</dialog>
+<main id="sheet"></main>
+<script type="module" src="./page.js"></script>
+</html>

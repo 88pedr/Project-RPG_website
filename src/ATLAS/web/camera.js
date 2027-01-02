@@ -60,6 +60,10 @@ function gesture() {
 }
 
 map.onpointerdown = e => {
+  if(e.target.matches("[data-city]")){
+    e.target.setPointerCapture(e.pointerId)
+    return
+  }
   if (e.button || pointers.size >= 2) return
   map.focus({ preventScroll: true })
   map.setPointerCapture(e.pointerId)

@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "id": "sword_guild",
+  "ruleset_id": "mushoku_default",
+  "ruleset_version": 1,
+  "name": "Dario de Fittoa",
+  "rank_id": "rank_c",
+  "portrait": null,
+  "attributes": [
+    {
+      "id": "str",
+      "base": 8
+    },
+    {
+      "id": "agi",
+      "base": 7
+    },
+    {
+      "id": "vit",
+      "base": 8
+    },
+    {
+      "id": "int",
+      "base": 2
+    },
+    {
+      "id": "wil",
+      "base": 3
+    },
+    {
+      "id": "per",
+      "base": 5
+    }
+  ],
+  "resources": [
+    {
+      "id": "hp",
+      "current": 30
+    },
+    {
+      "id": "mana",
+      "current": 0,
+      "manual_override": 0
+    },
+    {
+      "id": "stamina",
+      "current": 12
+    }
+  ],
+  "masteries": [
+    {
+      "track_id": "sword_god",
+      "tier_id": "advanced"
+    }
+  ],
+  "language_ids": [
+    "human"
+  ],
+  "abilities": [
+    {
+      "id": "swift_cut",
+      "kind": "skill",
+      "name": "Corte veloz",
+      "category_id": "physical",
+      "favorite": true,
+      "costs": {
+        "stamina": 3
+      },
+      "tags": [
+        "combat"
+      ],
+      "description_md": "**Técnica de treino.**",
+      "tier_id": "advanced",
+      "formula": "1d8 + FOR"
+    },
+    {
+      "id": "athletics",
+      "kind": "skill",
+      "name": "Atletismo",
+      "category_id": "physical",
+      "order": 1
+    }
+  ],
+  "equipment": [
+    {
+      "id": "sword",
+      "name": "Espada de aço",
+      "category_id": "weapon",
+      "quantity": 1,
+      "equipped": true,
+      "tier_id": "advanced",
+      "formula": "1d8 + FOR",
+      "costs": {
+        "stamina": 1
+      }
+    }
+  ],
+  "traits": [
+    {
+      "id": "guild_veteran",
+      "name": "Veterano da Guilda",
+      "description_md": "Aprendeu com prática diária."
+    }
+  ],
+  "locations": [
+    {
+      "location_id": "roa"
+    }
+  ],
+  "biography_md": "Aceita missões na guilda de **Roa**.",
+  "alias": "Lâmina de Fittoa",
+  "race": "Humano",
+  "age": 24,
+  "origin": "Roa"
+}

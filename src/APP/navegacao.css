@@ -1,0 +1,46 @@
+.guild-nav,#bar.guild-nav{
+ display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-start;gap:8px;
+ padding:10px clamp(12px,2vw,36px);color:#efe5cf;font:16px Georgia,serif;
+ background:linear-gradient(110deg,#0e1520,#1c293b 54%,#101927);
+ border-bottom:1px solid #b69350;box-shadow:0 3px 12px #03091833;position:relative;z-index:3
+}
+.guild-nav strong{color:#e0bd76;letter-spacing:.08em;font:small-caps 21px Georgia;margin-right:auto}
+.guild-nav strong:before{content:'✧';margin-right:10px}
+.guild-nav a,.guild-nav summary,#bar.guild-nav button,.guild-nav>button,.guild-nav nav button,.guild-nav>select{
+ color:#efe5cf;background:transparent;border:1px solid transparent;cursor:pointer;
+ font:16px Georgia;text-decoration:none;min-height:40px;padding:0 11px;border-radius:5px;box-sizing:border-box
+}
+.guild-nav a,.guild-nav summary{display:inline-flex;align-items:center}
+.guild-nav a:before{content:'←';color:#e0bd76;margin-right:9px;font-size:22px}
+.guild-nav summary:after{content:'⌄';margin-left:7px;color:#e0bd76}
+.guild-nav>select,.guild-nav nav button,#bar.guild-nav #save{border-color:#c9a25570;background:#192537}
+.guild-nav option{background:#141d2b}
+.guild-nav :is(a,summary,button,select):hover,#bar.guild-nav button:hover{background:#31425a;color:#fff4da}
+.guild-nav :focus-visible{outline:2px solid #ffe2a6;outline-offset:2px}
+.guild-nav .modes{display:flex;padding:3px;border:1px solid #c9a25570;background:#0b121d;border-radius:7px}
+#bar.guild-nav .modes button{padding:0 20px}
+#bar.guild-nav .modes button:disabled,#bar.guild-nav #save{background:linear-gradient(#efd398,#c29a52);color:#171e29;opacity:1;cursor:default}
+#bar.guild-nav #save{cursor:pointer}
+#bar.guild-nav #theme{font-size:23px;color:#e0bd76}
+.guild-nav #status{font:14px Georgia;color:#dfd0b4}
+#guild-files{position:fixed;inset:64px 2vw auto auto;margin:0;background:#141d2b;border:1px solid #98754b;padding:6px;box-shadow:0 12px 34px #0006;border-radius:6px}
+#guild-files:popover-open{display:grid}
+#bar.guild-nav #guild-files button{text-align:left}
+@media(max-width:760px){
+ .guild-nav,#bar.guild-nav{gap:4px;padding:7px 8px}
+ .guild-nav strong{font-size:17px}
+ .guild-nav a,.guild-nav summary,#bar.guild-nav button,.guild-nav>button,.guild-nav>select{padding:0 6px;font-size:14px}
+ .guild-nav nav{gap:4px;margin:auto}
+ .guild-nav #status{order:5}
+ #bar.guild-nav .modes button{padding:0 12px}
+ #guild-files{top:120px}
+}
+.guild-nav details{position:static;background:none;padding:0;border:none}
+.guild-nav .catalog-box{position:absolute;top:100%;left:4%;background:#141d2b;padding:12px;border:1px solid #98754b;max-height:55dvh;overflow:auto}
+.guild-nav details[open] summary{background:#26354a;color:#e0bd76}
+.guild-nav [hidden]{display:none!important}
+@media(max-width:760px){
+ #bar.guild-nav .modes button{padding:0 8px}
+ .guild-nav>select{max-width:115px}
+ .guild-nav details{overflow:visible}
+}

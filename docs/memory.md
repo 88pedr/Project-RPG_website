@@ -101,3 +101,15 @@ No-Go por latência. Resultados k6 e Docker em src/ATLAS/tests/BE10.md.
 ## 31/12/2026 — Áudio e entrada
 
 Órbita automática, vídeo após login e botão de bronze com preferência persistente. Testes em src/ATLAS/tests/media.cjs.
+2027-01-01 · Painel integrado ao Grimório. Chromium em Compose isolado na porta 18446 confirmou duas contas, salvamento, retrato, recarga, conflito 409 e Roa. Dados originais preservados em tabelas separadas.
+2027-01-01 · Navegação compartilhada e cidades interativas. Chromium autenticado na porta 8080 confirmou prévia, detalhes de Roa, teclado e retorno à Forja com rascunho em 1368×768 e 390×844.
+2027-01-01 · QA Atlas isolada, três contas e duas campanhas. Acesso cruzado e escrita do jogador bloqueados (403), notas ausentes para jogador. Prévia de Roa com WebP temporário e Sharia sem imagem. Retorno manteve prévia e rascunho.
+2027-01-01 · Arena 02. Contratos isolados em src/arena/schemas. Sete testes unittest e validação Draft 2020-12 de 19 exemplos válidos e 19 inválidos. Pendentes transporte Docker, fórmula de movimento e reconciliação.
+Arena 02 · Revisão REST. Entrada binária direta, ticket restrito para /api e sessão para /app. Testes de contrato 10/10, 38 exemplos WebSocket conferidos. Nenhuma implementação HTTP.
+
+## 01/01/2027 · Arena 04D
+
+- 04A · CODEX-SECUNDARIO corrigiu o isolamento da iluminação privada e a paridade dos bindings. 12 testes Rust e 10 vetores WASM × PyO3 aprovados.
+- 04B · CODEX-WORKSPACE removeu a comparação duplicada do orçamento e separou o histórico antigo. 54 testes Python e 46 subtestes aprovados. MySQL descartável, conexões 14–17, uma gravação aceita e três conflitos. Evidências em [autoridade](../src/arena/backend/tests/test_authority.py) e [concorrência](../src/arena/backend/tests/test_isolated.py).
+- 04C · CODEX-PESSOAL aprovou o avanço. Reproduziu 51 testes Python e 46 subtestes, 12 Rust, 8 Node de dados 3D com 160 resultados e 10 vetores WASM × PyO3. Confirmou isolamento gm_only e autoridade do Rust. Luz, escuridão, recriação do hub e luz restaurada preservaram 96 polígonos individuais, 192 combinados e 96 do outro jogador, sem revelar inimigos no escuro. MySQL teve revisão documental apenas.
+- 04D · Consolidação documental. Sessões reais, WebSocket via Docker, Chromium integrado e desempenho aguardam homologação. Ver [decisões](arquiteture.md) e [plano original](task.md#arena-vtt--retomada-05-a-10). O fluxo corretivo ocupa o registro ativo. A CLI instalada não oferece retomada por ID de execução e etapa. Preservar o histórico e aguardar revisão antes de qualquer continuação.

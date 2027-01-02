@@ -1,0 +1,202 @@
+[
+  {
+    "file": "sword_guild-1368-light",
+    "theme": "light",
+    "overflow": 0,
+    "ratio": 0.7500272538973073,
+    "sidebar": 0.26852544910179643,
+    "stats": 6,
+    "seals": 1,
+    "frames": 1,
+    "banner": 1,
+    "meters": 3,
+    "steps": 12,
+    "inputs": 0,
+    "animation": "none",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ],
+    "overflows": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "file": "sword_guild-1368-dark",
+    "theme": "dark",
+    "overflow": 0,
+    "ratio": 0.7500272538973073,
+    "sidebar": 0.26852544910179643,
+    "stats": 6,
+    "seals": 1,
+    "frames": 1,
+    "banner": 1,
+    "meters": 3,
+    "steps": 12,
+    "inputs": 0,
+    "animation": "none",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ],
+    "overflows": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "file": "ranoa_student-1368-light",
+    "theme": "light",
+    "overflow": 0,
+    "ratio": 0.7500272538973073,
+    "sidebar": 0.26852544910179643,
+    "stats": 6,
+    "seals": 1,
+    "frames": 1,
+    "banner": 1,
+    "meters": 3,
+    "steps": 12,
+    "inputs": 0,
+    "animation": "none",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ],
+    "overflows": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "file": "ranoa_student-1368-dark",
+    "theme": "dark",
+    "overflow": 0,
+    "ratio": 0.7500272538973073,
+    "sidebar": 0.26852544910179643,
+    "stats": 6,
+    "seals": 1,
+    "frames": 1,
+    "banner": 1,
+    "meters": 3,
+    "steps": 12,
+    "inputs": 0,
+    "animation": "none",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ],
+    "overflows": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "file": "sword_guild-390-light",
+    "theme": "light",
+    "overflow": 0,
+    "ratio": 0.7500272538973073,
+    "sidebar": 0.9441340782122905,
+    "stats": 6,
+    "seals": 1,
+    "frames": 1,
+    "banner": 1,
+    "meters": 3,
+    "steps": 12,
+    "inputs": 0,
+    "animation": "none",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ],
+    "overflows": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "file": "sword_guild-390-dark",
+    "theme": "dark",
+    "overflow": 0,
+    "ratio": 0.7500272538973073,
+    "sidebar": 0.9441340782122905,
+    "stats": 6,
+    "seals": 1,
+    "frames": 1,
+    "banner": 1,
+    "meters": 3,
+    "steps": 12,
+    "inputs": 0,
+    "animation": "none",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ],
+    "overflows": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "file": "ranoa_student-390-light",
+    "theme": "light",
+    "overflow": 0,
+    "ratio": 0.7500272538973073,
+    "sidebar": 0.9441340782122905,
+    "stats": 6,
+    "seals": 1,
+    "frames": 1,
+    "banner": 1,
+    "meters": 3,
+    "steps": 12,
+    "inputs": 0,
+    "animation": "none",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ],
+    "overflows": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "file": "ranoa_student-390-dark",
+    "theme": "dark",
+    "overflow": 0,
+    "ratio": 0.7500272538973073,
+    "sidebar": 0.9441340782122905,
+    "stats": 6,
+    "seals": 1,
+    "frames": 1,
+    "banner": 1,
+    "meters": 3,
+    "steps": 12,
+    "inputs": 0,
+    "animation": "none",
+    "violations": [],
+    "incomplete": [
+      "color-contrast"
+    ],
+    "overflows": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+]

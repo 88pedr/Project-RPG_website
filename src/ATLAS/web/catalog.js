@@ -84,7 +84,7 @@ try {
   const extra = await fetch('./cards.json').then(r => r.json()).catch(() => [])
   const entries = Object.entries(index.places).map(([id,p]) => ({...p,id}))
   destinations = entries.filter(p => !p.deprecated && p.point)
-  drawCities(destinations)
+  drawCities(destinations,bindCity)
   places = entries.concat(extra).filter(p => !p.deprecated).map(p => ({
     ...p, category: labelsPT[p.category] || p.category || 'Sem categoria', key: normalize([p.name,...(p.aliases ?? [])].join(' '))
   }))
@@ -92,6 +92,14 @@ try {
   setRegions(index.continents)
   if (selected) continent.value = [...regions].find(([,box]) => box === selected)?.[0] ?? ''
   for (const name of [...new Set(places.map(p => p.category))].sort()) category.add(new Option(name,name))
+  const target=places.find(p=>p.id===new URLSearchParams(location.search).get('location_id'))
+  if(target){
+    if(target.point){
+      const {x,y}=target.point
+      frameBounds([x-.05,y-.05,x+.05,y+.05])
+    }
+    queueMicrotask(()=>showCard(target))
+  }
   loaded = true
   render()
 } catch {
@@ -130,17 +138,93 @@ async function showCard(place) {
   }
   display(place)
   dialog.showModal()
-  const url = new URL('/app/atlas/catalog/' + encodeURIComponent(place.id), location.origin)
-  if (campaign) url.searchParams.set('campaign_id', campaign)
+  const url = detailURL(place)
   try {
     const response = await fetch(url, {signal: request.signal, cache:'no-store'})
     if (!response.ok) throw new Error(response.status)
     const detail = await response.json()
     if (request.signal.aborted || !dialog.open) return
     display({...place, lore: detail.lore || place.lore, volume_refs: detail.volume_refs?.length ? detail.volume_refs : place.volume_refs})
-    if (campaign && (detail.campaign_id == null || detail.campaign_id === campaign) && detail.role === 'mestre' && detail.master_notes)
+    if (campaign && (detail.campaign_id === campaign) && detail.role === 'mestre' && detail.master_notes)
       field('Anotações do Mestre', detail.master_notes)
   } catch {
     if (!request.signal.aborted && dialog.open) field('Consulta', 'Somente dados públicos disponíveis.')
   }
+}
+
+function detailURL(place){
+  const url=new URL('/app/atlas/catalog/'+encodeURIComponent(place.id),location.origin)
+  const campaign=new URLSearchParams(location.search).get('campaign_id')
+  if(campaign)url.searchParams.set('campaign_id',campaign)
+  return url
+}
+
+function bindCity(node,place){
+  node.dataset.city=place.id
+  node.setAttribute('tabindex','0')
+  node.setAttribute('role','button')
+  node.setAttribute('aria-label',place.name)
+  const open=()=>{
+    closePreview()
+    showCard(places.find(p=>p.id===place.id)||place)
+  }
+  node.onclick=open
+  node.onkeydown=e=>{
+    if(['Enter',' '].includes(e.key)){e.preventDefault();open()}
+  }
+  node.onpointerenter=e=>{if(e.pointerType!=='touch')previewCity(node,place,open)}
+  node.onfocus=()=>previewCity(node,place,open)
+  node.onblur=node.onpointerleave=delayClose
+}
+
+const card=document.createElement('button')
+card.id='city-preview'
+card.hidden=true
+document.body.append(card)
+let timer,lookup
+function closePreview(){
+  clearTimeout(timer)
+  lookup?.abort()
+  card.hidden=true
+}
+function delayClose(){timer=setTimeout(closePreview,260)}
+card.onpointerenter=card.onfocus=()=>clearTimeout(timer)
+card.onpointerleave=card.onblur=delayClose
+window.addEventListener('resize',closePreview)
+window.addEventListener('wheel',closePreview,{passive:true})
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closePreview()})
+function previewCity(node,place,open){
+  closePreview()
+  const region=document.createElement('small')
+  region.textContent=[...continent.options].find(o=>o.value===place.continent_id)?.text||'Atlas mundial'
+  const title=document.createElement('strong')
+  title.textContent=place.name
+  const text=document.createElement('span')
+  text.textContent=place.lore||'Ver informações da localidade'
+  card.replaceChildren(region,title,text,'Ver detalhes →')
+  card.hidden=false
+  card.onclick=open
+  function position(){
+    const rect=node.getBoundingClientRect()
+    const x=rect.left+rect.width/2
+    card.style.left=Math.max(8,Math.min(innerWidth-card.offsetWidth-8,x-card.offsetWidth/2))+'px'
+    card.style.top=Math.max(8,rect.bottom+card.offsetHeight+16<innerHeight?
+      rect.bottom+6:rect.top-card.offsetHeight-6)+'px'
+  }
+  position()
+  lookup=new AbortController()
+  const {signal}=lookup
+  fetch(detailURL(place),{signal,cache:'no-store'}).then(r=>r.ok?r.json():null).then(data=>{
+    if(!data||signal.aborted)return
+    if(data.lore)text.textContent=data.lore
+    if(data.image?.startsWith('/app/atlas/')){
+      const image=new Image()
+      image.onerror=()=>{image.remove();position()}
+      image.onload=position
+      image.src=data.image
+      image.alt=''
+      card.prepend(image)
+    }
+    position()
+  }).catch(()=>{})
 }

@@ -1,0 +1,8 @@
+[data-city]{cursor:pointer;stroke:transparent;stroke-width:11;vector-effect:non-scaling-stroke;filter:drop-shadow(0 0 1px #111)}
+[data-city]:is(:hover,:focus-visible){fill:white;stroke:#efb54c88;outline:none}
+#city-preview{position:fixed;z-index:5;width:min(276px,94vw);height:auto;max-height:90dvh;overflow:auto;padding:16px 19px;text-align:left;background:linear-gradient(135deg,#1c2c42,#0e1520);color:#e0bd76;box-shadow:0 10px 32px #0007;border-radius:6px;font:15px Georgia}
+#city-preview strong{display:block;font:24px Georgia;color:#fff4d9;margin:4px 0}
+#city-preview small{text-transform:uppercase;letter-spacing:.14em}
+#city-preview span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;color:#efe5cf;line-height:1.45;margin-bottom:12px}
+#city-preview img{width:100%;max-height:100px;object-fit:cover}
+@media(max-width:760px){footer #help{display:none}header details{max-height:55dvh;overflow:auto}}

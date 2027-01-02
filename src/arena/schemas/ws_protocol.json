@@ -1,0 +1,2256 @@
+{
+  "$defs": {
+    "AOE_TEMPLATE_PREVIEW": {
+      "additionalProperties": false,
+      "properties": {
+        "encounter_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Encounter Id",
+          "type": "string"
+        },
+        "type": {
+          "const": "AOE_TEMPLATE_PREVIEW",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/AOE_TEMPLATE_PREVIEWPayload"
+        }
+      },
+      "required": [
+        "encounter_id",
+        "type",
+        "payload"
+      ],
+      "title": "AOE_TEMPLATE_PREVIEW",
+      "type": "object"
+    },
+    "AOE_TEMPLATE_PREVIEWPayload": {
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": 1,
+          "title": "Version",
+          "type": "integer"
+        },
+        "event_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Event Id",
+          "type": "string"
+        },
+        "revision": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/$defs/Template"
+        }
+      },
+      "required": [
+        "version",
+        "event_id",
+        "revision",
+        "data"
+      ],
+      "title": "AOE_TEMPLATE_PREVIEWPayload",
+      "type": "object"
+    },
+    "Box": {
+      "additionalProperties": false,
+      "properties": {
+        "left": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Left",
+          "type": "integer"
+        },
+        "top": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Top",
+          "type": "integer"
+        },
+        "right": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Right",
+          "type": "integer"
+        },
+        "bottom": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Bottom",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "left",
+        "top",
+        "right",
+        "bottom"
+      ],
+      "title": "Box",
+      "type": "object"
+    },
+    "Condition": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "rounds_left": {
+          "exclusiveMinimum": 0,
+          "title": "Rounds Left",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "rounds_left"
+      ],
+      "title": "Condition",
+      "type": "object"
+    },
+    "Conditions": {
+      "additionalProperties": false,
+      "properties": {
+        "token_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Token Id",
+          "type": "string"
+        },
+        "conditions": {
+          "items": {
+            "$ref": "#/$defs/Condition"
+          },
+          "title": "Conditions",
+          "type": "array"
+        }
+      },
+      "required": [
+        "token_id",
+        "conditions"
+      ],
+      "title": "Conditions",
+      "type": "object"
+    },
+    "DICE_REQUEST": {
+      "additionalProperties": false,
+      "properties": {
+        "encounter_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Encounter Id",
+          "type": "string"
+        },
+        "type": {
+          "const": "DICE_REQUEST",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/DICE_REQUESTPayload"
+        }
+      },
+      "required": [
+        "encounter_id",
+        "type",
+        "payload"
+      ],
+      "title": "DICE_REQUEST",
+      "type": "object"
+    },
+    "DICE_REQUESTPayload": {
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": 1,
+          "title": "Version",
+          "type": "integer"
+        },
+        "event_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Event Id",
+          "type": "string"
+        },
+        "revision": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/$defs/Roll"
+        }
+      },
+      "required": [
+        "version",
+        "event_id",
+        "revision",
+        "data"
+      ],
+      "title": "DICE_REQUESTPayload",
+      "type": "object"
+    },
+    "DICE_ROLL_3D": {
+      "additionalProperties": false,
+      "properties": {
+        "encounter_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Encounter Id",
+          "type": "string"
+        },
+        "type": {
+          "const": "DICE_ROLL_3D",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/DICE_ROLL_3DPayload"
+        }
+      },
+      "required": [
+        "encounter_id",
+        "type",
+        "payload"
+      ],
+      "title": "DICE_ROLL_3D",
+      "type": "object"
+    },
+    "DICE_ROLL_3DPayload": {
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": 1,
+          "title": "Version",
+          "type": "integer"
+        },
+        "event_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Event Id",
+          "type": "string"
+        },
+        "revision": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/$defs/DiceRollEvent"
+        }
+      },
+      "required": [
+        "version",
+        "event_id",
+        "revision",
+        "data"
+      ],
+      "title": "DICE_ROLL_3DPayload",
+      "type": "object"
+    },
+    "DiceRollEvent": {
+      "additionalProperties": false,
+      "properties": {
+        "faces": {
+          "enum": [
+            4,
+            6,
+            8,
+            10,
+            12,
+            20,
+            100
+          ],
+          "title": "Faces",
+          "type": "integer"
+        },
+        "count": {
+          "maximum": 100,
+          "minimum": 1,
+          "title": "Count",
+          "type": "integer"
+        },
+        "modifier": {
+          "default": 0,
+          "maximum": 1000000,
+          "minimum": -1000000,
+          "title": "Modifier",
+          "type": "integer"
+        },
+        "skin": {
+          "default": "default",
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Skin",
+          "type": "string"
+        },
+        "secret_gm": {
+          "default": false,
+          "title": "Secret Gm",
+          "type": "boolean"
+        },
+        "results": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Results",
+          "type": "array"
+        },
+        "total": {
+          "title": "Total",
+          "type": "integer"
+        },
+        "physics_seed": {
+          "pattern": "^[0-9a-f]{32}$",
+          "title": "Physics Seed",
+          "type": "string"
+        }
+      },
+      "required": [
+        "faces",
+        "count",
+        "results",
+        "total",
+        "physics_seed"
+      ],
+      "title": "DiceRollEvent",
+      "type": "object"
+    },
+    "DifficultTerrainZone": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "polygon": {
+          "items": {
+            "$ref": "#/$defs/Point"
+          },
+          "minItems": 3,
+          "title": "Polygon",
+          "type": "array"
+        },
+        "multiplier": {
+          "minimum": 1,
+          "title": "Multiplier",
+          "type": "number"
+        }
+      },
+      "required": [
+        "id",
+        "polygon",
+        "multiplier"
+      ],
+      "title": "DifficultTerrainZone",
+      "type": "object"
+    },
+    "ERROR": {
+      "additionalProperties": false,
+      "properties": {
+        "encounter_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Encounter Id",
+          "type": "string"
+        },
+        "type": {
+          "const": "ERROR",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/ERRORPayload"
+        }
+      },
+      "required": [
+        "encounter_id",
+        "type",
+        "payload"
+      ],
+      "title": "ERROR",
+      "type": "object"
+    },
+    "ERRORPayload": {
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": 1,
+          "title": "Version",
+          "type": "integer"
+        },
+        "event_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Event Id",
+          "type": "string"
+        },
+        "revision": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/$defs/Error"
+        }
+      },
+      "required": [
+        "version",
+        "event_id",
+        "revision",
+        "data"
+      ],
+      "title": "ERRORPayload",
+      "type": "object"
+    },
+    "Empty": {
+      "additionalProperties": false,
+      "properties": {},
+      "title": "Empty",
+      "type": "object"
+    },
+    "EncounterState": {
+      "additionalProperties": false,
+      "properties": {
+        "campaign_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Campaign Id",
+          "type": "string"
+        },
+        "map": {
+          "$ref": "#/$defs/MapConfig"
+        },
+        "tokens": {
+          "items": {
+            "$ref": "#/$defs/TokenState"
+          },
+          "title": "Tokens",
+          "type": "array"
+        },
+        "layers": {
+          "items": {
+            "$ref": "#/$defs/LayerConfig"
+          },
+          "title": "Layers",
+          "type": "array"
+        },
+        "walls": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/WallSegment"
+          },
+          "title": "Walls",
+          "type": "array"
+        },
+        "lights": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/LightSource"
+          },
+          "title": "Lights",
+          "type": "array"
+        },
+        "terrain": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/DifficultTerrainZone"
+          },
+          "title": "Terrain",
+          "type": "array"
+        },
+        "explored": {
+          "default": [],
+          "items": {
+            "items": {
+              "$ref": "#/$defs/Point"
+            },
+            "minItems": 3,
+            "type": "array"
+          },
+          "title": "Explored",
+          "type": "array"
+        },
+        "initiative": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/InitiativeEntry"
+          },
+          "title": "Initiative",
+          "type": "array"
+        },
+        "round": {
+          "default": 1,
+          "minimum": 1,
+          "title": "Round",
+          "type": "integer"
+        },
+        "turn": {
+          "default": 0,
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Turn",
+          "type": "integer"
+        },
+        "gm_notes": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Gm Notes",
+          "type": "array"
+        }
+      },
+      "required": [
+        "campaign_id",
+        "map",
+        "tokens",
+        "layers"
+      ],
+      "title": "EncounterState",
+      "type": "object"
+    },
+    "Error": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "enum": [
+            "INVALID",
+            "FORBIDDEN",
+            "STALE",
+            "NOT_FOUND",
+            "LIMIT",
+            "UNAVAILABLE"
+          ],
+          "title": "Code",
+          "type": "string"
+        }
+      },
+      "required": [
+        "code"
+      ],
+      "title": "Error",
+      "type": "object"
+    },
+    "GM_FOCUS_CAMERA": {
+      "additionalProperties": false,
+      "properties": {
+        "encounter_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Encounter Id",
+          "type": "string"
+        },
+        "type": {
+          "const": "GM_FOCUS_CAMERA",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/GM_FOCUS_CAMERAPayload"
+        }
+      },
+      "required": [
+        "encounter_id",
+        "type",
+        "payload"
+      ],
+      "title": "GM_FOCUS_CAMERA",
+      "type": "object"
+    },
+    "GM_FOCUS_CAMERAPayload": {
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": 1,
+          "title": "Version",
+          "type": "integer"
+        },
+        "event_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Event Id",
+          "type": "string"
+        },
+        "revision": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/$defs/Point"
+        }
+      },
+      "required": [
+        "version",
+        "event_id",
+        "revision",
+        "data"
+      ],
+      "title": "GM_FOCUS_CAMERAPayload",
+      "type": "object"
+    },
+    "Geometry": {
+      "additionalProperties": false,
+      "properties": {
+        "walls": {
+          "items": {
+            "$ref": "#/$defs/WallSegment"
+          },
+          "title": "Walls",
+          "type": "array"
+        },
+        "lights": {
+          "items": {
+            "$ref": "#/$defs/LightSource"
+          },
+          "title": "Lights",
+          "type": "array"
+        },
+        "terrain": {
+          "items": {
+            "$ref": "#/$defs/DifficultTerrainZone"
+          },
+          "title": "Terrain",
+          "type": "array"
+        }
+      },
+      "required": [
+        "walls",
+        "lights",
+        "terrain"
+      ],
+      "title": "Geometry",
+      "type": "object"
+    },
+    "GridConfig": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "default": "square",
+          "enum": [
+            "square",
+            "hex"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "cell_size_px": {
+          "exclusiveMinimum": 0,
+          "title": "Cell Size Px",
+          "type": "number"
+        },
+        "meters_per_cell": {
+          "exclusiveMinimum": 0,
+          "title": "Meters Per Cell",
+          "type": "number"
+        },
+        "offset_x": {
+          "default": 0,
+          "title": "Offset X",
+          "type": "number"
+        },
+        "offset_y": {
+          "default": 0,
+          "title": "Offset Y",
+          "type": "number"
+        },
+        "crop_box": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Box"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "vignette_enabled": {
+          "default": false,
+          "title": "Vignette Enabled",
+          "type": "boolean"
+        },
+        "opacity": {
+          "default": 1,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Opacity",
+          "type": "number"
+        }
+      },
+      "required": [
+        "cell_size_px",
+        "meters_per_cell"
+      ],
+      "title": "GridConfig",
+      "type": "object"
+    },
+    "InitiativeEntry": {
+      "additionalProperties": false,
+      "properties": {
+        "token_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Token Id",
+          "type": "string"
+        },
+        "score": {
+          "title": "Score",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "token_id",
+        "score"
+      ],
+      "title": "InitiativeEntry",
+      "type": "object"
+    },
+    "LAYER_UPDATE": {
+      "additionalProperties": false,
+      "properties": {
+        "encounter_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Encounter Id",
+          "type": "string"
+        },
+        "type": {
+          "const": "LAYER_UPDATE",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/LAYER_UPDATEPayload"
+        }
+      },
+      "required": [
+        "encounter_id",
+        "type",
+        "payload"
+      ],
+      "title": "LAYER_UPDATE",
+      "type": "object"
+    },
+    "LAYER_UPDATEPayload": {
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": 1,
+          "title": "Version",
+          "type": "integer"
+        },
+        "event_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Event Id",
+          "type": "string"
+        },
+        "revision": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/$defs/LayerConfig"
+        }
+      },
+      "required": [
+        "version",
+        "event_id",
+        "revision",
+        "data"
+      ],
+      "title": "LAYER_UPDATEPayload",
+      "type": "object"
+    },
+    "LayerConfig": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "enum": [
+            "map",
+            "terrain",
+            "tokens",
+            "effects",
+            "gm_only",
+            "lighting",
+            "pins"
+          ],
+          "title": "Id",
+          "type": "string"
+        },
+        "visible": {
+          "title": "Visible",
+          "type": "boolean"
+        },
+        "locked": {
+          "title": "Locked",
+          "type": "boolean"
+        },
+        "active": {
+          "default": false,
+          "title": "Active",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "visible",
+        "locked"
+      ],
+      "title": "LayerConfig",
+      "type": "object"
+    },
+    "LightSource": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "center": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Point"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "token_id": {
+          "anyOf": [
+            {
+              "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Token Id"
+        },
+        "bright_m": {
+          "minimum": 0,
+          "title": "Bright M",
+          "type": "number"
+        },
+        "dim_m": {
+          "minimum": 0,
+          "title": "Dim M",
+          "type": "number"
+        }
+      },
+      "required": [
+        "id",
+        "bright_m",
+        "dim_m"
+      ],
+      "title": "LightSource",
+      "type": "object"
+    },
+    "MAP_CONFIG_UPDATE": {
+      "additionalProperties": false,
+      "properties": {
+        "encounter_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Encounter Id",
+          "type": "string"
+        },
+        "type": {
+          "const": "MAP_CONFIG_UPDATE",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/MAP_CONFIG_UPDATEPayload"
+        }
+      },
+      "required": [
+        "encounter_id",
+        "type",
+        "payload"
+      ],
+      "title": "MAP_CONFIG_UPDATE",
+      "type": "object"
+    },
+    "MAP_CONFIG_UPDATEPayload": {
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": 1,
+          "title": "Version",
+          "type": "integer"
+        },
+        "event_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Event Id",
+          "type": "string"
+        },
+        "revision": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/$defs/MapConfig"
+        }
+      },
+      "required": [
+        "version",
+        "event_id",
+        "revision",
+        "data"
+      ],
+      "title": "MAP_CONFIG_UPDATEPayload",
+      "type": "object"
+    },
+    "MapConfig": {
+      "additionalProperties": false,
+      "properties": {
+        "map_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Map Id",
+          "type": "string"
+        },
+        "grid": {
+          "$ref": "#/$defs/GridConfig"
+        },
+        "location_id": {
+          "anyOf": [
+            {
+              "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Location Id"
+        },
+        "weather": {
+          "anyOf": [
+            {
+              "maxLength": 120,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Weather"
+        },
+        "environment": {
+          "default": "day",
+          "enum": [
+            "day",
+            "night",
+            "dungeon"
+          ],
+          "title": "Environment",
+          "type": "string"
+        },
+        "ambient": {
+          "default": 1,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Ambient",
+          "type": "number"
+        }
+      },
+      "required": [
+        "map_id",
+        "grid"
+      ],
+      "title": "MapConfig",
+      "type": "object"
+    },
+    "Move": {
+      "additionalProperties": false,
+      "properties": {
+        "token_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Token Id",
+          "type": "string"
+        },
+        "waypoints": {
+          "items": {
+            "$ref": "#/$defs/Point"
+          },
+          "maxItems": 256,
+          "minItems": 1,
+          "title": "Waypoints",
+          "type": "array"
+        },
+        "dash": {
+          "default": false,
+          "title": "Dash",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "token_id",
+        "waypoints"
+      ],
+      "title": "Move",
+      "type": "object"
+    },
+    "Order": {
+      "additionalProperties": false,
+      "properties": {
+        "entries": {
+          "items": {
+            "$ref": "#/$defs/InitiativeEntry"
+          },
+          "title": "Entries",
+          "type": "array"
+        }
+      },
+      "required": [
+        "entries"
+      ],
+      "title": "Order",
+      "type": "object"
+    },
+    "PING_MAP": {
+      "additionalProperties": false,
+      "properties": {
+        "encounter_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Encounter Id",
+          "type": "string"
+        },
+        "type": {
+          "const": "PING_MAP",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/PING_MAPPayload"
+        }
+      },
+      "required": [
+        "encounter_id",
+        "type",
+        "payload"
+      ],
+      "title": "PING_MAP",
+      "type": "object"
+    },
+    "PING_MAPPayload": {
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": 1,
+          "title": "Version",
+          "type": "integer"
+        },
+        "event_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Event Id",
+          "type": "string"
+        },
+        "revision": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/$defs/Point"
+        }
+      },
+      "required": [
+        "version",
+        "event_id",
+        "revision",
+        "data"
+      ],
+      "title": "PING_MAPPayload",
+      "type": "object"
+    },
+    "Perspective": {
+      "additionalProperties": false,
+      "properties": {
+        "token_id": {
+          "anyOf": [
+            {
+              "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Token Id"
+        }
+      },
+      "required": [
+        "token_id"
+      ],
+      "title": "Perspective",
+      "type": "object"
+    },
+    "Point": {
+      "additionalProperties": false,
+      "properties": {
+        "x": {
+          "minimum": 0,
+          "title": "X",
+          "type": "number"
+        },
+        "y": {
+          "minimum": 0,
+          "title": "Y",
+          "type": "number"
+        }
+      },
+      "required": [
+        "x",
+        "y"
+      ],
+      "title": "Point",
+      "type": "object"
+    },
+    "Pool": {
+      "additionalProperties": false,
+      "properties": {
+        "current": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Current",
+          "type": "integer"
+        },
+        "maximum": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Maximum",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "current",
+        "maximum"
+      ],
+      "title": "Pool",
+      "type": "object"
+    },
+    "RESYNC": {
+      "additionalProperties": false,
+      "properties": {
+        "encounter_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Encounter Id",
+          "type": "string"
+        },
+        "type": {
+          "const": "RESYNC",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/RESYNCPayload"
+        }
+      },
+      "required": [
+        "encounter_id",
+        "type",
+        "payload"
+      ],
+      "title": "RESYNC",
+      "type": "object"
+    },
+    "RESYNCPayload": {
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": 1,
+          "title": "Version",
+          "type": "integer"
+        },
+        "event_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Event Id",
+          "type": "string"
+        },
+        "revision": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/$defs/Empty"
+        }
+      },
+      "required": [
+        "version",
+        "event_id",
+        "revision",
+        "data"
+      ],
+      "title": "RESYNCPayload",
+      "type": "object"
+    },
+    "Roll": {
+      "additionalProperties": false,
+      "properties": {
+        "faces": {
+          "enum": [
+            4,
+            6,
+            8,
+            10,
+            12,
+            20,
+            100
+          ],
+          "title": "Faces",
+          "type": "integer"
+        },
+        "count": {
+          "maximum": 100,
+          "minimum": 1,
+          "title": "Count",
+          "type": "integer"
+        },
+        "modifier": {
+          "default": 0,
+          "maximum": 1000000,
+          "minimum": -1000000,
+          "title": "Modifier",
+          "type": "integer"
+        },
+        "skin": {
+          "default": "default",
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Skin",
+          "type": "string"
+        },
+        "secret_gm": {
+          "default": false,
+          "title": "Secret Gm",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "faces",
+        "count"
+      ],
+      "title": "Roll",
+      "type": "object"
+    },
+    "STATE_SNAPSHOT": {
+      "additionalProperties": false,
+      "properties": {
+        "encounter_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Encounter Id",
+          "type": "string"
+        },
+        "type": {
+          "const": "STATE_SNAPSHOT",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/STATE_SNAPSHOTPayload"
+        }
+      },
+      "required": [
+        "encounter_id",
+        "type",
+        "payload"
+      ],
+      "title": "STATE_SNAPSHOT",
+      "type": "object"
+    },
+    "STATE_SNAPSHOTPayload": {
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": 1,
+          "title": "Version",
+          "type": "integer"
+        },
+        "event_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Event Id",
+          "type": "string"
+        },
+        "revision": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/$defs/EncounterState"
+        }
+      },
+      "required": [
+        "version",
+        "event_id",
+        "revision",
+        "data"
+      ],
+      "title": "STATE_SNAPSHOTPayload",
+      "type": "object"
+    },
+    "TOKEN_CONDITION_UPDATE": {
+      "additionalProperties": false,
+      "properties": {
+        "encounter_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Encounter Id",
+          "type": "string"
+        },
+        "type": {
+          "const": "TOKEN_CONDITION_UPDATE",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/TOKEN_CONDITION_UPDATEPayload"
+        }
+      },
+      "required": [
+        "encounter_id",
+        "type",
+        "payload"
+      ],
+      "title": "TOKEN_CONDITION_UPDATE",
+      "type": "object"
+    },
+    "TOKEN_CONDITION_UPDATEPayload": {
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": 1,
+          "title": "Version",
+          "type": "integer"
+        },
+        "event_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Event Id",
+          "type": "string"
+        },
+        "revision": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/$defs/Conditions"
+        }
+      },
+      "required": [
+        "version",
+        "event_id",
+        "revision",
+        "data"
+      ],
+      "title": "TOKEN_CONDITION_UPDATEPayload",
+      "type": "object"
+    },
+    "TOKEN_CREATE": {
+      "additionalProperties": false,
+      "properties": {
+        "encounter_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Encounter Id",
+          "type": "string"
+        },
+        "type": {
+          "const": "TOKEN_CREATE",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/TOKEN_CREATEPayload"
+        }
+      },
+      "required": [
+        "encounter_id",
+        "type",
+        "payload"
+      ],
+      "title": "TOKEN_CREATE",
+      "type": "object"
+    },
+    "TOKEN_CREATEPayload": {
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": 1,
+          "title": "Version",
+          "type": "integer"
+        },
+        "event_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Event Id",
+          "type": "string"
+        },
+        "revision": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/$defs/TokenState"
+        }
+      },
+      "required": [
+        "version",
+        "event_id",
+        "revision",
+        "data"
+      ],
+      "title": "TOKEN_CREATEPayload",
+      "type": "object"
+    },
+    "TOKEN_MOVE": {
+      "additionalProperties": false,
+      "properties": {
+        "encounter_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Encounter Id",
+          "type": "string"
+        },
+        "type": {
+          "const": "TOKEN_MOVE",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/TOKEN_MOVEPayload"
+        }
+      },
+      "required": [
+        "encounter_id",
+        "type",
+        "payload"
+      ],
+      "title": "TOKEN_MOVE",
+      "type": "object"
+    },
+    "TOKEN_MOVEPayload": {
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": 1,
+          "title": "Version",
+          "type": "integer"
+        },
+        "event_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Event Id",
+          "type": "string"
+        },
+        "revision": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/$defs/Move"
+        }
+      },
+      "required": [
+        "version",
+        "event_id",
+        "revision",
+        "data"
+      ],
+      "title": "TOKEN_MOVEPayload",
+      "type": "object"
+    },
+    "TOKEN_UPDATE_VITALS": {
+      "additionalProperties": false,
+      "properties": {
+        "encounter_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Encounter Id",
+          "type": "string"
+        },
+        "type": {
+          "const": "TOKEN_UPDATE_VITALS",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/TOKEN_UPDATE_VITALSPayload"
+        }
+      },
+      "required": [
+        "encounter_id",
+        "type",
+        "payload"
+      ],
+      "title": "TOKEN_UPDATE_VITALS",
+      "type": "object"
+    },
+    "TOKEN_UPDATE_VITALSPayload": {
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": 1,
+          "title": "Version",
+          "type": "integer"
+        },
+        "event_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Event Id",
+          "type": "string"
+        },
+        "revision": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/$defs/Vitals"
+        }
+      },
+      "required": [
+        "version",
+        "event_id",
+        "revision",
+        "data"
+      ],
+      "title": "TOKEN_UPDATE_VITALSPayload",
+      "type": "object"
+    },
+    "TURN_NEXT": {
+      "additionalProperties": false,
+      "properties": {
+        "encounter_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Encounter Id",
+          "type": "string"
+        },
+        "type": {
+          "const": "TURN_NEXT",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/TURN_NEXTPayload"
+        }
+      },
+      "required": [
+        "encounter_id",
+        "type",
+        "payload"
+      ],
+      "title": "TURN_NEXT",
+      "type": "object"
+    },
+    "TURN_NEXTPayload": {
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": 1,
+          "title": "Version",
+          "type": "integer"
+        },
+        "event_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Event Id",
+          "type": "string"
+        },
+        "revision": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/$defs/Empty"
+        }
+      },
+      "required": [
+        "version",
+        "event_id",
+        "revision",
+        "data"
+      ],
+      "title": "TURN_NEXTPayload",
+      "type": "object"
+    },
+    "TURN_SET_INITIATIVE": {
+      "additionalProperties": false,
+      "properties": {
+        "encounter_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Encounter Id",
+          "type": "string"
+        },
+        "type": {
+          "const": "TURN_SET_INITIATIVE",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/TURN_SET_INITIATIVEPayload"
+        }
+      },
+      "required": [
+        "encounter_id",
+        "type",
+        "payload"
+      ],
+      "title": "TURN_SET_INITIATIVE",
+      "type": "object"
+    },
+    "TURN_SET_INITIATIVEPayload": {
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": 1,
+          "title": "Version",
+          "type": "integer"
+        },
+        "event_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Event Id",
+          "type": "string"
+        },
+        "revision": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/$defs/Order"
+        }
+      },
+      "required": [
+        "version",
+        "event_id",
+        "revision",
+        "data"
+      ],
+      "title": "TURN_SET_INITIATIVEPayload",
+      "type": "object"
+    },
+    "Template": {
+      "additionalProperties": false,
+      "properties": {
+        "shape": {
+          "enum": [
+            "circle",
+            "cone",
+            "line",
+            "square"
+          ],
+          "title": "Shape",
+          "type": "string"
+        },
+        "origin": {
+          "$ref": "#/$defs/Point"
+        },
+        "direction_deg": {
+          "exclusiveMaximum": 360,
+          "minimum": 0,
+          "title": "Direction Deg",
+          "type": "number"
+        },
+        "range_m": {
+          "exclusiveMinimum": 0,
+          "title": "Range M",
+          "type": "number"
+        },
+        "width_m": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Width M"
+        },
+        "angle_deg": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "maximum": 360,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Angle Deg"
+        }
+      },
+      "required": [
+        "shape",
+        "origin",
+        "direction_deg",
+        "range_m"
+      ],
+      "title": "Template",
+      "type": "object"
+    },
+    "TokenState": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "maxLength": 120,
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "center": {
+          "$ref": "#/$defs/Point"
+        },
+        "character_id": {
+          "anyOf": [
+            {
+              "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Character Id"
+        },
+        "controller_id": {
+          "anyOf": [
+            {
+              "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Controller Id"
+        },
+        "portrait_id": {
+          "anyOf": [
+            {
+              "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Portrait Id"
+        },
+        "size": {
+          "default": 1,
+          "enum": [
+            1,
+            2,
+            3
+          ],
+          "title": "Size",
+          "type": "integer"
+        },
+        "border": {
+          "anyOf": [
+            {
+              "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Border"
+        },
+        "aura_m": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Aura M",
+          "type": "number"
+        },
+        "zoom": {
+          "default": 1,
+          "exclusiveMinimum": 0,
+          "title": "Zoom",
+          "type": "number"
+        },
+        "vision_m": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Vision M",
+          "type": "number"
+        },
+        "movement_m": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Movement M"
+        },
+        "dash_m": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Dash M"
+        },
+        "spent_m": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Spent M",
+          "type": "number"
+        },
+        "favorites": {
+          "default": [],
+          "items": {
+            "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+            "type": "string"
+          },
+          "title": "Favorites",
+          "type": "array"
+        },
+        "layer": {
+          "default": "tokens",
+          "enum": [
+            "tokens",
+            "gm_only"
+          ],
+          "title": "Layer",
+          "type": "string"
+        },
+        "resources": {
+          "default": {},
+          "patternProperties": {
+            "^[a-zA-Z0-9_-]{1,80}$": {
+              "$ref": "#/$defs/Pool"
+            }
+          },
+          "title": "Resources",
+          "type": "object"
+        },
+        "conditions": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Condition"
+          },
+          "title": "Conditions",
+          "type": "array"
+        },
+        "hp_mode": {
+          "default": "exact",
+          "enum": [
+            "hidden",
+            "bar_only",
+            "descriptive",
+            "exact"
+          ],
+          "title": "Hp Mode",
+          "type": "string"
+        },
+        "hp_ratio": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Hp Ratio"
+        },
+        "hp_description": {
+          "anyOf": [
+            {
+              "maxLength": 120,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Hp Description"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "center"
+      ],
+      "title": "TokenState",
+      "type": "object"
+    },
+    "UNDO": {
+      "additionalProperties": false,
+      "properties": {
+        "encounter_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Encounter Id",
+          "type": "string"
+        },
+        "type": {
+          "const": "UNDO",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/UNDOPayload"
+        }
+      },
+      "required": [
+        "encounter_id",
+        "type",
+        "payload"
+      ],
+      "title": "UNDO",
+      "type": "object"
+    },
+    "UNDOPayload": {
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": 1,
+          "title": "Version",
+          "type": "integer"
+        },
+        "event_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Event Id",
+          "type": "string"
+        },
+        "revision": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/$defs/Empty"
+        }
+      },
+      "required": [
+        "version",
+        "event_id",
+        "revision",
+        "data"
+      ],
+      "title": "UNDOPayload",
+      "type": "object"
+    },
+    "VIEW_AS": {
+      "additionalProperties": false,
+      "properties": {
+        "encounter_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Encounter Id",
+          "type": "string"
+        },
+        "type": {
+          "const": "VIEW_AS",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/VIEW_ASPayload"
+        }
+      },
+      "required": [
+        "encounter_id",
+        "type",
+        "payload"
+      ],
+      "title": "VIEW_AS",
+      "type": "object"
+    },
+    "VIEW_ASPayload": {
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": 1,
+          "title": "Version",
+          "type": "integer"
+        },
+        "event_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Event Id",
+          "type": "string"
+        },
+        "revision": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/$defs/Perspective"
+        }
+      },
+      "required": [
+        "version",
+        "event_id",
+        "revision",
+        "data"
+      ],
+      "title": "VIEW_ASPayload",
+      "type": "object"
+    },
+    "Vitals": {
+      "additionalProperties": false,
+      "properties": {
+        "token_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Token Id",
+          "type": "string"
+        },
+        "resources": {
+          "minProperties": 1,
+          "patternProperties": {
+            "^[a-zA-Z0-9_-]{1,80}$": {
+              "$ref": "#/$defs/Pool"
+            }
+          },
+          "title": "Resources",
+          "type": "object"
+        }
+      },
+      "required": [
+        "token_id",
+        "resources"
+      ],
+      "title": "Vitals",
+      "type": "object"
+    },
+    "WALL_OR_LIGHT_UPDATE": {
+      "additionalProperties": false,
+      "properties": {
+        "encounter_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Encounter Id",
+          "type": "string"
+        },
+        "type": {
+          "const": "WALL_OR_LIGHT_UPDATE",
+          "title": "Type",
+          "type": "string"
+        },
+        "payload": {
+          "$ref": "#/$defs/WALL_OR_LIGHT_UPDATEPayload"
+        }
+      },
+      "required": [
+        "encounter_id",
+        "type",
+        "payload"
+      ],
+      "title": "WALL_OR_LIGHT_UPDATE",
+      "type": "object"
+    },
+    "WALL_OR_LIGHT_UPDATEPayload": {
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": 1,
+          "title": "Version",
+          "type": "integer"
+        },
+        "event_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Event Id",
+          "type": "string"
+        },
+        "revision": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "data": {
+          "$ref": "#/$defs/Geometry"
+        }
+      },
+      "required": [
+        "version",
+        "event_id",
+        "revision",
+        "data"
+      ],
+      "title": "WALL_OR_LIGHT_UPDATEPayload",
+      "type": "object"
+    },
+    "WallSegment": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "a": {
+          "$ref": "#/$defs/Point"
+        },
+        "b": {
+          "$ref": "#/$defs/Point"
+        },
+        "blocks_movement": {
+          "default": true,
+          "title": "Blocks Movement",
+          "type": "boolean"
+        },
+        "blocks_light": {
+          "default": true,
+          "title": "Blocks Light",
+          "type": "boolean"
+        },
+        "blocks_vision": {
+          "default": true,
+          "title": "Blocks Vision",
+          "type": "boolean"
+        },
+        "door": {
+          "default": "none",
+          "enum": [
+            "none",
+            "open",
+            "closed"
+          ],
+          "title": "Door",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "a",
+        "b"
+      ],
+      "title": "WallSegment",
+      "type": "object"
+    }
+  },
+  "discriminator": {
+    "mapping": {
+      "AOE_TEMPLATE_PREVIEW": "#/$defs/AOE_TEMPLATE_PREVIEW",
+      "DICE_REQUEST": "#/$defs/DICE_REQUEST",
+      "DICE_ROLL_3D": "#/$defs/DICE_ROLL_3D",
+      "ERROR": "#/$defs/ERROR",
+      "GM_FOCUS_CAMERA": "#/$defs/GM_FOCUS_CAMERA",
+      "LAYER_UPDATE": "#/$defs/LAYER_UPDATE",
+      "MAP_CONFIG_UPDATE": "#/$defs/MAP_CONFIG_UPDATE",
+      "PING_MAP": "#/$defs/PING_MAP",
+      "RESYNC": "#/$defs/RESYNC",
+      "STATE_SNAPSHOT": "#/$defs/STATE_SNAPSHOT",
+      "TOKEN_CONDITION_UPDATE": "#/$defs/TOKEN_CONDITION_UPDATE",
+      "TOKEN_CREATE": "#/$defs/TOKEN_CREATE",
+      "TOKEN_MOVE": "#/$defs/TOKEN_MOVE",
+      "TOKEN_UPDATE_VITALS": "#/$defs/TOKEN_UPDATE_VITALS",
+      "TURN_NEXT": "#/$defs/TURN_NEXT",
+      "TURN_SET_INITIATIVE": "#/$defs/TURN_SET_INITIATIVE",
+      "UNDO": "#/$defs/UNDO",
+      "VIEW_AS": "#/$defs/VIEW_AS",
+      "WALL_OR_LIGHT_UPDATE": "#/$defs/WALL_OR_LIGHT_UPDATE"
+    },
+    "propertyName": "type"
+  },
+  "oneOf": [
+    {
+      "$ref": "#/$defs/STATE_SNAPSHOT"
+    },
+    {
+      "$ref": "#/$defs/MAP_CONFIG_UPDATE"
+    },
+    {
+      "$ref": "#/$defs/TOKEN_CREATE"
+    },
+    {
+      "$ref": "#/$defs/TOKEN_MOVE"
+    },
+    {
+      "$ref": "#/$defs/TOKEN_UPDATE_VITALS"
+    },
+    {
+      "$ref": "#/$defs/TOKEN_CONDITION_UPDATE"
+    },
+    {
+      "$ref": "#/$defs/LAYER_UPDATE"
+    },
+    {
+      "$ref": "#/$defs/WALL_OR_LIGHT_UPDATE"
+    },
+    {
+      "$ref": "#/$defs/TURN_NEXT"
+    },
+    {
+      "$ref": "#/$defs/TURN_SET_INITIATIVE"
+    },
+    {
+      "$ref": "#/$defs/DICE_ROLL_3D"
+    },
+    {
+      "$ref": "#/$defs/DICE_REQUEST"
+    },
+    {
+      "$ref": "#/$defs/PING_MAP"
+    },
+    {
+      "$ref": "#/$defs/GM_FOCUS_CAMERA"
+    },
+    {
+      "$ref": "#/$defs/AOE_TEMPLATE_PREVIEW"
+    },
+    {
+      "$ref": "#/$defs/UNDO"
+    },
+    {
+      "$ref": "#/$defs/VIEW_AS"
+    },
+    {
+      "$ref": "#/$defs/RESYNC"
+    },
+    {
+      "$ref": "#/$defs/ERROR"
+    }
+  ]
+}

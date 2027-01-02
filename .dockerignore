@@ -10,3 +10,4 @@ storage/atlas/campaigns
 
 node_modules
 .lighthouseci
+src/sheet/pages/.private

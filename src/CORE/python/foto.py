@@ -24,7 +24,7 @@ def migrar_fotos(connection):
         """)
 
 
-def processar_foto(dados, formato, user_id):
+def normalizar_foto(dados, formato):
     try:
         with Image.open(BytesIO(dados), formats=(formato,)) as imagem:
             if imagem.width * imagem.height > 16_000_000 or getattr(imagem, "is_animated", False):
@@ -35,7 +35,11 @@ def processar_foto(dados, formato, user_id):
             retrato.convert("RGB").save(saida, "JPEG", quality=86)
     except (UnidentifiedImageError, OSError, ValueError, Image.DecompressionBombError):
         raise HTTPException(422, "foto_invalida") from None
-    foto = saida.getvalue()
+    return saida.getvalue()
+
+
+def processar_foto(dados, formato, user_id):
+    foto = normalizar_foto(dados, formato)
     with get_db_connection() as connection, connection.cursor() as cursor:
         cursor.execute("""
             INSERT INTO fotos_personagem (user_id, imagem) VALUES (%s, %s)

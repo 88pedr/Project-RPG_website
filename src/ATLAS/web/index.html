@@ -3,6 +3,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atlas mundial</title>
+<link rel="icon" href="data:,">
+<script type="module" src="./navigation.js"></script>
+<link rel="stylesheet" href="./cities.css">
 <style>
 body{margin:0;background:#0e1520;color:#efe5cf;height:100dvh;display:grid;grid-template-rows:auto 1fr auto;font:16px system-ui}
 header,footer,nav{display:flex;align-items:center;gap:10px}
@@ -43,12 +46,12 @@ textarea{font:inherit;color:inherit;background:#0e1520;padding:10px}
 #notice{position:fixed;bottom:4em;left:4%;background:#141d2b;color:#ffe4ac;padding:10px;pointer-events:none}
 #notice:empty{display:none}
 </style>
-<header><h1>Atlas mundial</h1>
+<header>
 <select id="continent" aria-label="Continente"><option value="">Mundo inteiro</option></select>
-<details><summary>Catálogo</summary>
+<details><summary>Catálogo</summary><div class="catalog-box">
 <input type="search" placeholder="Nome ou apelido" aria-label="Nome ou apelido">
 <select id="category" aria-label="Categoria"><option value="">Todas as categorias</option></select>
-<div role="status">Carregando catálogo…</div><div id="results"></div></details>
+<div role="status">Carregando catálogo…</div><div id="results"></div></div></details>
 <button popovertarget="layers">Camadas</button>
 <section id="layers" popover aria-label="Camadas"><button popovertarget="layers" style="float:right" aria-label="Fechar camadas">×</button><h2>Camadas</h2>
 <label>Mapa <select id="base"><option value="geographic">Geográfico</option><option value="political">Político</option></select></label>

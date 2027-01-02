@@ -22,6 +22,9 @@ COPY src/ATLAS/ /site/src/ATLAS/
 COPY storage/atlas/catalog/index.json /site/storage/atlas/catalog/index.json
 COPY storage/atlas/catalog/records.json /site/storage/atlas/catalog/records.json
 RUN install -d -m 700 -o 10001 -g 10001 /site/storage/atlas/campaigns
+COPY src/CORE/python/grimorio.py ./
+COPY src/sheet/ /site/src/sheet/
+COPY data/rulesets/mushoku_default.json /site/data/rulesets/
 COPY src/APP/ /site/src/APP/
 COPY images/ /site/images/
 

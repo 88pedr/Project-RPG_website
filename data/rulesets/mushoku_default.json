@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "id": "mushoku_default",
+  "version": 1,
+  "attributes": {
+    "str": {
+      "name": "Força",
+      "minimum": 0,
+      "maximum": 30
+    },
+    "agi": {
+      "name": "Agilidade",
+      "minimum": 0,
+      "maximum": 30
+    },
+    "vit": {
+      "name": "Vigor",
+      "minimum": 0,
+      "maximum": 30
+    },
+    "int": {
+      "name": "Intelecto",
+      "minimum": 0,
+      "maximum": 30
+    },
+    "wil": {
+      "name": "Vontade",
+      "minimum": 0,
+      "maximum": 30
+    },
+    "per": {
+      "name": "Percepção",
+      "minimum": 0,
+      "maximum": 30
+    }
+  },
+  "resources": {
+    "hp": {
+      "name": "HP",
+      "base": 10,
+      "coefficients": {
+        "vit": 5
+      },
+      "minimum": 0,
+      "maximum": 999
+    },
+    "mana": {
+      "name": "Mana",
+      "base": 0,
+      "coefficients": {
+        "int": 3,
+        "wil": 2
+      },
+      "minimum": 0,
+      "maximum": 999,
+      "allows_silent_casting": true
+    },
+    "stamina": {
+      "name": "Stamina/Touki",
+      "base": 5,
+      "coefficients": {
+        "vit": 2,
+        "agi": 1
+      },
+      "minimum": 0,
+      "maximum": 999
+    }
+  },
+  "derived": {
+    "initiative": {
+      "name": "Iniciativa",
+      "base": 0,
+      "coefficients": {
+        "agi": 1,
+        "per": 1
+      },
+      "minimum": 0,
+      "maximum": 999
+    },
+    "defense": {
+      "name": "Defesa",
+      "base": 5,
+      "coefficients": {
+        "agi": 1,
+        "vit": 1
+      },
+      "minimum": 0,
+      "maximum": 999
+    },
+    "load": {
+      "name": "Carga",
+      "base": 0,
+      "coefficients": {},
+      "minimum": 0,
+      "maximum": 2147483647,
+      "load_coefficient": 1
+    },
+    "dodge": {
+      "name": "Esquiva",
+      "base": 0,
+      "coefficients": {
+        "agi": 1,
+        "per": 1
+      },
+      "minimum": 0,
+      "maximum": 999
+    }
+  },
+  "schools": {
+    "water": {
+      "name": "Água"
+    },
+    "fire": {
+      "name": "Fogo"
+    },
+    "earth": {
+      "name": "Terra"
+    },
+    "wind": {
+      "name": "Vento"
+    },
+    "heal": {
+      "name": "Cura"
+    },
+    "detox": {
+      "name": "Desintoxicação"
+    },
+    "holy": {
+      "name": "Divina"
+    },
+    "barrier": {
+      "name": "Barreira"
+    },
+    "summon": {
+      "name": "Invocação"
+    }
+  },
+  "styles": {
+    "sword_god": {
+      "name": "Deus da Espada"
+    },
+    "water_god": {
+      "name": "Deus da Água"
+    },
+    "north_god": {
+      "name": "Deus do Norte"
+    }
+  },
+  "tiers": {
+    "novice": {
+      "name": "Iniciante"
+    },
+    "intermediate": {
+      "name": "Intermediário"
+    },
+    "advanced": {
+      "name": "Avançado"
+    },
+    "saint": {
+      "name": "Santo"
+    },
+    "king": {
+      "name": "Rei"
+    },
+    "emperor": {
+      "name": "Imperador"
+    },
+    "divine": {
+      "name": "Divino"
+    }
+  },
+  "tier_order": [
+    "novice",
+    "intermediate",
+    "advanced",
+    "saint",
+    "king",
+    "emperor",
+    "divine"
+  ],
+  "ranks": {
+    "rank_f": {
+      "name": "F",
+      "color": "#777777",
+      "insignia": "○"
+    },
+    "rank_e": {
+      "name": "E",
+      "color": "#866449",
+      "insignia": "△"
+    },
+    "rank_d": {
+      "name": "D",
+      "color": "#986925",
+      "insignia": "◇"
+    },
+    "rank_c": {
+      "name": "C",
+      "color": "#22704d",
+      "insignia": "◆"
+    },
+    "rank_b": {
+      "name": "B",
+      "color": "#23568d",
+      "insignia": "✦"
+    },
+    "rank_a": {
+      "name": "A",
+      "color": "#683a88",
+      "insignia": "✶"
+    },
+    "rank_s": {
+      "name": "S",
+      "color": "#966a14",
+      "insignia": "✷"
+    }
+  },
+  "rank_order": [
+    "rank_f",
+    "rank_e",
+    "rank_d",
+    "rank_c",
+    "rank_b",
+    "rank_a",
+    "rank_s"
+  ],
+  "languages": {
+    "human": {
+      "name": "Humano"
+    },
+    "demon": {
+      "name": "Demoníaco"
+    },
+    "beast": {
+      "name": "Deus-Fera"
+    },
+    "fighting": {
+      "name": "Deus-Luta"
+    },
+    "sky": {
+      "name": "Deus-Céu"
+    },
+    "dragon": {
+      "name": "Deus-Dragão"
+    },
+    "sea": {
+      "name": "Deus-Mar"
+    }
+  },
+  "skill_categories": {
+    "physical": {
+      "name": "Físicas"
+    },
+    "knowledge": {
+      "name": "Conhecimento"
+    },
+    "social": {
+      "name": "Sociais"
+    }
+  },
+  "skills": {
+    "athletics": {
+      "name": "Atletismo",
+      "category_id": "physical"
+    },
+    "arcana": {
+      "name": "Arcana",
+      "category_id": "knowledge"
+    },
+    "negotiation": {
+      "name": "Negociação",
+      "category_id": "social"
+    }
+  },
+  "equipment_categories": {
+    "weapon": {
+      "name": "Arma"
+    },
+    "armor": {
+      "name": "Armadura"
+    },
+    "tool": {
+      "name": "Ferramenta"
+    }
+  }
+}

@@ -21,6 +21,7 @@ from db import get_db_connection, init_db, register_user, verify_user
 from recuperacao import iniciar, confirmar_codigo, trocar_senha, migrar_contas
 
 sys.path.append(str(Path(__file__).resolve().parents[2]))
+import grimorio
 from ATLAS.backend.api import router as router_atlas
 from ATLAS.backend.security import AtlasSecurity
 
@@ -61,6 +62,7 @@ async def lifespan(app: FastAPI):
         migrar_sessoes(connection)
         migrar_fichas(connection)
         migrar_fotos(connection)
+        grimorio.migrate(connection)
     app.state.catalogo = inicializar()
     try:
         yield
@@ -81,6 +83,7 @@ app.include_router(router_catalogo)
 app.include_router(router_sessao)
 app.include_router(router_ficha)
 app.include_router(router_foto)
+app.include_router(grimorio.router)
 app.include_router(router_atlas)
 app.add_middleware(AtlasSecurity)
 
